@@ -1,0 +1,231 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "resilience_index_scores",
+  "data": [
+    {
+      "resilience_index_score_id": "b8ba0a83-6855-4d9e-8234-6c34b500eb39",
+      "assessment_session_id": "97c22d52-b696-4cb4-a383-a706ce58746b",
+      "ri_methodology_id": "4d0bbc0e-1b99-467f-a777-ea2bdfcbc707",
+      "domain_component_score": 81.1609,
+      "wearable_component_score": 21.0702,
+      "final_resilience_index": 2.9485,
+      "created_at": "2024-12-21 03:16:22"
+    },
+    {
+      "resilience_index_score_id": "76b31ba4-e0f8-442a-9fe2-73e103d84e98",
+      "assessment_session_id": "e3848a70-4aca-42a8-8459-e49372f35a8c",
+      "ri_methodology_id": "62d0251d-c689-455e-ad9b-e3593e0e7fe5",
+      "domain_component_score": 31.553,
+      "wearable_component_score": 87.6141,
+      "final_resilience_index": 5.3541,
+      "created_at": "2025-01-29 02:36:16"
+    },
+    {
+      "resilience_index_score_id": "14220fa5-4181-4819-8ed9-8e350bcfbf9e",
+      "assessment_session_id": "e89e7817-93da-4c12-929f-9369961b3d07",
+      "ri_methodology_id": "ecae15fb-1dc6-479a-8f23-91d52e2912ba",
+      "domain_component_score": 28.7415,
+      "wearable_component_score": 29.5465,
+      "final_resilience_index": 62.046,
+      "created_at": "2025-07-13 09:27:58"
+    },
+    {
+      "resilience_index_score_id": "6fdb6a7c-149e-4a1f-9090-481f609471db",
+      "assessment_session_id": "7544f09a-eaec-4b97-b463-55bcd3d47860",
+      "ri_methodology_id": "4d0bbc0e-1b99-467f-a777-ea2bdfcbc707",
+      "domain_component_score": 13.7923,
+      "wearable_component_score": 68.4203,
+      "final_resilience_index": 46.3838,
+      "created_at": "2025-03-03 06:12:02"
+    },
+    {
+      "resilience_index_score_id": "682a55ea-642f-437e-b19b-a1300e6f2416",
+      "assessment_session_id": "7b3ac96b-9e1c-4275-8cc2-46119d84a9fe",
+      "ri_methodology_id": "86b55659-a5f2-42df-9216-c883b94ed9cb",
+      "domain_component_score": 63.1937,
+      "wearable_component_score": 96.2205,
+      "final_resilience_index": 86.5584,
+      "created_at": "2025-02-09 05:45:48"
+    },
+    {
+      "resilience_index_score_id": "9346adc4-0ffc-46a7-8bda-7fdeb372bc47",
+      "assessment_session_id": "96f6bca4-b767-4c06-a73b-7d0df94eeaf3",
+      "ri_methodology_id": "ecae15fb-1dc6-479a-8f23-91d52e2912ba",
+      "domain_component_score": 48.3012,
+      "wearable_component_score": 27.6196,
+      "final_resilience_index": 17.2546,
+      "created_at": "2024-12-05 07:31:48"
+    },
+    {
+      "resilience_index_score_id": "5ce97214-3e5d-4ac6-becc-37998b1fa336",
+      "assessment_session_id": "361c94f4-f751-4f77-b9fe-541b74a2fa35",
+      "ri_methodology_id": "4d0bbc0e-1b99-467f-a777-ea2bdfcbc707",
+      "domain_component_score": 4.5596,
+      "wearable_component_score": 64.977,
+      "final_resilience_index": 33.0934,
+      "created_at": "2025-06-10 10:08:15"
+    },
+    {
+      "resilience_index_score_id": "44c2e16e-8fec-4941-8fda-53a4def9e469",
+      "assessment_session_id": "e54b406b-2bb7-4097-9b58-12902e75800e",
+      "ri_methodology_id": "ecae15fb-1dc6-479a-8f23-91d52e2912ba",
+      "domain_component_score": 32.0851,
+      "wearable_component_score": 90.4676,
+      "final_resilience_index": 91.9006,
+      "created_at": "2024-09-07 18:13:54"
+    },
+    {
+      "resilience_index_score_id": "fc7e239a-95a2-4590-80e2-2c29754f7632",
+      "assessment_session_id": "935f483c-dbc6-4899-95c8-fa3610ceb6ca",
+      "ri_methodology_id": "86b55659-a5f2-42df-9216-c883b94ed9cb",
+      "domain_component_score": 37.5478,
+      "wearable_component_score": 17.1906,
+      "final_resilience_index": 99.7437,
+      "created_at": "2025-10-05 16:53:54"
+    },
+    {
+      "resilience_index_score_id": "b948a3aa-845b-4ae1-b847-57529e7002ed",
+      "assessment_session_id": "8e39e159-4b32-4a87-bc52-6641b2e171c7",
+      "ri_methodology_id": "4d0bbc0e-1b99-467f-a777-ea2bdfcbc707",
+      "domain_component_score": 2.7787,
+      "wearable_component_score": 7.5952,
+      "final_resilience_index": 26.0227,
+      "created_at": "2025-10-23 05:44:58"
+    },
+    {
+      "resilience_index_score_id": "b28485ab-c63d-4322-93bc-f8551bd53fdf",
+      "assessment_session_id": "217243ca-0dae-4d3e-a152-1a6f7da58e14",
+      "ri_methodology_id": "62d0251d-c689-455e-ad9b-e3593e0e7fe5",
+      "domain_component_score": 49.3964,
+      "wearable_component_score": 60.7778,
+      "final_resilience_index": 7.7275,
+      "created_at": "2024-11-28 02:58:31"
+    },
+    {
+      "resilience_index_score_id": "c38a1011-fe55-4884-97d9-f2e02d6bf8a3",
+      "assessment_session_id": "598ee363-8e9d-44b1-b8a0-6a05ae79c245",
+      "ri_methodology_id": "86b55659-a5f2-42df-9216-c883b94ed9cb",
+      "domain_component_score": 87.1796,
+      "wearable_component_score": 89.4936,
+      "final_resilience_index": 9.8534,
+      "created_at": "2025-09-15 16:38:47"
+    },
+    {
+      "resilience_index_score_id": "706ff77a-c640-446b-a3eb-e1d6f962f4fe",
+      "assessment_session_id": "f89d7f24-941c-4f12-a56e-b9513144959d",
+      "ri_methodology_id": "4d0bbc0e-1b99-467f-a777-ea2bdfcbc707",
+      "domain_component_score": 93.6097,
+      "wearable_component_score": 68.5522,
+      "final_resilience_index": 70.0817,
+      "created_at": "2025-01-06 00:45:30"
+    },
+    {
+      "resilience_index_score_id": "b9d50b49-a588-4692-9c16-59a231ff81a3",
+      "assessment_session_id": "e7e79100-b431-4260-86ba-621159b6b456",
+      "ri_methodology_id": "62d0251d-c689-455e-ad9b-e3593e0e7fe5",
+      "domain_component_score": 80.834,
+      "wearable_component_score": 91.4943,
+      "final_resilience_index": 13.472,
+      "created_at": "2025-11-14 03:29:06"
+    },
+    {
+      "resilience_index_score_id": "806df133-f6ee-49c4-b0a2-09a8613c2f34",
+      "assessment_session_id": "3b9c66ba-d849-4205-ac24-377a669466fd",
+      "ri_methodology_id": "bb40b554-b1f6-4e5d-9691-263e8ac6da39",
+      "domain_component_score": 98.0851,
+      "wearable_component_score": 2.6977,
+      "final_resilience_index": 1.832,
+      "created_at": "2025-10-17 13:03:37"
+    },
+    {
+      "resilience_index_score_id": "3e055f59-f8f8-454c-b123-a76a07786bdb",
+      "assessment_session_id": "4c41aa69-8706-4cb4-930c-9730d0175d0b",
+      "ri_methodology_id": "ecae15fb-1dc6-479a-8f23-91d52e2912ba",
+      "domain_component_score": 68.4144,
+      "wearable_component_score": 17.3296,
+      "final_resilience_index": 91.1031,
+      "created_at": "2026-03-27 08:39:00"
+    },
+    {
+      "resilience_index_score_id": "9322c06b-dfce-4d53-99a0-befade666544",
+      "assessment_session_id": "ec0e4069-9bff-4981-b17d-6ffe78726af7",
+      "ri_methodology_id": "bb40b554-b1f6-4e5d-9691-263e8ac6da39",
+      "domain_component_score": 40.2428,
+      "wearable_component_score": 63.6305,
+      "final_resilience_index": 45.0444,
+      "created_at": "2025-11-26 17:18:39"
+    },
+    {
+      "resilience_index_score_id": "2cb38f4a-0fa8-4a4d-a5da-0e9d275b0a60",
+      "assessment_session_id": "96ffca46-16c9-4f5f-98e1-650157b03212",
+      "ri_methodology_id": "62d0251d-c689-455e-ad9b-e3593e0e7fe5",
+      "domain_component_score": 18.6671,
+      "wearable_component_score": 35.8638,
+      "final_resilience_index": 30.2097,
+      "created_at": "2025-08-19 03:25:35"
+    },
+    {
+      "resilience_index_score_id": "03a09134-0195-49be-ad8f-69fd72108929",
+      "assessment_session_id": "a74a810b-1f82-4d62-b122-01e0d53455d1",
+      "ri_methodology_id": "86b55659-a5f2-42df-9216-c883b94ed9cb",
+      "domain_component_score": 4.8238,
+      "wearable_component_score": 73.8363,
+      "final_resilience_index": 99.0003,
+      "created_at": "2025-03-14 08:45:11"
+    },
+    {
+      "resilience_index_score_id": "7c64bff3-b0cf-498f-9d9c-6dd565486f8e",
+      "assessment_session_id": "4d6d64c3-aece-4f1b-9248-932e82f01ae9",
+      "ri_methodology_id": "bb40b554-b1f6-4e5d-9691-263e8ac6da39",
+      "domain_component_score": 20.3757,
+      "wearable_component_score": 28.1228,
+      "final_resilience_index": 8.5735,
+      "created_at": "2024-09-30 20:07:59"
+    },
+    {
+      "resilience_index_score_id": "d94324d6-bc6b-49a7-8378-298f33cffee1",
+      "assessment_session_id": "f63c0879-9b2f-41b2-ac26-178dcfc2e86a",
+      "ri_methodology_id": "62d0251d-c689-455e-ad9b-e3593e0e7fe5",
+      "domain_component_score": 31.6931,
+      "wearable_component_score": 13.2199,
+      "final_resilience_index": 75.2783,
+      "created_at": "2026-06-10 17:19:48"
+    },
+    {
+      "resilience_index_score_id": "644cec7d-d652-4ca6-b5b3-0426729a294c",
+      "assessment_session_id": "1e1379f1-467f-44b4-bd21-50c835a9be71",
+      "ri_methodology_id": "ecae15fb-1dc6-479a-8f23-91d52e2912ba",
+      "domain_component_score": 72.0718,
+      "wearable_component_score": 41.0825,
+      "final_resilience_index": 9.8481,
+      "created_at": "2024-10-24 04:13:14"
+    },
+    {
+      "resilience_index_score_id": "f2676c58-10b0-4ce9-ae6e-f1c2d59b8290",
+      "assessment_session_id": "6027a855-46dc-4b1b-a5a5-427613014fe1",
+      "ri_methodology_id": "86b55659-a5f2-42df-9216-c883b94ed9cb",
+      "domain_component_score": 15.8268,
+      "wearable_component_score": 63.9035,
+      "final_resilience_index": 36.5618,
+      "created_at": "2025-11-01 14:46:45"
+    },
+    {
+      "resilience_index_score_id": "b2744e71-ce9d-4ef5-8610-887d5ffacbc5",
+      "assessment_session_id": "cf32bd6a-2d4a-4c6f-961e-0148ad3e54f3",
+      "ri_methodology_id": "4d0bbc0e-1b99-467f-a777-ea2bdfcbc707",
+      "domain_component_score": 55.0656,
+      "wearable_component_score": 88.3166,
+      "final_resilience_index": 25.2141,
+      "created_at": "2024-09-22 03:29:27"
+    },
+    {
+      "resilience_index_score_id": "3d1efa83-9df1-42e6-af3c-a80023222799",
+      "assessment_session_id": "157cd57a-3754-4519-956d-85f43c9a941b",
+      "ri_methodology_id": "ecae15fb-1dc6-479a-8f23-91d52e2912ba",
+      "domain_component_score": 97.8077,
+      "wearable_component_score": 30.9825,
+      "final_resilience_index": 85.2073,
+      "created_at": "2024-11-02 00:45:17"
+    }
+  ]
+}

@@ -1,0 +1,1842 @@
+{
+  "database_name": "try_2_database",
+  "table_name": "orders",
+  "data": [
+    {
+      "order_id": "2d2984bb-9e0f-402f-bb90-a5339c2fb043",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2024-10-27",
+      "total_amount": 0.557957
+    },
+    {
+      "order_id": "9920cac7-bc55-4e59-ae8c-57b61b66e766",
+      "user_id": "8c39d996-e141-491b-9f1c-2e363d0fc2ad",
+      "order_date": "2025-09-03",
+      "total_amount": 0.910732
+    },
+    {
+      "order_id": "c89c3ec1-5e4c-4fce-8fd3-7aebd6ccf3a0",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2025-10-20",
+      "total_amount": 0.372945
+    },
+    {
+      "order_id": "8f3792a8-6f99-445b-a04f-9765e3ebd7d7",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2025-05-15",
+      "total_amount": 0.125158
+    },
+    {
+      "order_id": "f817f04e-57d2-4f1f-8acd-1677549abeab",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2026-05-13",
+      "total_amount": 0.742595
+    },
+    {
+      "order_id": "6a6ce7ba-e960-4023-9b5d-da4d5f496fa1",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2025-01-18",
+      "total_amount": 0.231506
+    },
+    {
+      "order_id": "1faa3609-ef0b-4c7f-b6de-3706aa4bf496",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2024-08-14",
+      "total_amount": 0.780346
+    },
+    {
+      "order_id": "32de5c91-1a63-417a-aad6-c2e3cc46e64a",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2024-11-05",
+      "total_amount": 0.115224
+    },
+    {
+      "order_id": "5e507909-6cc7-4f81-a8ff-24314efde735",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2025-09-20",
+      "total_amount": 0.861293
+    },
+    {
+      "order_id": "3435a40d-e5be-4fa7-ae8d-c3254e1c41a0",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2025-11-27",
+      "total_amount": 0.874776
+    },
+    {
+      "order_id": "22272d76-2093-4d01-9c57-224d94dd1d3c",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2024-09-27",
+      "total_amount": 0.120682
+    },
+    {
+      "order_id": "24ada2eb-1fd5-48ec-9640-2e884f54e600",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2025-05-25",
+      "total_amount": 0.984483
+    },
+    {
+      "order_id": "2a1a9825-5b54-43a3-b7a4-ad70ae3c4e98",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2025-01-13",
+      "total_amount": 0.639077
+    },
+    {
+      "order_id": "58173c90-208f-461d-acf7-c3f1619c331f",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2025-11-30",
+      "total_amount": 0.812399
+    },
+    {
+      "order_id": "a448c195-85f4-46b2-a42d-dded57b0be7d",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2026-07-07",
+      "total_amount": 0.83389
+    },
+    {
+      "order_id": "730de9aa-0b3f-462f-a0a5-3d109de5f215",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2026-01-02",
+      "total_amount": 0.004553
+    },
+    {
+      "order_id": "f1e1eba0-a9fe-42ad-a225-2748b0fe1f72",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2024-11-19",
+      "total_amount": 0.879461
+    },
+    {
+      "order_id": "4520fdc1-140c-47b8-a75c-2e54d26f063b",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2025-01-04",
+      "total_amount": 0.860576
+    },
+    {
+      "order_id": "e98a36df-d1ac-4995-beab-a0f4ae45921a",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2025-06-05",
+      "total_amount": 0.71757
+    },
+    {
+      "order_id": "bdec591b-ab73-49e8-8d7e-f2e9c5e6cfa4",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2025-05-28",
+      "total_amount": 0.79385
+    },
+    {
+      "order_id": "a610d8a9-a816-43a4-bb29-be7b483d9fb3",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2024-11-17",
+      "total_amount": 0.771261
+    },
+    {
+      "order_id": "bcd4de7a-2148-49f8-a5eb-63ff5015b844",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2024-09-03",
+      "total_amount": 0.849278
+    },
+    {
+      "order_id": "6b0171f4-6658-4469-862d-4b54a7b7d91b",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2026-06-10",
+      "total_amount": 0.189418
+    },
+    {
+      "order_id": "97db936d-1ea6-4bbc-bbfb-370a3a97e1bd",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2025-06-07",
+      "total_amount": 0.542912
+    },
+    {
+      "order_id": "2e54160f-be08-4cfe-a080-e5456cec7d66",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2025-02-02",
+      "total_amount": 0.811453
+    },
+    {
+      "order_id": "115ffb4a-cb16-46f7-bc84-2bea94ec6df1",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2024-09-12",
+      "total_amount": 0.535231
+    },
+    {
+      "order_id": "1df65fe7-ec6e-48d7-80ea-cc86a74475fd",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2025-01-15",
+      "total_amount": 0.72248
+    },
+    {
+      "order_id": "12db35eb-e7ae-4c12-a2a8-951f3489f99e",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2026-04-30",
+      "total_amount": 0.427346
+    },
+    {
+      "order_id": "65ea84fb-50ff-4251-9ea0-ec359daedfd3",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2026-01-02",
+      "total_amount": 0.957319
+    },
+    {
+      "order_id": "e49d041e-f693-425e-932a-dc652d43bc9e",
+      "user_id": "8c39d996-e141-491b-9f1c-2e363d0fc2ad",
+      "order_date": "2026-06-02",
+      "total_amount": 0.068941
+    },
+    {
+      "order_id": "43d0a8b9-4f13-4c22-8e15-5015d1d0ac27",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2025-12-27",
+      "total_amount": 0.343509
+    },
+    {
+      "order_id": "c889e3b0-6dc1-4b1a-bbbd-a5247674013b",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2025-05-26",
+      "total_amount": 0.446255
+    },
+    {
+      "order_id": "69d03be8-f35e-4c51-a1ac-f5d315a8094a",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2025-12-17",
+      "total_amount": 0.27972
+    },
+    {
+      "order_id": "195b6214-0b46-4fb9-9193-57304f533602",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-11-06",
+      "total_amount": 0.136996
+    },
+    {
+      "order_id": "749990f8-4bc2-4b2c-a6d2-015cb6e98493",
+      "user_id": "2be939b0-33fa-4a1d-9075-2ecda63cc6a9",
+      "order_date": "2026-07-18",
+      "total_amount": 0.858714
+    },
+    {
+      "order_id": "cba6bccb-fd0a-4a21-b954-5bb31f02252d",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2026-03-17",
+      "total_amount": 0.043304
+    },
+    {
+      "order_id": "851c5693-709b-447f-91b9-5c9604c991fb",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-02-27",
+      "total_amount": 0.020104
+    },
+    {
+      "order_id": "ad5f280a-87d5-474b-94b1-17fe5eee32da",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2026-01-25",
+      "total_amount": 0.478237
+    },
+    {
+      "order_id": "c276fcb8-11e4-4887-a5fa-1cee8a46f0aa",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2025-09-03",
+      "total_amount": 0.905163
+    },
+    {
+      "order_id": "829cb659-6d5c-40d4-ab0a-07a63b77c2fe",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2025-04-08",
+      "total_amount": 0.479304
+    },
+    {
+      "order_id": "a6c4597b-8f1d-4bac-b491-47204c42443e",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2026-03-11",
+      "total_amount": 0.183859
+    },
+    {
+      "order_id": "ad9d1b99-6e0b-478f-9617-1b89cafea20a",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2026-04-22",
+      "total_amount": 0.225265
+    },
+    {
+      "order_id": "c9dee63c-ca33-415b-8856-10044ed08c2e",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2025-05-24",
+      "total_amount": 0.992595
+    },
+    {
+      "order_id": "77d77167-767c-442e-acce-7921c5d8dc1f",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2025-10-02",
+      "total_amount": 0.726163
+    },
+    {
+      "order_id": "b77ff1d9-d9ac-4b5a-9c65-a5ae2212ef55",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2026-01-14",
+      "total_amount": 0.200191
+    },
+    {
+      "order_id": "56117dae-019a-4735-8e72-522c99e17ead",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2025-03-20",
+      "total_amount": 0.017419
+    },
+    {
+      "order_id": "64538502-86ba-45db-93d6-b416535db511",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2025-08-02",
+      "total_amount": 0.045666
+    },
+    {
+      "order_id": "f1349bb4-4d27-4c9f-ba9b-3c57121b8926",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2026-04-27",
+      "total_amount": 0.192931
+    },
+    {
+      "order_id": "847d1c6f-b823-46d1-a3fe-40131ffd2bfe",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2024-07-29",
+      "total_amount": 0.168255
+    },
+    {
+      "order_id": "c9fa36ee-352a-4c74-8f37-af7e7a8c951d",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2025-07-08",
+      "total_amount": 0.318676
+    },
+    {
+      "order_id": "9f3c1595-2ed9-40e0-a9b0-3af2719ab28b",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2025-02-14",
+      "total_amount": 0.493157
+    },
+    {
+      "order_id": "d98b900b-c560-4645-b1bd-7ed4a29364d4",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2025-01-05",
+      "total_amount": 0.091723
+    },
+    {
+      "order_id": "8d996558-59b0-4632-9386-86ff947f0ad9",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2025-12-31",
+      "total_amount": 0.276286
+    },
+    {
+      "order_id": "2ccc691a-a12c-4f2f-a2ba-b2a403625074",
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "order_date": "2026-03-23",
+      "total_amount": 0.130126
+    },
+    {
+      "order_id": "d1e1ffa9-9129-4e49-9fb4-a82aaf3e0109",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2026-04-29",
+      "total_amount": 0.738882
+    },
+    {
+      "order_id": "af0b249d-ebc7-49dc-9f62-3d6b0d797fbf",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2025-02-15",
+      "total_amount": 0.617149
+    },
+    {
+      "order_id": "0b0b18b6-c64e-4409-acd6-af4d475799f3",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2025-07-13",
+      "total_amount": 0.729787
+    },
+    {
+      "order_id": "9839b161-4675-4136-ad49-5c53ef769c9a",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2024-10-03",
+      "total_amount": 0.644488
+    },
+    {
+      "order_id": "9210fcc5-571f-44c6-8f63-6bfb8d285c3b",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-01-06",
+      "total_amount": 0.606621
+    },
+    {
+      "order_id": "7ce69f3e-35b0-4916-80d4-d9bd1398fa4a",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2025-09-21",
+      "total_amount": 0.276189
+    },
+    {
+      "order_id": "1a92e8b1-6a64-49e5-b274-9fb13821a4ad",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2025-09-09",
+      "total_amount": 0.799835
+    },
+    {
+      "order_id": "ff1b7efa-e470-4dc7-8591-62c95c35c567",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2026-03-06",
+      "total_amount": 0.668044
+    },
+    {
+      "order_id": "80d51139-1eee-49d7-8053-6e5e0e1f7861",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2024-12-19",
+      "total_amount": 0.651115
+    },
+    {
+      "order_id": "9d4f50c6-2aba-4e5e-b2cd-9cdbb2813570",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2025-09-14",
+      "total_amount": 0.135037
+    },
+    {
+      "order_id": "df121e14-b7f5-45a6-8940-317d94c61be2",
+      "user_id": "2be939b0-33fa-4a1d-9075-2ecda63cc6a9",
+      "order_date": "2026-06-15",
+      "total_amount": 0.038303
+    },
+    {
+      "order_id": "1d56b9a3-fab6-4c5b-ae11-b6deebf495da",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-10-04",
+      "total_amount": 0.184123
+    },
+    {
+      "order_id": "9735e436-66af-4d73-baa8-eda084c79318",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2026-04-16",
+      "total_amount": 0.150696
+    },
+    {
+      "order_id": "5d797fa0-6703-42dc-aa7a-f55f0a79caf9",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-02-18",
+      "total_amount": 0.810808
+    },
+    {
+      "order_id": "10d65cca-29fa-4865-bc72-eb1bf972e80a",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2025-11-07",
+      "total_amount": 0.00449
+    },
+    {
+      "order_id": "f7ef6701-763d-4ee7-a65f-d5018684292a",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2026-02-06",
+      "total_amount": 0.244796
+    },
+    {
+      "order_id": "6eecb413-0443-4478-b217-4d02cf51e564",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2026-02-22",
+      "total_amount": 0.356258
+    },
+    {
+      "order_id": "960ed019-15f3-4f66-b964-6b56507582e4",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2025-06-24",
+      "total_amount": 0.659763
+    },
+    {
+      "order_id": "f0dbc245-4c62-4bc9-90e6-1d34951d6639",
+      "user_id": "acb27e42-a05f-49cd-a809-535859ee63a4",
+      "order_date": "2025-10-05",
+      "total_amount": 0.516047
+    },
+    {
+      "order_id": "da24efc6-53d4-4f36-a0a7-b8463a317656",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2025-08-11",
+      "total_amount": 0.067226
+    },
+    {
+      "order_id": "c2c49699-5100-4a73-9692-a340e8df82ea",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2025-02-10",
+      "total_amount": 0.674078
+    },
+    {
+      "order_id": "49a47da7-e689-4779-9559-04649ad58584",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2025-07-14",
+      "total_amount": 0.30694
+    },
+    {
+      "order_id": "05076018-eff1-4b30-8c16-ec739594f742",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2025-05-15",
+      "total_amount": 0.969482
+    },
+    {
+      "order_id": "b94d4744-0198-4e63-bdc5-4b18397ad2f5",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2026-05-28",
+      "total_amount": 0.071543
+    },
+    {
+      "order_id": "e688e2ed-ed1d-4e28-ba1a-e877000ac1a1",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2026-03-01",
+      "total_amount": 0.708145
+    },
+    {
+      "order_id": "ec23f0a3-dbc8-49d6-a51f-77a45b976293",
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "order_date": "2024-10-17",
+      "total_amount": 0.852579
+    },
+    {
+      "order_id": "c63dda2f-3256-4a6f-ab36-03af6903c771",
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "order_date": "2025-07-17",
+      "total_amount": 0.07801
+    },
+    {
+      "order_id": "9d546752-e9fb-42ac-9848-4ac4daaec2cd",
+      "user_id": "8c39d996-e141-491b-9f1c-2e363d0fc2ad",
+      "order_date": "2024-08-07",
+      "total_amount": 0.435884
+    },
+    {
+      "order_id": "ae4be6a1-4e42-4919-bbab-0889e31fc596",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2025-01-06",
+      "total_amount": 0.769582
+    },
+    {
+      "order_id": "c93aed28-a03c-4942-9795-8bfbffea5284",
+      "user_id": "2be939b0-33fa-4a1d-9075-2ecda63cc6a9",
+      "order_date": "2025-12-07",
+      "total_amount": 0.58947
+    },
+    {
+      "order_id": "8435e6e1-abf4-45db-927f-63a2e69a8f2b",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2025-10-22",
+      "total_amount": 0.469167
+    },
+    {
+      "order_id": "28018cf3-b563-4d92-8009-9cf117ea782e",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2026-06-26",
+      "total_amount": 0.01876
+    },
+    {
+      "order_id": "de30ae83-1924-4a1e-bb41-e345f59271e2",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-03-21",
+      "total_amount": 0.176974
+    },
+    {
+      "order_id": "453ca7c1-3a37-416b-b594-0ef3f45b24a8",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2026-05-21",
+      "total_amount": 0.367135
+    },
+    {
+      "order_id": "fb3a521e-741e-4f9b-ab38-f41d34932960",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2025-04-01",
+      "total_amount": 0.328174
+    },
+    {
+      "order_id": "af997057-0368-48e0-836f-8d615fdcd135",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2024-07-30",
+      "total_amount": 0.240654
+    },
+    {
+      "order_id": "a1b94976-2dcc-4b99-8bb9-1e579fa9b03d",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2024-10-09",
+      "total_amount": 0.961623
+    },
+    {
+      "order_id": "cbc64ed5-328b-460f-b0fc-e25276a8ef7b",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2025-10-04",
+      "total_amount": 0.22586
+    },
+    {
+      "order_id": "5d74d212-627c-495f-a357-3d5fb3bd4c77",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2024-08-02",
+      "total_amount": 0.77151
+    },
+    {
+      "order_id": "f10df188-478e-46eb-8d64-523f65ca2c69",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2025-09-17",
+      "total_amount": 0.450613
+    },
+    {
+      "order_id": "c1b4321e-bd92-4d22-ad73-4f100168189d",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2025-12-17",
+      "total_amount": 0.584561
+    },
+    {
+      "order_id": "de6ccbf7-57b4-4beb-8282-6f5bf4e3a078",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2026-06-24",
+      "total_amount": 0.03068
+    },
+    {
+      "order_id": "3b720e70-ef60-473c-be8a-03cfbe211a2e",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2025-08-11",
+      "total_amount": 0.535547
+    },
+    {
+      "order_id": "7bab1370-31d1-4b92-a82f-3c5e53ec6a7d",
+      "user_id": "8c39d996-e141-491b-9f1c-2e363d0fc2ad",
+      "order_date": "2024-09-03",
+      "total_amount": 0.386315
+    },
+    {
+      "order_id": "21155fed-a30e-498a-8bd7-9a4e6ba2433a",
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "order_date": "2026-03-04",
+      "total_amount": 0.849216
+    },
+    {
+      "order_id": "db083aa1-26a4-482d-8f7c-fa47a52032d8",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2026-02-15",
+      "total_amount": 0.267687
+    },
+    {
+      "order_id": "10980521-d0c7-442d-8e86-bf372d74d58e",
+      "user_id": "acb27e42-a05f-49cd-a809-535859ee63a4",
+      "order_date": "2025-11-17",
+      "total_amount": 0.504537
+    },
+    {
+      "order_id": "b4d48107-19ef-4bdd-ab37-d04e0a5be05b",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-08-27",
+      "total_amount": 0.595323
+    },
+    {
+      "order_id": "77d43cd4-cebb-42dd-a2bb-c51fa744107c",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2025-04-10",
+      "total_amount": 0.580315
+    },
+    {
+      "order_id": "b6710a5f-1ec3-4c4d-9947-6289ed64de6c",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2025-01-04",
+      "total_amount": 0.708711
+    },
+    {
+      "order_id": "7231a7a7-596b-4de0-8b64-4b5fb366f13a",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2024-11-24",
+      "total_amount": 0.94998
+    },
+    {
+      "order_id": "9c46f859-41de-452b-9d0b-96e107851519",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2024-10-30",
+      "total_amount": 0.348407
+    },
+    {
+      "order_id": "81a1644c-2590-4627-b2a4-6d2a7135f7fa",
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "order_date": "2025-01-25",
+      "total_amount": 0.734295
+    },
+    {
+      "order_id": "4bdb50aa-f4b5-48a7-a1f8-ecfa7a09f3ab",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2024-09-14",
+      "total_amount": 0.550472
+    },
+    {
+      "order_id": "d615c6b4-94c7-4fa1-93e1-ce9ebc2b0572",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2026-06-21",
+      "total_amount": 0.173291
+    },
+    {
+      "order_id": "6e932dd1-f022-4026-ab1b-4cfc8b84db27",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2026-05-15",
+      "total_amount": 0.514294
+    },
+    {
+      "order_id": "38e5a96b-7c86-4317-881d-ccbb3c24cfb7",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2024-12-12",
+      "total_amount": 0.217726
+    },
+    {
+      "order_id": "a58559b4-00d3-45d1-8117-8d7051cd28e0",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2025-05-21",
+      "total_amount": 0.193451
+    },
+    {
+      "order_id": "68a09159-e053-4d2d-a14c-d86c48f59c72",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2024-12-23",
+      "total_amount": 0.626525
+    },
+    {
+      "order_id": "84470278-1654-4d9e-90df-18f4688f164b",
+      "user_id": "8c39d996-e141-491b-9f1c-2e363d0fc2ad",
+      "order_date": "2025-07-25",
+      "total_amount": 0.621238
+    },
+    {
+      "order_id": "004b07aa-77c6-4961-81f2-09e88a57ab61",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2026-06-06",
+      "total_amount": 0.923389
+    },
+    {
+      "order_id": "b552ba30-2b80-4592-ba79-258f20a0a2f7",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2024-09-01",
+      "total_amount": 0.589622
+    },
+    {
+      "order_id": "462e7d53-b22e-4127-a093-470975ca73ff",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2025-01-31",
+      "total_amount": 0.553673
+    },
+    {
+      "order_id": "540cd22d-f799-41e9-87c2-b93c3f97701b",
+      "user_id": "8c39d996-e141-491b-9f1c-2e363d0fc2ad",
+      "order_date": "2025-12-23",
+      "total_amount": 0.318227
+    },
+    {
+      "order_id": "2b4b1310-6c83-4a21-8fe0-53c77a562ed4",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2025-02-27",
+      "total_amount": 0.661424
+    },
+    {
+      "order_id": "715f2bcf-2e91-4272-9866-02729355c912",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2026-07-02",
+      "total_amount": 0.659112
+    },
+    {
+      "order_id": "c82bb979-863b-4b77-9212-c6118647b833",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2025-11-22",
+      "total_amount": 0.130951
+    },
+    {
+      "order_id": "672cc720-dc1c-4f7a-afa4-a83b515221e9",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2025-05-27",
+      "total_amount": 0.776089
+    },
+    {
+      "order_id": "122532f5-08c7-46aa-926b-e2b263f43b9b",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2024-08-07",
+      "total_amount": 0.786908
+    },
+    {
+      "order_id": "609881f3-3a8e-4720-b23d-85b0c82b5815",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2026-06-15",
+      "total_amount": 0.32282
+    },
+    {
+      "order_id": "2dea5dc3-3314-48da-8082-e5412d7d7a14",
+      "user_id": "2be939b0-33fa-4a1d-9075-2ecda63cc6a9",
+      "order_date": "2025-06-04",
+      "total_amount": 0.986815
+    },
+    {
+      "order_id": "8daf6d83-10ee-40da-97f0-3029a05d978a",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2026-05-25",
+      "total_amount": 0.49747
+    },
+    {
+      "order_id": "5134dc6f-6f34-4ca6-b8e1-f6b5c1e7bcc0",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2024-11-15",
+      "total_amount": 0.27555
+    },
+    {
+      "order_id": "e80c525a-1ee8-431e-855d-52feec3ae329",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2025-11-18",
+      "total_amount": 0.393442
+    },
+    {
+      "order_id": "446cf5a7-e2b3-4d9c-aac2-810f5d7e35c2",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2025-09-25",
+      "total_amount": 0.927658
+    },
+    {
+      "order_id": "954073f9-6452-4fe0-bd6e-c9f807920d9a",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2024-08-31",
+      "total_amount": 0.25391
+    },
+    {
+      "order_id": "9b092acf-d73c-4d0d-a9d3-1158d101dac3",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2024-08-27",
+      "total_amount": 0.001397
+    },
+    {
+      "order_id": "d72327b7-576a-4c25-8dbf-14e555b8184e",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2025-06-28",
+      "total_amount": 0.223234
+    },
+    {
+      "order_id": "b03aa920-169b-4a20-83b4-90a2257f2eab",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2026-05-28",
+      "total_amount": 0.09415
+    },
+    {
+      "order_id": "38b357d0-e1c3-4eee-8736-8c8d4573b8a6",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2026-01-06",
+      "total_amount": 0.564466
+    },
+    {
+      "order_id": "cdf680de-6192-4fbc-850f-7425a4e3e778",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2025-09-21",
+      "total_amount": 0.447067
+    },
+    {
+      "order_id": "4bf2beef-54ae-4b96-8091-f8a83d191ed2",
+      "user_id": "8c39d996-e141-491b-9f1c-2e363d0fc2ad",
+      "order_date": "2024-10-08",
+      "total_amount": 0.892805
+    },
+    {
+      "order_id": "49bd2bf6-ab9b-431c-8dc7-ce1dba28456d",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2026-01-20",
+      "total_amount": 0.076225
+    },
+    {
+      "order_id": "5d925342-59f4-477a-8854-1e405ec16604",
+      "user_id": "acb27e42-a05f-49cd-a809-535859ee63a4",
+      "order_date": "2026-02-13",
+      "total_amount": 0.09717
+    },
+    {
+      "order_id": "84849ad5-4d75-428e-895b-c24d3816d96c",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2025-12-01",
+      "total_amount": 0.172277
+    },
+    {
+      "order_id": "7974376e-96f9-4a90-83fe-a5ddd79c6d99",
+      "user_id": "acb27e42-a05f-49cd-a809-535859ee63a4",
+      "order_date": "2025-07-15",
+      "total_amount": 0.959787
+    },
+    {
+      "order_id": "717ab351-cd5e-432d-a91e-35057e644ff9",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2025-03-22",
+      "total_amount": 0.850653
+    },
+    {
+      "order_id": "25b5aa79-8b96-4528-9ae8-6a1c005a5618",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2025-07-13",
+      "total_amount": 0.623034
+    },
+    {
+      "order_id": "ff2c2845-ac1f-48ca-a8ba-f488c40b0753",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2025-07-13",
+      "total_amount": 0.689829
+    },
+    {
+      "order_id": "135c4add-202d-441f-84d3-76ca1771a2e4",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2026-03-16",
+      "total_amount": 0.660823
+    },
+    {
+      "order_id": "286a1ba3-0311-4dbe-adc8-8644add1c29a",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-02-14",
+      "total_amount": 0.55025
+    },
+    {
+      "order_id": "9c400815-9ccf-4217-89cd-ef8e119eaf8b",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2025-09-06",
+      "total_amount": 0.783694
+    },
+    {
+      "order_id": "01694e22-fe25-460f-9f59-e22f404a1783",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2025-11-12",
+      "total_amount": 0.016335
+    },
+    {
+      "order_id": "fcefea79-8674-4792-a91c-0fbb8357151e",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2026-04-24",
+      "total_amount": 0.035661
+    },
+    {
+      "order_id": "d80f716b-2f1f-4946-b37b-58af9d43dea9",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2025-04-09",
+      "total_amount": 0.596676
+    },
+    {
+      "order_id": "9cd8e519-84b4-4000-8f2a-923151dfd636",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2024-12-06",
+      "total_amount": 0.318861
+    },
+    {
+      "order_id": "c0972a01-ccde-49e5-b037-39245304bd70",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2025-06-26",
+      "total_amount": 0.188881
+    },
+    {
+      "order_id": "d7d46b8d-7c35-4608-8a2f-471c0d38d1ff",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2025-03-03",
+      "total_amount": 0.086198
+    },
+    {
+      "order_id": "31dafacc-78d2-4341-970e-86fdb4c420fa",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2025-07-08",
+      "total_amount": 0.828446
+    },
+    {
+      "order_id": "2b9ca1a6-cdf6-4f47-8d27-09107ab8f265",
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "order_date": "2024-12-18",
+      "total_amount": 0.126555
+    },
+    {
+      "order_id": "f513e468-ff4c-4f24-8560-422ce592d355",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2025-07-25",
+      "total_amount": 0.138618
+    },
+    {
+      "order_id": "3c8050da-ac39-4a1f-aa73-535c32b08fdc",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2024-09-29",
+      "total_amount": 0.653206
+    },
+    {
+      "order_id": "4242cde6-c0e4-4db7-87cb-4a339a5cc397",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2025-11-08",
+      "total_amount": 0.197392
+    },
+    {
+      "order_id": "1481cbf7-f7fc-497d-aa48-8f3008fc0196",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2026-06-19",
+      "total_amount": 0.988058
+    },
+    {
+      "order_id": "b630f7c7-59d4-47b5-9452-cf52f666c8e5",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-12-05",
+      "total_amount": 0.693326
+    },
+    {
+      "order_id": "b6341a39-2c64-4aa7-bbb3-c667f9b79eea",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2025-11-01",
+      "total_amount": 0.057426
+    },
+    {
+      "order_id": "b575cdb3-c46e-403a-9415-40e67c3246e2",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-12-13",
+      "total_amount": 0.278399
+    },
+    {
+      "order_id": "27dba4c9-9ceb-4c19-b868-eec12e3a0e6e",
+      "user_id": "2be939b0-33fa-4a1d-9075-2ecda63cc6a9",
+      "order_date": "2025-02-05",
+      "total_amount": 0.09811
+    },
+    {
+      "order_id": "50e59b47-e121-4a26-a5f2-aa7b82a30ecc",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2024-10-20",
+      "total_amount": 0.324637
+    },
+    {
+      "order_id": "f741e9d3-e45d-4e1d-8492-fe295f4f2eca",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2025-04-29",
+      "total_amount": 0.081521
+    },
+    {
+      "order_id": "f0c8cc0c-1688-4f33-8d81-ff3bd3f46f20",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2025-07-12",
+      "total_amount": 0.768244
+    },
+    {
+      "order_id": "3c579e3d-e643-4787-ba68-b7c9d1e6eb8d",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2025-03-09",
+      "total_amount": 0.556262
+    },
+    {
+      "order_id": "b663716b-b956-401d-a9dd-30d1263c2cf1",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2026-05-01",
+      "total_amount": 0.40323
+    },
+    {
+      "order_id": "8023035f-77b5-4dbb-a9f1-fb1083b55cd2",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2026-06-12",
+      "total_amount": 0.36229
+    },
+    {
+      "order_id": "da7f0163-2214-43e2-b20b-0a94887f4e55",
+      "user_id": "acb27e42-a05f-49cd-a809-535859ee63a4",
+      "order_date": "2026-03-01",
+      "total_amount": 0.750178
+    },
+    {
+      "order_id": "88d801af-1be9-40e2-889c-9b21a303d6be",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2025-08-24",
+      "total_amount": 0.127437
+    },
+    {
+      "order_id": "56ac443f-6084-409a-a6b4-a24699f4404b",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2024-08-23",
+      "total_amount": 0.847337
+    },
+    {
+      "order_id": "ea919f6e-630f-401c-8323-cb0d268170d6",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2024-12-06",
+      "total_amount": 0.231299
+    },
+    {
+      "order_id": "2bd4021b-2a6c-4250-84e2-0d04a62a3554",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2026-06-27",
+      "total_amount": 0.936434
+    },
+    {
+      "order_id": "42f47aa5-a7a0-401f-9c92-44229f00a0d4",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2026-07-20",
+      "total_amount": 0.580782
+    },
+    {
+      "order_id": "02c1d1a5-3627-4995-856c-a4efa07aa830",
+      "user_id": "acb27e42-a05f-49cd-a809-535859ee63a4",
+      "order_date": "2025-01-15",
+      "total_amount": 0.491033
+    },
+    {
+      "order_id": "78e1dc65-d096-4cc3-9de3-b6dd1faf385d",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2026-02-16",
+      "total_amount": 0.362771
+    },
+    {
+      "order_id": "19f95fa6-e29f-475d-a099-11614c7bba35",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2025-09-02",
+      "total_amount": 0.849114
+    },
+    {
+      "order_id": "ddc6c449-d4ec-475d-982a-e0d7d8c46c34",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2025-01-15",
+      "total_amount": 0.925925
+    },
+    {
+      "order_id": "92f395ce-68ad-4f44-860b-df1adb8a3b01",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2025-06-30",
+      "total_amount": 0.847133
+    },
+    {
+      "order_id": "b27c818f-df5b-415d-be98-cfcf278103f6",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2025-05-05",
+      "total_amount": 0.666436
+    },
+    {
+      "order_id": "1836a22f-83c3-4717-9423-80929e1062c9",
+      "user_id": "2be939b0-33fa-4a1d-9075-2ecda63cc6a9",
+      "order_date": "2025-06-07",
+      "total_amount": 0.245027
+    },
+    {
+      "order_id": "4d78dcba-9892-4e6c-8699-5babee1211ef",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2025-05-15",
+      "total_amount": 0.442337
+    },
+    {
+      "order_id": "377300aa-f6af-47a8-9579-07b7c959083b",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2025-11-23",
+      "total_amount": 0.020632
+    },
+    {
+      "order_id": "6c34125d-b742-4eec-a9aa-530dc6d5f064",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2026-07-19",
+      "total_amount": 0.693356
+    },
+    {
+      "order_id": "6d2b629b-3234-44f2-b1da-f8c31208cc60",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2025-06-08",
+      "total_amount": 0.681148
+    },
+    {
+      "order_id": "c50990be-8940-466f-ae48-4c00a043e7fc",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2026-04-28",
+      "total_amount": 0.221047
+    },
+    {
+      "order_id": "75cf8e19-195f-4b53-968f-a8b0e02691d5",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2024-10-10",
+      "total_amount": 0.514225
+    },
+    {
+      "order_id": "ada5f0b8-f70a-44b1-aa93-798f09e70311",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2026-03-30",
+      "total_amount": 0.803777
+    },
+    {
+      "order_id": "e9b552ec-51cb-4d59-8054-023f69bf8feb",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2024-09-29",
+      "total_amount": 0.359522
+    },
+    {
+      "order_id": "9a7e4aac-c122-443e-86a7-0f49e89fcf30",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2026-03-13",
+      "total_amount": 0.090391
+    },
+    {
+      "order_id": "372ddcf1-39d3-40aa-900e-8e8455574a87",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2025-11-05",
+      "total_amount": 0.533171
+    },
+    {
+      "order_id": "510227da-3621-4a22-a056-12459e9d5fcf",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2024-08-01",
+      "total_amount": 0.157356
+    },
+    {
+      "order_id": "666719fe-76e2-4274-b8be-19930fff7674",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2026-02-22",
+      "total_amount": 0.745349
+    },
+    {
+      "order_id": "08605037-d6bc-4b9e-ba1b-f1e003b5c8b3",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2025-11-30",
+      "total_amount": 0.817458
+    },
+    {
+      "order_id": "4ea02b83-e622-475a-94fd-b4cdc9d9e728",
+      "user_id": "acb27e42-a05f-49cd-a809-535859ee63a4",
+      "order_date": "2026-01-18",
+      "total_amount": 0.325952
+    },
+    {
+      "order_id": "6599b3b9-61fe-4bb0-aae7-215806ce4e44",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2024-11-11",
+      "total_amount": 0.374809
+    },
+    {
+      "order_id": "395c0fa4-9b0f-4786-85e5-f4ef0c176b6c",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2025-11-08",
+      "total_amount": 0.812874
+    },
+    {
+      "order_id": "870ed455-fc3a-4e27-bfc3-5902a43e9791",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2026-07-20",
+      "total_amount": 0.53321
+    },
+    {
+      "order_id": "adcb08a4-88c3-4267-8c28-44d368f685c4",
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "order_date": "2025-01-07",
+      "total_amount": 0.772217
+    },
+    {
+      "order_id": "7f2195e8-7e9f-4524-b3f7-5672a0998894",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2025-04-02",
+      "total_amount": 0.036951
+    },
+    {
+      "order_id": "f9471939-95a6-4427-8c02-86abe52eea4a",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2025-01-07",
+      "total_amount": 0.8292
+    },
+    {
+      "order_id": "669a7632-2217-47e7-9e6f-78ed7888dc56",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2025-05-07",
+      "total_amount": 0.73909
+    },
+    {
+      "order_id": "1a3801cd-dd9b-476c-a7cc-7edb8330e9cb",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2025-07-03",
+      "total_amount": 0.120064
+    },
+    {
+      "order_id": "db067284-90dd-4e63-86c2-d257cf89bbb7",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2026-06-07",
+      "total_amount": 0.090561
+    },
+    {
+      "order_id": "439833b6-f6d0-4734-921d-c3cee46b7d61",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2025-06-05",
+      "total_amount": 0.535894
+    },
+    {
+      "order_id": "06872f55-ab3a-4e1f-9337-61fb48f9dcdb",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2025-06-09",
+      "total_amount": 0.60831
+    },
+    {
+      "order_id": "95e4891c-bb88-4677-8133-d9128b8098e3",
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "order_date": "2025-01-10",
+      "total_amount": 0.335398
+    },
+    {
+      "order_id": "b5881c0c-fcc4-4e81-b994-1ec503f21938",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2024-11-15",
+      "total_amount": 0.348285
+    },
+    {
+      "order_id": "ba0fc092-4648-449d-b7c7-82223e0c5804",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2024-08-24",
+      "total_amount": 0.602413
+    },
+    {
+      "order_id": "3e8b3bc9-cc40-4d8b-a100-b4effe76accf",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2024-07-29",
+      "total_amount": 0.572645
+    },
+    {
+      "order_id": "87ecd475-1964-4125-8949-00973524f5ff",
+      "user_id": "2be939b0-33fa-4a1d-9075-2ecda63cc6a9",
+      "order_date": "2026-02-06",
+      "total_amount": 0.872352
+    },
+    {
+      "order_id": "74f24797-d7a2-4567-9fb4-aa661ce6d798",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2024-12-16",
+      "total_amount": 0.082236
+    },
+    {
+      "order_id": "401929d8-c3c9-45e6-921f-ac09da362255",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2025-08-13",
+      "total_amount": 0.440815
+    },
+    {
+      "order_id": "aa0b411a-dcfc-439a-9aed-ed183f5901e4",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2026-04-27",
+      "total_amount": 0.113868
+    },
+    {
+      "order_id": "f77de4d8-b742-40cd-bb01-695bf478f714",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2026-05-11",
+      "total_amount": 0.516934
+    },
+    {
+      "order_id": "0adad386-31f3-4c3c-a767-c61228b5904a",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2026-07-19",
+      "total_amount": 0.822285
+    },
+    {
+      "order_id": "a4b23b02-a95e-464a-9894-b65abc4df70f",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2026-01-04",
+      "total_amount": 0.963751
+    },
+    {
+      "order_id": "98973991-6d03-4843-9d8d-db913bebf11f",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2025-04-24",
+      "total_amount": 0.720908
+    },
+    {
+      "order_id": "a3913849-3ce3-4a63-9f03-998df3735edb",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2024-12-13",
+      "total_amount": 0.383428
+    },
+    {
+      "order_id": "8b6b396b-b694-4979-9b61-e1e163c4d1c3",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2026-04-16",
+      "total_amount": 0.430003
+    },
+    {
+      "order_id": "d19660e8-fd65-4b14-941c-88b391de7fe0",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-04-07",
+      "total_amount": 0.619192
+    },
+    {
+      "order_id": "adb23d90-c327-4bb7-bc0d-9c019ad11a0d",
+      "user_id": "8c39d996-e141-491b-9f1c-2e363d0fc2ad",
+      "order_date": "2026-03-31",
+      "total_amount": 0.657624
+    },
+    {
+      "order_id": "268e63d0-e5b0-43fc-90e7-f9fddb919691",
+      "user_id": "acb27e42-a05f-49cd-a809-535859ee63a4",
+      "order_date": "2024-07-31",
+      "total_amount": 0.942972
+    },
+    {
+      "order_id": "4fd2d196-bed0-41e8-b982-d3f23bea9b4b",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2024-10-17",
+      "total_amount": 0.60059
+    },
+    {
+      "order_id": "4bf27069-960b-4396-9183-c5d9ab87fda0",
+      "user_id": "2be939b0-33fa-4a1d-9075-2ecda63cc6a9",
+      "order_date": "2025-12-04",
+      "total_amount": 0.624782
+    },
+    {
+      "order_id": "9f381924-5afd-437e-abd9-f727189d78ae",
+      "user_id": "8c39d996-e141-491b-9f1c-2e363d0fc2ad",
+      "order_date": "2025-10-29",
+      "total_amount": 0.685022
+    },
+    {
+      "order_id": "2046adc0-2b08-49b2-9f1a-e68abf83cfc9",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2026-01-01",
+      "total_amount": 0.047856
+    },
+    {
+      "order_id": "b05edb86-6ec0-4c5d-aed4-a660cf23777e",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2024-08-25",
+      "total_amount": 0.03573
+    },
+    {
+      "order_id": "7ebb61e7-4339-4448-b4ee-53364a29e7e2",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2026-07-12",
+      "total_amount": 0.779104
+    },
+    {
+      "order_id": "171ab9e3-ca96-47b2-a593-2f00a116fbbd",
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "order_date": "2025-12-12",
+      "total_amount": 0.541106
+    },
+    {
+      "order_id": "0b0c4d68-9835-4f57-a7ad-cfa4b1a36931",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2025-11-11",
+      "total_amount": 0.857339
+    },
+    {
+      "order_id": "e0ca12cc-82f3-4017-ba28-400eb04f0a35",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2025-04-01",
+      "total_amount": 0.005796
+    },
+    {
+      "order_id": "3a7cdf0b-558e-402e-a658-5ad337daae48",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2026-02-28",
+      "total_amount": 0.260656
+    },
+    {
+      "order_id": "6678a0f3-2801-4960-ac2d-6ae87381e8f8",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2026-05-13",
+      "total_amount": 0.827779
+    },
+    {
+      "order_id": "71896bb5-950d-42eb-b7ae-9e85016eb294",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2025-07-24",
+      "total_amount": 0.278177
+    },
+    {
+      "order_id": "d2ed1c23-3b79-4152-9325-784f67e23976",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2026-03-22",
+      "total_amount": 0.09845
+    },
+    {
+      "order_id": "1ff70b0a-358f-4a14-8629-5103f8bbeb7e",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2025-11-09",
+      "total_amount": 0.787714
+    },
+    {
+      "order_id": "18642396-e06e-416f-9786-a92ae8054fbf",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2026-06-19",
+      "total_amount": 0.837787
+    },
+    {
+      "order_id": "0c256d61-ffaa-430b-8a29-94eb8c9a8bb7",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2025-07-15",
+      "total_amount": 0.365467
+    },
+    {
+      "order_id": "9f1d22a5-edf9-4b48-8af0-a6c675da1fc7",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2025-06-10",
+      "total_amount": 0.602623
+    },
+    {
+      "order_id": "ba53c6e5-b194-4630-9ce4-3496a9d27a6f",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2026-03-17",
+      "total_amount": 0.840644
+    },
+    {
+      "order_id": "1f4c42f0-9774-4642-96cf-bbf647eec0fd",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2025-12-03",
+      "total_amount": 0.181745
+    },
+    {
+      "order_id": "0c47b403-cf7d-47c0-a659-1b15708bf801",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2024-07-29",
+      "total_amount": 0.894187
+    },
+    {
+      "order_id": "62d95959-d527-49c4-a338-82b234659255",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2026-04-30",
+      "total_amount": 0.712188
+    },
+    {
+      "order_id": "97d2c6fd-ea41-4d56-86c8-18cd0fe056c3",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2025-07-04",
+      "total_amount": 0.427392
+    },
+    {
+      "order_id": "72745552-4127-4713-9db7-822820542f53",
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "order_date": "2026-07-03",
+      "total_amount": 0.849315
+    },
+    {
+      "order_id": "c5993a9a-3d5c-4fba-af1b-e9866a33e2a2",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2024-12-13",
+      "total_amount": 0.628749
+    },
+    {
+      "order_id": "09522e05-8361-475a-b5c1-48d1a5e6db89",
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "order_date": "2026-06-07",
+      "total_amount": 0.384152
+    },
+    {
+      "order_id": "31bff67c-19b1-488f-a4fc-1bf154631a67",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2025-11-14",
+      "total_amount": 0.405482
+    },
+    {
+      "order_id": "8f8264d0-1025-471b-b37c-b49be190df17",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2025-09-14",
+      "total_amount": 0.013496
+    },
+    {
+      "order_id": "92000ae0-706a-42f3-9c79-fc53bf9749fa",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2025-02-13",
+      "total_amount": 0.687122
+    },
+    {
+      "order_id": "3b788d9d-c5b0-408c-8b76-e51f504bd08a",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2024-08-11",
+      "total_amount": 0.236756
+    },
+    {
+      "order_id": "3af16197-beb8-4858-9fee-b0157299d6f6",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2025-03-21",
+      "total_amount": 0.740324
+    },
+    {
+      "order_id": "1c49fe45-2ff4-4234-9dc0-873166f81d05",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2024-10-13",
+      "total_amount": 0.812084
+    },
+    {
+      "order_id": "5b5c63c6-24ec-4a03-89aa-d18fc2c9164e",
+      "user_id": "acb27e42-a05f-49cd-a809-535859ee63a4",
+      "order_date": "2026-04-18",
+      "total_amount": 0.764788
+    },
+    {
+      "order_id": "8e762d6e-b7ff-4fdd-9470-8012f31a1985",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2025-09-07",
+      "total_amount": 0.601732
+    },
+    {
+      "order_id": "04ec149d-0267-4154-9996-d33369d7d97d",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2025-12-07",
+      "total_amount": 0.204538
+    },
+    {
+      "order_id": "295b057c-5990-4cf5-8fee-7f8d17c3a092",
+      "user_id": "2be939b0-33fa-4a1d-9075-2ecda63cc6a9",
+      "order_date": "2026-02-11",
+      "total_amount": 0.873396
+    },
+    {
+      "order_id": "7ad2602b-6e45-4fad-9462-404aa4a8310b",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2025-01-23",
+      "total_amount": 0.668153
+    },
+    {
+      "order_id": "c9158819-d612-4c22-a947-ca2b944f1be4",
+      "user_id": "acb27e42-a05f-49cd-a809-535859ee63a4",
+      "order_date": "2025-12-01",
+      "total_amount": 0.379502
+    },
+    {
+      "order_id": "4c8abfa3-6b44-43de-933f-ea29afd69d68",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2024-11-26",
+      "total_amount": 0.110081
+    },
+    {
+      "order_id": "071cef36-1122-4d70-9b32-900d97a78c64",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2025-04-18",
+      "total_amount": 0.184797
+    },
+    {
+      "order_id": "8ddddd2c-55ac-406f-a0cb-faf46ceb674b",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2026-05-04",
+      "total_amount": 0.149151
+    },
+    {
+      "order_id": "d3064ba3-58a3-4528-b85d-b2b76ec4f75f",
+      "user_id": "2be939b0-33fa-4a1d-9075-2ecda63cc6a9",
+      "order_date": "2025-01-06",
+      "total_amount": 0.410867
+    },
+    {
+      "order_id": "6283b13c-0adb-4db4-9e43-4f8a21335a52",
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "order_date": "2026-05-31",
+      "total_amount": 0.001862
+    },
+    {
+      "order_id": "2548952f-ab1d-4f7a-94f8-1199c7d579f6",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2026-01-07",
+      "total_amount": 0.464303
+    },
+    {
+      "order_id": "69324004-7474-4501-8298-7ed744f69317",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2025-05-09",
+      "total_amount": 0.112471
+    },
+    {
+      "order_id": "84e4ace4-5887-45bd-8860-897d06e0645c",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-11-27",
+      "total_amount": 0.199797
+    },
+    {
+      "order_id": "d33bc1ee-33a8-4069-a743-731c8e8b16c4",
+      "user_id": "2be939b0-33fa-4a1d-9075-2ecda63cc6a9",
+      "order_date": "2024-12-16",
+      "total_amount": 0.626703
+    },
+    {
+      "order_id": "670e06cf-032b-42ed-89f5-520259b02ae4",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2026-06-13",
+      "total_amount": 0.443887
+    },
+    {
+      "order_id": "f00cdffd-0dc8-4077-9021-b7eacefa55c0",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2024-11-29",
+      "total_amount": 0.249208
+    },
+    {
+      "order_id": "4790d581-e7ec-44bf-9f62-b749db833eb4",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2025-09-20",
+      "total_amount": 0.610094
+    },
+    {
+      "order_id": "25cf4c21-8dd3-4bae-a565-04c50624aab2",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2026-05-20",
+      "total_amount": 0.866363
+    },
+    {
+      "order_id": "7fb91a8c-33b5-4ace-ac86-9acca4e032bc",
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "order_date": "2024-12-25",
+      "total_amount": 0.159136
+    },
+    {
+      "order_id": "58bcef18-36f6-4ee9-ab60-7ecbc9302d6d",
+      "user_id": "acb27e42-a05f-49cd-a809-535859ee63a4",
+      "order_date": "2025-10-23",
+      "total_amount": 0.989863
+    },
+    {
+      "order_id": "91879613-b159-4081-aba1-b9ef3fbec1e6",
+      "user_id": "acb27e42-a05f-49cd-a809-535859ee63a4",
+      "order_date": "2025-12-20",
+      "total_amount": 0.490087
+    },
+    {
+      "order_id": "621797ed-4ee8-4381-8908-c39fc5a5bfb7",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2026-04-17",
+      "total_amount": 0.804935
+    },
+    {
+      "order_id": "8c06beed-8199-41b9-a29f-a0b8cbb6e067",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2025-01-12",
+      "total_amount": 0.835185
+    },
+    {
+      "order_id": "7c536327-9c1c-4975-b345-6654b915735d",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2025-02-18",
+      "total_amount": 0.67083
+    },
+    {
+      "order_id": "52a4f7d9-557e-4ef3-8727-7bba70d56579",
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "order_date": "2025-01-06",
+      "total_amount": 0.354826
+    },
+    {
+      "order_id": "50cd1c23-4c4b-4f88-8180-60f66926d94a",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2026-02-06",
+      "total_amount": 0.199823
+    },
+    {
+      "order_id": "9adbaf72-087b-46a6-aa4f-c2831601e187",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2024-11-29",
+      "total_amount": 0.942184
+    },
+    {
+      "order_id": "515b4f7d-a819-4ce1-88fb-876c67cbfdca",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-03-03",
+      "total_amount": 0.415322
+    },
+    {
+      "order_id": "3bd19978-784c-4c95-ae33-2c0bf4dcb80f",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2025-09-03",
+      "total_amount": 0.333141
+    },
+    {
+      "order_id": "32e23f52-ab15-4d2d-8826-d6b441204023",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2024-11-11",
+      "total_amount": 0.014843
+    },
+    {
+      "order_id": "938e0744-0b2c-4eff-8416-0d367ae8d825",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2025-08-28",
+      "total_amount": 0.295049
+    },
+    {
+      "order_id": "68a90314-e141-459c-a20a-4b8f91ada7e7",
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "order_date": "2026-02-13",
+      "total_amount": 0.184975
+    },
+    {
+      "order_id": "29328640-124f-459d-8ca5-dba8abb9ef3d",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2026-06-01",
+      "total_amount": 0.738466
+    },
+    {
+      "order_id": "7c5a4b33-1fca-409c-a7e3-1b0cb730465e",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2026-06-05",
+      "total_amount": 0.901473
+    },
+    {
+      "order_id": "97d2ebad-710a-4857-85aa-9966c6c5f7dc",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2025-08-25",
+      "total_amount": 0.697277
+    },
+    {
+      "order_id": "a0e59dc9-9187-4a15-a815-b70ed58fa77a",
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "order_date": "2024-07-28",
+      "total_amount": 0.683513
+    },
+    {
+      "order_id": "c6e82b5d-b760-431c-99cd-768cbc48e76e",
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "order_date": "2024-08-20",
+      "total_amount": 0.046158
+    },
+    {
+      "order_id": "bd540eab-2456-4246-83cf-2186e334dbf9",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2025-02-04",
+      "total_amount": 0.494852
+    },
+    {
+      "order_id": "59d70746-09b3-44bf-9e97-329c01b445c3",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2026-01-18",
+      "total_amount": 0.683859
+    },
+    {
+      "order_id": "352095fb-01fd-41f6-b185-4967eacadd54",
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "order_date": "2025-11-18",
+      "total_amount": 0.426421
+    },
+    {
+      "order_id": "921892a2-035a-4ebf-b151-b2a6548a3a7c",
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "order_date": "2025-10-31",
+      "total_amount": 0.503941
+    },
+    {
+      "order_id": "f6b9dfe1-e8d7-4e76-b967-b649c9af9f9c",
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "order_date": "2026-05-05",
+      "total_amount": 0.818114
+    },
+    {
+      "order_id": "b0b26200-7268-4814-92ed-bdbd07e82219",
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "order_date": "2024-10-19",
+      "total_amount": 0.59109
+    },
+    {
+      "order_id": "797264c9-0e24-42cc-b440-27e2e8dcfd42",
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "order_date": "2025-02-26",
+      "total_amount": 0.984079
+    },
+    {
+      "order_id": "7c1aee08-a283-4d6b-a683-fbbbb55a4efc",
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "order_date": "2025-08-17",
+      "total_amount": 0.611445
+    },
+    {
+      "order_id": "e49533a6-ec1b-40a5-91f1-31f8630564dd",
+      "user_id": "8c39d996-e141-491b-9f1c-2e363d0fc2ad",
+      "order_date": "2024-12-11",
+      "total_amount": 0.31672
+    },
+    {
+      "order_id": "b74184a6-e130-4891-9d7b-a7cf7f27c48b",
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "order_date": "2025-01-23",
+      "total_amount": 0.22289
+    },
+    {
+      "order_id": "cbd79c3c-9be9-4127-b076-173771fb521d",
+      "user_id": "8c39d996-e141-491b-9f1c-2e363d0fc2ad",
+      "order_date": "2025-07-28",
+      "total_amount": 0.2856
+    },
+    {
+      "order_id": "7957a3c4-da11-4cb7-9e8f-fdf5b703a25b",
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "order_date": "2025-01-05",
+      "total_amount": 0.160156
+    },
+    {
+      "order_id": "d6e61fa0-7428-49be-beef-bbb6a99c0f41",
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "order_date": "2025-07-22",
+      "total_amount": 0.361668
+    },
+    {
+      "order_id": "dae68255-2415-4843-a431-f0b8605f44a9",
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "order_date": "2026-06-14",
+      "total_amount": 0.918169
+    }
+  ]
+}

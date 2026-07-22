@@ -1,0 +1,114 @@
+{
+  "database_name": "try_2_database",
+  "table_name": "users",
+  "data": [
+    {
+      "user_id": "e33d56da-f5dc-4a2b-9705-768a5e3e72ca",
+      "first_name": "Stephanie",
+      "last_name": "Brandt",
+      "email": "danielflynn@example.com"
+    },
+    {
+      "user_id": "2be939b0-33fa-4a1d-9075-2ecda63cc6a9",
+      "first_name": "Preston",
+      "last_name": "Meadows",
+      "email": "emorales@example.net"
+    },
+    {
+      "user_id": "e6d53a03-da15-4edf-8ecd-fbf36ca46574",
+      "first_name": "William",
+      "last_name": "Bishop",
+      "email": "tcooper@example.net"
+    },
+    {
+      "user_id": "12c7906d-f6a0-4d83-a347-66b8d4e3d0de",
+      "first_name": "Hailey",
+      "last_name": "Ballard",
+      "email": "millersamantha@example.net"
+    },
+    {
+      "user_id": "627c5ee6-63cd-4215-880d-df188cad102c",
+      "first_name": "Angela",
+      "last_name": "Douglas",
+      "email": "flowersjoshua@example.org"
+    },
+    {
+      "user_id": "3f631f6f-0ab6-4a67-b360-13c840404905",
+      "first_name": "Justin",
+      "last_name": "Reed",
+      "email": "walkerjacob@example.org"
+    },
+    {
+      "user_id": "10b4b3d5-d98e-4626-b539-7c4f1eae4513",
+      "first_name": "Chad",
+      "last_name": "Stokes",
+      "email": "frodriguez@example.org"
+    },
+    {
+      "user_id": "bba22aeb-11e4-4efe-8a72-2035317977db",
+      "first_name": "Ryan",
+      "last_name": "Carter",
+      "email": "jacquelinecurry@example.net"
+    },
+    {
+      "user_id": "4d2c0cab-ae47-4b16-a178-4e92a28b199d",
+      "first_name": "Ryan",
+      "last_name": "Johns",
+      "email": "qbarnes@example.com"
+    },
+    {
+      "user_id": "f938c80e-23ce-480f-8feb-5266edb9f376",
+      "first_name": "Beth",
+      "last_name": "Kane",
+      "email": "donald56@example.org"
+    },
+    {
+      "user_id": "8c39d996-e141-491b-9f1c-2e363d0fc2ad",
+      "first_name": "Kathy",
+      "last_name": "Alexander",
+      "email": "ismith@example.org"
+    },
+    {
+      "user_id": "acb27e42-a05f-49cd-a809-535859ee63a4",
+      "first_name": "Candace",
+      "last_name": "Jones",
+      "email": "broberts@example.org"
+    },
+    {
+      "user_id": "ce7baa49-8187-4287-ad45-6ddbd834a046",
+      "first_name": "Virginia",
+      "last_name": "Sanchez",
+      "email": "cody21@example.com"
+    },
+    {
+      "user_id": "7ed87120-aefd-40d4-ba8e-8e56e1df7ba8",
+      "first_name": "Bethany",
+      "last_name": "Poole",
+      "email": "walterssarah@example.org"
+    },
+    {
+      "user_id": "ed53953a-6751-407d-853d-6fae07bb99f3",
+      "first_name": "Julie",
+      "last_name": "Fernandez",
+      "email": "pgreen@example.com"
+    },
+    {
+      "user_id": "266605ff-8503-4e66-85f0-fb9a4d98c87d",
+      "first_name": "Dominic",
+      "last_name": "Mullins",
+      "email": "nicholas26@example.com"
+    },
+    {
+      "user_id": "dc93d55b-e2ba-4c36-b935-15aa7125aa83",
+      "first_name": "Thomas",
+      "last_name": "Frank",
+      "email": "angela47@example.org"
+    },
+    {
+      "user_id": "135f82b7-89b7-407f-919b-14483a558c53",
+      "first_name": "Stephen",
+      "last_name": "Roberts",
+      "email": "ronniegarcia@example.net"
+    }
+  ]
+}

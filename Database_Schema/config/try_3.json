@@ -1,0 +1,99 @@
+{
+    "database_name": "try_3_database",
+    "tables": [
+        {
+            "table_name": "users",
+            "columns": [
+                {
+                    "name": "user_id",
+                    "type": "string"
+                },
+                {
+                    "name": "first_name",
+                    "type": "string"
+                },
+                {
+                    "name": "last_name",
+                    "type": "string"
+                },
+                {
+                    "name": "date_of_birth",
+                    "type": "date"
+                },
+                {
+                    "name": "phone_number",
+                    "type": "varchar(10)"
+                },
+                {
+                    "name": "email",
+                    "type": "varchar"
+                },
+                {
+                    "name": "sex",
+                    "type": "string"
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp" 
+                },
+                {
+                    "name": "updated_at",
+                    "type": "timestamp"
+                },
+                {
+                    "name": "is_active",
+                    "type": "boolean"
+                }
+            ]
+        },
+        {
+            "table_name": "customer",
+            "columns": [
+                {
+                    "name": "customer_id",
+                    "type": "string"
+                },
+                {
+                    "name": "customer_code",
+                    "type": "string"
+                },
+                {
+                    "name": "customer_name",
+                    "type": "string"
+                },
+                {
+                    "name": "height",
+                    "type": "float"
+                },
+                {
+                    "name": "weight",
+                    "type": "float"       
+                },
+                {
+                    "name": "default_weight",
+                    "type": "decimal"                
+                },
+                {
+                    "name": "version_number",
+                    "type": "string"
+                },
+                {
+                    "name": "is_active",
+                    "type": "boolean"
+                },
+                {
+                    "name": "effective_from",
+                    "type": "timestamp"
+                },
+                {
+                    "name": "effective_to",
+                    "type": "timestamp"
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp"    
+                }
+            ]
+        }
+    ]
+}

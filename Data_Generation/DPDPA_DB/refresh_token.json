@@ -1,0 +1,1006 @@
+{
+  "database_name": "dpdpa_database",
+  "table_name": "refresh_token",
+  "data": [
+    {
+      "refresh_token_id": "4c8bddd7-05f6-4572-9228-71eb81631eb5",
+      "token_id": "history",
+      "user_id": "980fb553-cdc0-4436-b996-4772efa0bbc3",
+      "token_hash": "factor",
+      "is_revoked": true,
+      "issued_at": "2025-01-16 04:44:04",
+      "expires_at": "2025-09-07 23:27:05",
+      "revoked_at": "2025-03-25 20:44:46"
+    },
+    {
+      "refresh_token_id": "e90f9509-bcaa-4834-973a-acb386c78790",
+      "token_id": "government",
+      "user_id": "cb3ceb12-8ae0-4ac3-8c0e-a1c674eaccd0",
+      "token_hash": "position",
+      "is_revoked": false,
+      "issued_at": "2024-10-25 01:10:12",
+      "expires_at": "2026-07-20 08:28:25",
+      "revoked_at": "2025-02-27 05:44:58"
+    },
+    {
+      "refresh_token_id": "03c8ce6e-1f73-4a97-8567-5e48a50137ac",
+      "token_id": "become",
+      "user_id": "dc2dcde0-d990-4595-b743-108330f36a85",
+      "token_hash": "central",
+      "is_revoked": true,
+      "issued_at": "2025-08-04 21:41:32",
+      "expires_at": "2024-10-31 04:17:09",
+      "revoked_at": "2026-04-07 14:55:03"
+    },
+    {
+      "refresh_token_id": "0128a8f2-b72b-4259-8924-d1b7b15101d8",
+      "token_id": "oil",
+      "user_id": "097ace6e-b459-4201-9679-e1cd7c0b3af9",
+      "token_hash": "do",
+      "is_revoked": true,
+      "issued_at": "2025-05-03 22:48:06",
+      "expires_at": "2025-08-08 08:58:40",
+      "revoked_at": "2026-05-13 10:43:00"
+    },
+    {
+      "refresh_token_id": "22a77ef8-fe65-4e40-9724-014990739f4e",
+      "token_id": "environment",
+      "user_id": "dc2dcde0-d990-4595-b743-108330f36a85",
+      "token_hash": "much",
+      "is_revoked": true,
+      "issued_at": "2026-04-08 10:06:43",
+      "expires_at": "2026-06-02 23:54:14",
+      "revoked_at": "2024-08-30 01:50:59"
+    },
+    {
+      "refresh_token_id": "e92640fd-ce29-4e3c-87c0-fe37dfa6e901",
+      "token_id": "outside",
+      "user_id": "a5cadcd9-65d8-4ecc-a40a-33e42501b9a0",
+      "token_hash": "quality",
+      "is_revoked": false,
+      "issued_at": "2025-08-11 01:13:49",
+      "expires_at": "2026-07-18 07:47:33",
+      "revoked_at": "2024-11-01 10:07:57"
+    },
+    {
+      "refresh_token_id": "1c0a139c-6916-43e9-b0f5-1903b4d230fe",
+      "token_id": "early",
+      "user_id": "884fa7a0-838b-4f32-a0a2-8a1139f5a84c",
+      "token_hash": "business",
+      "is_revoked": false,
+      "issued_at": "2024-10-07 02:36:18",
+      "expires_at": "2026-07-13 13:44:52",
+      "revoked_at": "2025-07-06 22:01:18"
+    },
+    {
+      "refresh_token_id": "3bf590ab-75f9-41c5-9268-9489e4d0def9",
+      "token_id": "ask",
+      "user_id": "87bbb70e-c09c-4824-9fc7-dc06cfa8bd71",
+      "token_hash": "cup",
+      "is_revoked": true,
+      "issued_at": "2024-10-24 07:34:26",
+      "expires_at": "2025-07-02 04:29:37",
+      "revoked_at": "2026-07-22 16:40:37"
+    },
+    {
+      "refresh_token_id": "1ea3a0b4-3150-4d36-bf17-99aa695a9a39",
+      "token_id": "including",
+      "user_id": "c39e91d8-3c12-4b12-8ff0-f6eabdbe310b",
+      "token_hash": "then",
+      "is_revoked": false,
+      "issued_at": "2025-10-17 21:59:52",
+      "expires_at": "2025-01-20 13:20:00",
+      "revoked_at": "2024-12-13 07:46:06"
+    },
+    {
+      "refresh_token_id": "4a483f2e-32fe-4e81-a86e-5cb01f8404f9",
+      "token_id": "hundred",
+      "user_id": "c52a4056-ca16-41e5-ad00-d8e880be3d98",
+      "token_hash": "outside",
+      "is_revoked": false,
+      "issued_at": "2025-07-23 08:05:12",
+      "expires_at": "2024-12-03 21:49:20",
+      "revoked_at": "2026-06-28 23:31:00"
+    },
+    {
+      "refresh_token_id": "10fe8e78-ada0-48d1-a925-287ada4477f0",
+      "token_id": "standard",
+      "user_id": "ef8f7e97-f26c-4afc-a705-ade9e30caddd",
+      "token_hash": "least",
+      "is_revoked": true,
+      "issued_at": "2025-12-30 14:21:21",
+      "expires_at": "2024-10-14 21:06:38",
+      "revoked_at": "2025-08-12 00:26:56"
+    },
+    {
+      "refresh_token_id": "0db76a9c-eb4f-4c02-a0ec-1ef168c4caf9",
+      "token_id": "great",
+      "user_id": "65f23119-e872-4530-9102-cbd8c5fe4177",
+      "token_hash": "far",
+      "is_revoked": true,
+      "issued_at": "2026-03-25 09:31:00",
+      "expires_at": "2025-12-26 07:20:46",
+      "revoked_at": "2026-05-17 15:33:12"
+    },
+    {
+      "refresh_token_id": "56baddf8-4a4e-4498-b155-61776e56ec83",
+      "token_id": "fall",
+      "user_id": "3a082965-6d03-4305-a29e-c49ff79d577b",
+      "token_hash": "defense",
+      "is_revoked": false,
+      "issued_at": "2025-11-03 16:22:52",
+      "expires_at": "2026-05-29 05:40:54",
+      "revoked_at": "2025-08-28 04:05:51"
+    },
+    {
+      "refresh_token_id": "ac135237-c9f5-478d-b29a-694f8ef2fbb8",
+      "token_id": "exactly",
+      "user_id": "65f23119-e872-4530-9102-cbd8c5fe4177",
+      "token_hash": "nature",
+      "is_revoked": true,
+      "issued_at": "2026-03-25 00:28:38",
+      "expires_at": "2026-04-05 01:59:25",
+      "revoked_at": "2025-12-12 06:58:26"
+    },
+    {
+      "refresh_token_id": "d0b4dd5d-2fae-4bb6-8f50-4a7ba77be4c9",
+      "token_id": "experience",
+      "user_id": "774a900e-2b50-4f9c-9e01-567f9d1a3994",
+      "token_hash": "edge",
+      "is_revoked": false,
+      "issued_at": "2025-02-27 20:23:03",
+      "expires_at": "2024-08-21 03:41:32",
+      "revoked_at": "2025-05-19 04:31:26"
+    },
+    {
+      "refresh_token_id": "6dc0b6cb-5ae9-47d5-a2fc-12073816fb4b",
+      "token_id": "we",
+      "user_id": "e86760b3-2f6a-409f-b4ac-0d96c22360ea",
+      "token_hash": "dark",
+      "is_revoked": true,
+      "issued_at": "2026-01-17 01:30:16",
+      "expires_at": "2024-07-30 17:20:24",
+      "revoked_at": "2025-05-25 04:53:24"
+    },
+    {
+      "refresh_token_id": "f6fc758d-5ab1-4f36-9193-2ac22d17fc06",
+      "token_id": "land",
+      "user_id": "c52a4056-ca16-41e5-ad00-d8e880be3d98",
+      "token_hash": "standard",
+      "is_revoked": false,
+      "issued_at": "2024-11-16 14:13:57",
+      "expires_at": "2025-07-28 06:16:40",
+      "revoked_at": "2026-04-27 01:54:49"
+    },
+    {
+      "refresh_token_id": "ff9fd385-cf7b-4f9b-91ac-638dfe19c9ba",
+      "token_id": "protect",
+      "user_id": "884fa7a0-838b-4f32-a0a2-8a1139f5a84c",
+      "token_hash": "among",
+      "is_revoked": false,
+      "issued_at": "2026-01-09 12:06:55",
+      "expires_at": "2025-03-28 02:53:52",
+      "revoked_at": "2024-09-02 14:04:05"
+    },
+    {
+      "refresh_token_id": "f67e32b9-4dda-4f51-9c26-5f0fefa80a0f",
+      "token_id": "threat",
+      "user_id": "f434a977-3740-47c1-b784-00932bde4753",
+      "token_hash": "computer",
+      "is_revoked": true,
+      "issued_at": "2026-04-08 10:18:30",
+      "expires_at": "2025-02-04 05:06:19",
+      "revoked_at": "2026-02-04 01:25:31"
+    },
+    {
+      "refresh_token_id": "f3ddc0b3-366b-41e9-9616-1593d56ad648",
+      "token_id": "market",
+      "user_id": "e86760b3-2f6a-409f-b4ac-0d96c22360ea",
+      "token_hash": "machine",
+      "is_revoked": true,
+      "issued_at": "2025-06-01 15:02:45",
+      "expires_at": "2024-10-10 02:20:08",
+      "revoked_at": "2024-09-17 10:00:18"
+    },
+    {
+      "refresh_token_id": "1fbb2a5a-4a03-4219-ac67-5e3600b2cbd5",
+      "token_id": "thing",
+      "user_id": "5633a263-64d9-424a-a971-c6af41fbaa56",
+      "token_hash": "door",
+      "is_revoked": true,
+      "issued_at": "2025-04-28 19:48:57",
+      "expires_at": "2026-07-13 22:15:50",
+      "revoked_at": "2024-12-21 01:11:09"
+    },
+    {
+      "refresh_token_id": "56d634f9-9894-4712-95d2-6d829526f5ee",
+      "token_id": "art",
+      "user_id": "f61e1123-dd07-4595-9387-1c1bc94b0c25",
+      "token_hash": "experience",
+      "is_revoked": false,
+      "issued_at": "2024-09-16 06:39:42",
+      "expires_at": "2026-01-13 18:01:16",
+      "revoked_at": "2024-08-14 21:23:31"
+    },
+    {
+      "refresh_token_id": "4cb78ad9-2a6d-4f57-89b4-7004de856670",
+      "token_id": "game",
+      "user_id": "f32362c8-dbff-44b3-9ef9-d972f87112ea",
+      "token_hash": "art",
+      "is_revoked": true,
+      "issued_at": "2026-05-10 23:40:52",
+      "expires_at": "2025-01-20 13:19:00",
+      "revoked_at": "2025-08-08 15:25:01"
+    },
+    {
+      "refresh_token_id": "270ae2ea-7691-40d3-a0d5-19764c66176a",
+      "token_id": "enter",
+      "user_id": "cb3ceb12-8ae0-4ac3-8c0e-a1c674eaccd0",
+      "token_hash": "nearly",
+      "is_revoked": true,
+      "issued_at": "2025-06-12 16:48:48",
+      "expires_at": "2025-01-22 05:15:23",
+      "revoked_at": "2024-08-29 06:42:43"
+    },
+    {
+      "refresh_token_id": "3a67aa26-4135-4471-bce7-a3161937460f",
+      "token_id": "care",
+      "user_id": "a3726705-cb52-400e-a29f-0b857823f716",
+      "token_hash": "meeting",
+      "is_revoked": false,
+      "issued_at": "2026-04-07 21:04:15",
+      "expires_at": "2025-03-18 17:01:41",
+      "revoked_at": "2025-09-01 18:51:27"
+    },
+    {
+      "refresh_token_id": "86f6c476-bf57-4342-be54-0ecbc351e466",
+      "token_id": "beautiful",
+      "user_id": "bd43b8a6-d603-4d41-8b82-91dbe3b54a98",
+      "token_hash": "level",
+      "is_revoked": true,
+      "issued_at": "2025-04-25 08:49:05",
+      "expires_at": "2024-10-03 08:01:56",
+      "revoked_at": "2024-10-07 00:49:06"
+    },
+    {
+      "refresh_token_id": "11a6865b-9299-4c4c-80d0-3a95bcc278ef",
+      "token_id": "investment",
+      "user_id": "d718d33f-35a7-49da-99eb-9405be84c3bd",
+      "token_hash": "tax",
+      "is_revoked": false,
+      "issued_at": "2025-08-26 01:20:06",
+      "expires_at": "2024-11-30 04:03:30",
+      "revoked_at": "2025-08-19 08:59:32"
+    },
+    {
+      "refresh_token_id": "fcf1ebc7-070a-4747-b484-57b8def05c3c",
+      "token_id": "likely",
+      "user_id": "3601307a-10fe-49bb-8d02-9696ed5cc7dd",
+      "token_hash": "step",
+      "is_revoked": true,
+      "issued_at": "2025-10-25 21:28:39",
+      "expires_at": "2026-02-15 21:20:44",
+      "revoked_at": "2026-01-13 18:52:44"
+    },
+    {
+      "refresh_token_id": "03bc968b-f3e5-401a-8a9a-7bb9b319c65c",
+      "token_id": "find",
+      "user_id": "55b68729-43f7-4f88-99e5-5b5fdd1def4d",
+      "token_hash": "building",
+      "is_revoked": true,
+      "issued_at": "2025-11-21 06:20:24",
+      "expires_at": "2025-03-12 03:16:03",
+      "revoked_at": "2026-05-18 20:16:34"
+    },
+    {
+      "refresh_token_id": "f83e0db7-255f-410e-9076-285d2a9a3ced",
+      "token_id": "several",
+      "user_id": "9b535708-2aee-4dbb-8d8b-4da80790cbf8",
+      "token_hash": "although",
+      "is_revoked": true,
+      "issued_at": "2026-07-11 20:47:22",
+      "expires_at": "2025-09-21 21:18:58",
+      "revoked_at": "2026-04-06 17:41:01"
+    },
+    {
+      "refresh_token_id": "71a993c3-84b9-498f-be94-602e000c512d",
+      "token_id": "push",
+      "user_id": "a3726705-cb52-400e-a29f-0b857823f716",
+      "token_hash": "make",
+      "is_revoked": false,
+      "issued_at": "2025-11-19 05:04:39",
+      "expires_at": "2025-04-07 18:56:36",
+      "revoked_at": "2026-06-05 17:46:51"
+    },
+    {
+      "refresh_token_id": "0963b64b-0c86-43c9-ac75-97356391f4da",
+      "token_id": "expect",
+      "user_id": "b937553c-360c-4451-a4a0-290d9fb56917",
+      "token_hash": "ten",
+      "is_revoked": true,
+      "issued_at": "2025-11-01 00:24:09",
+      "expires_at": "2025-08-16 01:53:21",
+      "revoked_at": "2024-09-16 15:33:31"
+    },
+    {
+      "refresh_token_id": "b13736ef-0ab9-4798-b79c-422fbaaff13c",
+      "token_id": "top",
+      "user_id": "32f496c1-d1ee-4e4a-9acf-f8c64bd8882c",
+      "token_hash": "man",
+      "is_revoked": false,
+      "issued_at": "2026-02-05 05:50:58",
+      "expires_at": "2025-11-26 23:06:00",
+      "revoked_at": "2025-03-24 00:09:36"
+    },
+    {
+      "refresh_token_id": "af504063-85fa-4f15-b4da-11fc1e48d1f8",
+      "token_id": "whom",
+      "user_id": "b9332a73-12f6-4f96-9842-8a593704320f",
+      "token_hash": "team",
+      "is_revoked": false,
+      "issued_at": "2026-05-02 05:54:29",
+      "expires_at": "2025-07-08 23:18:57",
+      "revoked_at": "2025-10-31 01:46:56"
+    },
+    {
+      "refresh_token_id": "2e4fd9a5-2e2e-447b-911a-a7c9d8f78e25",
+      "token_id": "camera",
+      "user_id": "097ace6e-b459-4201-9679-e1cd7c0b3af9",
+      "token_hash": "shake",
+      "is_revoked": true,
+      "issued_at": "2025-04-02 12:08:23",
+      "expires_at": "2026-06-21 17:33:39",
+      "revoked_at": "2026-02-09 21:04:12"
+    },
+    {
+      "refresh_token_id": "457a85bd-1c62-4b4d-b231-b531b4643a7f",
+      "token_id": "wait",
+      "user_id": "a3726705-cb52-400e-a29f-0b857823f716",
+      "token_hash": "new",
+      "is_revoked": false,
+      "issued_at": "2024-11-06 16:12:46",
+      "expires_at": "2024-08-11 00:07:44",
+      "revoked_at": "2025-11-28 04:14:40"
+    },
+    {
+      "refresh_token_id": "76fc772c-e284-4258-9ec2-7c9753068da9",
+      "token_id": "back",
+      "user_id": "f73319c4-d454-472a-ba6d-5f086a9c2b43",
+      "token_hash": "wait",
+      "is_revoked": true,
+      "issued_at": "2026-07-16 17:28:33",
+      "expires_at": "2024-12-08 12:44:08",
+      "revoked_at": "2026-01-07 04:06:31"
+    },
+    {
+      "refresh_token_id": "b93ed654-bd26-4b07-a228-3b5e31a6fca1",
+      "token_id": "continue",
+      "user_id": "0964437e-3bad-42b8-894d-abca72528189",
+      "token_hash": "cost",
+      "is_revoked": false,
+      "issued_at": "2024-09-07 14:09:41",
+      "expires_at": "2025-10-09 00:34:58",
+      "revoked_at": "2026-07-08 18:44:07"
+    },
+    {
+      "refresh_token_id": "266fb450-d55a-43fd-b829-cd08468266fd",
+      "token_id": "prepare",
+      "user_id": "2010bc37-e24b-4884-ad91-4d4edcc055bf",
+      "token_hash": "prepare",
+      "is_revoked": true,
+      "issued_at": "2025-03-03 00:15:00",
+      "expires_at": "2024-12-12 05:14:51",
+      "revoked_at": "2024-11-29 00:48:38"
+    },
+    {
+      "refresh_token_id": "8dcdead8-b9a5-40d1-87bf-0872d44c07b2",
+      "token_id": "popular",
+      "user_id": "cd96d9f9-e2ba-4cbc-bbdb-c5437c56eb8c",
+      "token_hash": "popular",
+      "is_revoked": false,
+      "issued_at": "2025-10-25 17:13:06",
+      "expires_at": "2025-01-16 07:15:05",
+      "revoked_at": "2024-11-13 08:14:39"
+    },
+    {
+      "refresh_token_id": "6226fe10-4822-48b9-9655-1b10f2a61a33",
+      "token_id": "prevent",
+      "user_id": "f434a977-3740-47c1-b784-00932bde4753",
+      "token_hash": "all",
+      "is_revoked": false,
+      "issued_at": "2025-05-22 14:08:41",
+      "expires_at": "2025-11-24 01:54:25",
+      "revoked_at": "2025-09-14 17:25:26"
+    },
+    {
+      "refresh_token_id": "c032d00c-9b17-4632-9483-e035e6a8637e",
+      "token_id": "forget",
+      "user_id": "884fa7a0-838b-4f32-a0a2-8a1139f5a84c",
+      "token_hash": "eight",
+      "is_revoked": false,
+      "issued_at": "2026-05-12 09:09:43",
+      "expires_at": "2025-02-11 19:24:55",
+      "revoked_at": "2026-04-13 06:27:44"
+    },
+    {
+      "refresh_token_id": "573ba215-c7c4-4d75-8548-04f9ec236c5d",
+      "token_id": "for",
+      "user_id": "3c4bb835-2294-4e55-87ed-1a0c84fcd479",
+      "token_hash": "about",
+      "is_revoked": true,
+      "issued_at": "2025-01-26 03:01:26",
+      "expires_at": "2026-05-05 15:50:07",
+      "revoked_at": "2024-10-11 01:47:01"
+    },
+    {
+      "refresh_token_id": "2d5f8fe8-db60-479d-bc52-3fc739500617",
+      "token_id": "fish",
+      "user_id": "08a5d0bc-83ae-4c41-8a0a-78b384774884",
+      "token_hash": "perform",
+      "is_revoked": false,
+      "issued_at": "2026-05-25 04:48:46",
+      "expires_at": "2025-03-10 21:34:03",
+      "revoked_at": "2026-06-07 19:26:26"
+    },
+    {
+      "refresh_token_id": "96945e33-d55f-4ad0-8181-ad278e9c9862",
+      "token_id": "wear",
+      "user_id": "65f23119-e872-4530-9102-cbd8c5fe4177",
+      "token_hash": "less",
+      "is_revoked": true,
+      "issued_at": "2026-07-02 01:46:46",
+      "expires_at": "2026-06-14 16:38:13",
+      "revoked_at": "2024-08-17 02:01:19"
+    },
+    {
+      "refresh_token_id": "4a4ae7f2-f064-44f9-8538-d17458983cef",
+      "token_id": "night",
+      "user_id": "ffac51eb-402b-413e-a599-b216d802e1d5",
+      "token_hash": "base",
+      "is_revoked": true,
+      "issued_at": "2026-04-19 01:43:38",
+      "expires_at": "2025-10-12 08:45:45",
+      "revoked_at": "2024-10-23 17:40:13"
+    },
+    {
+      "refresh_token_id": "0b8a3a6b-68e0-4278-8390-1ff3e8003aa5",
+      "token_id": "study",
+      "user_id": "8c81275b-e83f-4806-bc90-3a42b99e8418",
+      "token_hash": "two",
+      "is_revoked": true,
+      "issued_at": "2025-10-02 20:08:34",
+      "expires_at": "2026-06-09 17:06:18",
+      "revoked_at": "2024-12-07 10:16:16"
+    },
+    {
+      "refresh_token_id": "8b94b3c6-48ae-46c7-bd18-9247464a2cfe",
+      "token_id": "situation",
+      "user_id": "6e0dc3a3-4b02-4ec3-9aeb-ba61bf6ac0da",
+      "token_hash": "call",
+      "is_revoked": true,
+      "issued_at": "2025-03-25 20:29:52",
+      "expires_at": "2024-08-05 04:21:36",
+      "revoked_at": "2024-11-30 01:29:38"
+    },
+    {
+      "refresh_token_id": "774b49f2-0c0d-47a7-9638-1d0df8fa13c1",
+      "token_id": "fact",
+      "user_id": "e86760b3-2f6a-409f-b4ac-0d96c22360ea",
+      "token_hash": "recent",
+      "is_revoked": true,
+      "issued_at": "2026-06-14 15:23:13",
+      "expires_at": "2024-10-16 01:07:29",
+      "revoked_at": "2025-07-02 03:14:39"
+    },
+    {
+      "refresh_token_id": "853cf81c-89cf-4189-8a29-c886e9747c2d",
+      "token_id": "particular",
+      "user_id": "cd3379b5-a4f6-4ae1-ab40-aa315ef630fc",
+      "token_hash": "huge",
+      "is_revoked": true,
+      "issued_at": "2024-10-07 17:17:47",
+      "expires_at": "2026-01-06 17:42:09",
+      "revoked_at": "2025-01-07 20:52:52"
+    },
+    {
+      "refresh_token_id": "55b42cb9-04a3-45f5-baec-fb34f729a854",
+      "token_id": "pull",
+      "user_id": "cf932b60-4c27-4768-8046-caa616df0212",
+      "token_hash": "option",
+      "is_revoked": true,
+      "issued_at": "2026-02-01 08:38:37",
+      "expires_at": "2024-08-31 22:35:03",
+      "revoked_at": "2025-10-12 10:34:00"
+    },
+    {
+      "refresh_token_id": "ae7bf98f-8886-4115-9053-aad735374fcb",
+      "token_id": "move",
+      "user_id": "6c544c28-077f-4a6a-b6d4-25356313be9a",
+      "token_hash": "yard",
+      "is_revoked": false,
+      "issued_at": "2025-06-04 04:15:46",
+      "expires_at": "2025-04-01 12:19:28",
+      "revoked_at": "2026-01-10 08:21:38"
+    },
+    {
+      "refresh_token_id": "fd8c86ac-12aa-4141-8db6-b1c47b78eebb",
+      "token_id": "catch",
+      "user_id": "fdcf4db0-57d5-4b16-b51e-03ca92a50033",
+      "token_hash": "mean",
+      "is_revoked": false,
+      "issued_at": "2024-08-09 18:28:05",
+      "expires_at": "2025-07-29 22:17:56",
+      "revoked_at": "2026-06-13 20:22:11"
+    },
+    {
+      "refresh_token_id": "8437f8e7-53a9-4e28-9c49-135a64d4da6b",
+      "token_id": "everybody",
+      "user_id": "c97b4527-19fb-4630-a95f-6248b4ef0c4d",
+      "token_hash": "father",
+      "is_revoked": true,
+      "issued_at": "2024-10-02 11:24:48",
+      "expires_at": "2024-08-02 18:45:52",
+      "revoked_at": "2025-12-25 02:42:39"
+    },
+    {
+      "refresh_token_id": "565851c5-49a0-457d-b9d6-46bb2e1e62af",
+      "token_id": "end",
+      "user_id": "8b021c95-0279-4530-bac5-564083acab96",
+      "token_hash": "feel",
+      "is_revoked": false,
+      "issued_at": "2026-06-14 04:54:48",
+      "expires_at": "2026-07-09 01:33:22",
+      "revoked_at": "2025-12-13 23:10:13"
+    },
+    {
+      "refresh_token_id": "54c30298-60f3-4acb-b132-31012ff7498b",
+      "token_id": "decide",
+      "user_id": "e6ed9511-51ba-4e75-af45-93e5a553031a",
+      "token_hash": "head",
+      "is_revoked": true,
+      "issued_at": "2025-07-15 16:59:55",
+      "expires_at": "2026-02-19 18:42:44",
+      "revoked_at": "2025-02-14 03:43:19"
+    },
+    {
+      "refresh_token_id": "622ce0fe-957b-40cd-9493-2e3f62df50bd",
+      "token_id": "next",
+      "user_id": "5633a263-64d9-424a-a971-c6af41fbaa56",
+      "token_hash": "career",
+      "is_revoked": false,
+      "issued_at": "2024-09-09 00:36:43",
+      "expires_at": "2025-04-20 16:18:34",
+      "revoked_at": "2025-04-09 18:41:51"
+    },
+    {
+      "refresh_token_id": "226d5077-6d03-4675-ad13-695a202a13fb",
+      "token_id": "yourself",
+      "user_id": "9580ce98-0724-4756-a22b-528ad1eace5f",
+      "token_hash": "term",
+      "is_revoked": false,
+      "issued_at": "2026-07-14 21:10:42",
+      "expires_at": "2026-06-28 18:47:04",
+      "revoked_at": "2025-11-06 06:22:25"
+    },
+    {
+      "refresh_token_id": "504b5b6d-a8e4-47cf-9155-3931e9cdf1f7",
+      "token_id": "on",
+      "user_id": "87bbb70e-c09c-4824-9fc7-dc06cfa8bd71",
+      "token_hash": "class",
+      "is_revoked": true,
+      "issued_at": "2026-02-22 13:07:56",
+      "expires_at": "2025-03-10 08:23:45",
+      "revoked_at": "2025-09-26 04:44:50"
+    },
+    {
+      "refresh_token_id": "b69e52f8-4e56-41e1-892a-e7ada70ee537",
+      "token_id": "face",
+      "user_id": "b937553c-360c-4451-a4a0-290d9fb56917",
+      "token_hash": "out",
+      "is_revoked": false,
+      "issued_at": "2024-11-06 22:02:57",
+      "expires_at": "2025-11-14 07:15:51",
+      "revoked_at": "2024-08-11 01:17:00"
+    },
+    {
+      "refresh_token_id": "734f1ae5-041a-4718-8888-204ab5bd771a",
+      "token_id": "ready",
+      "user_id": "37359ab9-63ed-4c54-80be-6c3d300c16cf",
+      "token_hash": "writer",
+      "is_revoked": true,
+      "issued_at": "2024-10-12 15:26:08",
+      "expires_at": "2026-01-10 08:44:13",
+      "revoked_at": "2025-02-18 19:06:34"
+    },
+    {
+      "refresh_token_id": "01411b71-4fa3-4689-94db-2a5389d0e308",
+      "token_id": "rich",
+      "user_id": "774dd980-ab85-429f-bb9d-6e50c5187d5f",
+      "token_hash": "room",
+      "is_revoked": true,
+      "issued_at": "2026-07-22 14:35:37",
+      "expires_at": "2026-06-23 10:18:49",
+      "revoked_at": "2024-11-27 02:16:11"
+    },
+    {
+      "refresh_token_id": "c9d8af91-7de1-44b4-88dc-fc8123479029",
+      "token_id": "television",
+      "user_id": "21b42751-cad0-4034-b13b-d9ebfb38307c",
+      "token_hash": "wall",
+      "is_revoked": false,
+      "issued_at": "2025-10-18 15:21:55",
+      "expires_at": "2025-06-06 10:47:08",
+      "revoked_at": "2026-07-22 03:23:00"
+    },
+    {
+      "refresh_token_id": "b71975c2-0d83-4117-a024-68b3ae4c0a02",
+      "token_id": "when",
+      "user_id": "29f3be98-e314-43cb-a596-f3605a825f54",
+      "token_hash": "responsibility",
+      "is_revoked": false,
+      "issued_at": "2025-05-23 18:31:52",
+      "expires_at": "2025-12-13 07:33:57",
+      "revoked_at": "2026-01-23 07:30:09"
+    },
+    {
+      "refresh_token_id": "f88c4ed2-2a04-4ff1-aaf7-c9161a6b3ac8",
+      "token_id": "remain",
+      "user_id": "5633a263-64d9-424a-a971-c6af41fbaa56",
+      "token_hash": "when",
+      "is_revoked": false,
+      "issued_at": "2025-11-09 13:35:45",
+      "expires_at": "2024-10-16 00:16:28",
+      "revoked_at": "2025-07-23 04:47:03"
+    },
+    {
+      "refresh_token_id": "f46168e4-149b-4d90-b58f-217e840c64e0",
+      "token_id": "box",
+      "user_id": "15dfdb02-d55c-4c78-b070-2d7a90e4de4b",
+      "token_hash": "note",
+      "is_revoked": true,
+      "issued_at": "2024-09-05 22:11:44",
+      "expires_at": "2025-06-08 00:23:33",
+      "revoked_at": "2025-10-14 03:05:23"
+    },
+    {
+      "refresh_token_id": "f056566e-2f1c-43d3-9bb5-77301dd8933d",
+      "token_id": "wide",
+      "user_id": "a5cadcd9-65d8-4ecc-a40a-33e42501b9a0",
+      "token_hash": "strong",
+      "is_revoked": false,
+      "issued_at": "2024-12-22 18:42:43",
+      "expires_at": "2026-06-01 22:33:59",
+      "revoked_at": "2025-05-30 21:18:25"
+    },
+    {
+      "refresh_token_id": "fe77f745-a004-462f-90e8-0bce2cf2eba1",
+      "token_id": "administration",
+      "user_id": "3601307a-10fe-49bb-8d02-9696ed5cc7dd",
+      "token_hash": "employee",
+      "is_revoked": false,
+      "issued_at": "2026-05-05 02:15:18",
+      "expires_at": "2024-10-01 05:27:39",
+      "revoked_at": "2026-02-02 03:49:37"
+    },
+    {
+      "refresh_token_id": "e60a93d1-301b-4ffb-957d-cd3f906dbbe8",
+      "token_id": "sister",
+      "user_id": "2ba68636-0ff3-4d1a-850d-9be5e67f99ff",
+      "token_hash": "way",
+      "is_revoked": false,
+      "issued_at": "2025-10-19 02:51:09",
+      "expires_at": "2024-11-26 15:48:47",
+      "revoked_at": "2025-12-18 22:10:57"
+    },
+    {
+      "refresh_token_id": "54fd1d22-291e-4080-9e69-918ccbe437f6",
+      "token_id": "trouble",
+      "user_id": "40e08b1f-10f9-4b9d-b1be-a06c7d3ecbee",
+      "token_hash": "rather",
+      "is_revoked": false,
+      "issued_at": "2025-08-12 18:39:22",
+      "expires_at": "2026-02-02 05:32:56",
+      "revoked_at": "2025-06-01 04:46:13"
+    },
+    {
+      "refresh_token_id": "1472ea00-e532-499b-a399-67100f448ae0",
+      "token_id": "member",
+      "user_id": "2a971e2b-fdb1-431a-939d-d2bcdee8d96c",
+      "token_hash": "dog",
+      "is_revoked": true,
+      "issued_at": "2026-07-05 14:50:40",
+      "expires_at": "2024-08-01 08:52:49",
+      "revoked_at": "2025-12-13 01:43:22"
+    },
+    {
+      "refresh_token_id": "2940e58c-7bf3-4b18-8f92-d82ffd715a9c",
+      "token_id": "decision",
+      "user_id": "b9332a73-12f6-4f96-9842-8a593704320f",
+      "token_hash": "decision",
+      "is_revoked": false,
+      "issued_at": "2025-01-10 22:54:35",
+      "expires_at": "2024-12-10 03:10:08",
+      "revoked_at": "2025-05-11 20:46:45"
+    },
+    {
+      "refresh_token_id": "50a62547-365b-4b25-b5cb-bc8f6bb2bcbb",
+      "token_id": "mind",
+      "user_id": "7da2b96a-ef48-4874-b1bc-e9ba80e7aeac",
+      "token_hash": "technology",
+      "is_revoked": false,
+      "issued_at": "2026-06-04 12:31:21",
+      "expires_at": "2025-03-13 09:40:37",
+      "revoked_at": "2026-01-16 18:17:38"
+    },
+    {
+      "refresh_token_id": "602143de-c24b-4383-90f2-4070139d363c",
+      "token_id": "gun",
+      "user_id": "2a971e2b-fdb1-431a-939d-d2bcdee8d96c",
+      "token_hash": "task",
+      "is_revoked": false,
+      "issued_at": "2025-06-28 16:15:57",
+      "expires_at": "2026-04-20 00:02:10",
+      "revoked_at": "2025-08-16 05:48:31"
+    },
+    {
+      "refresh_token_id": "1a29ed19-9a27-4b26-a2d8-6da6bef3958c",
+      "token_id": "actually",
+      "user_id": "9b535708-2aee-4dbb-8d8b-4da80790cbf8",
+      "token_hash": "lay",
+      "is_revoked": false,
+      "issued_at": "2025-10-24 23:43:40",
+      "expires_at": "2024-08-09 13:09:58",
+      "revoked_at": "2024-08-31 12:12:28"
+    },
+    {
+      "refresh_token_id": "400472db-a8d8-441f-ad0c-873d09502152",
+      "token_id": "believe",
+      "user_id": "cb3ceb12-8ae0-4ac3-8c0e-a1c674eaccd0",
+      "token_hash": "image",
+      "is_revoked": true,
+      "issued_at": "2025-05-30 08:22:06",
+      "expires_at": "2025-05-24 06:42:19",
+      "revoked_at": "2024-08-22 23:57:48"
+    },
+    {
+      "refresh_token_id": "31c0b6cb-ecb6-43aa-9a1b-c51670f5f8ba",
+      "token_id": "keep",
+      "user_id": "d4ab7abb-7270-4849-b1b9-9cd0a58b05ce",
+      "token_hash": "create",
+      "is_revoked": false,
+      "issued_at": "2025-05-02 02:47:46",
+      "expires_at": "2024-10-04 16:59:35",
+      "revoked_at": "2026-03-04 00:58:24"
+    },
+    {
+      "refresh_token_id": "793f6751-4aa0-42d1-b009-d75da5a68475",
+      "token_id": "customer",
+      "user_id": "40e08b1f-10f9-4b9d-b1be-a06c7d3ecbee",
+      "token_hash": "evidence",
+      "is_revoked": false,
+      "issued_at": "2026-07-17 09:05:10",
+      "expires_at": "2025-04-03 10:34:32",
+      "revoked_at": "2026-01-13 05:49:34"
+    },
+    {
+      "refresh_token_id": "23e10a67-dca4-4ca7-8829-8a8d23e1db14",
+      "token_id": "short",
+      "user_id": "2010bc37-e24b-4884-ad91-4d4edcc055bf",
+      "token_hash": "shoulder",
+      "is_revoked": true,
+      "issued_at": "2024-08-19 06:12:01",
+      "expires_at": "2025-01-25 05:08:55",
+      "revoked_at": "2026-02-19 17:23:01"
+    },
+    {
+      "refresh_token_id": "3d1d7130-0843-46dd-874b-1944a717fb3d",
+      "token_id": "large",
+      "user_id": "4d0ab1b1-702c-4b4d-b0f7-71078e212651",
+      "token_hash": "right",
+      "is_revoked": true,
+      "issued_at": "2024-11-17 11:17:15",
+      "expires_at": "2024-09-26 01:53:09",
+      "revoked_at": "2025-11-30 22:39:46"
+    },
+    {
+      "refresh_token_id": "b7093454-657d-4610-8402-c5f817570a06",
+      "token_id": "recognize",
+      "user_id": "3601307a-10fe-49bb-8d02-9696ed5cc7dd",
+      "token_hash": "program",
+      "is_revoked": true,
+      "issued_at": "2026-07-02 07:53:07",
+      "expires_at": "2025-09-27 17:05:53",
+      "revoked_at": "2025-02-18 12:09:20"
+    },
+    {
+      "refresh_token_id": "c6df0f85-14ff-40b4-b66f-09140f6d5cf4",
+      "token_id": "full",
+      "user_id": "81996eb7-09d5-44a7-a625-9d08dff5100e",
+      "token_hash": "instead",
+      "is_revoked": true,
+      "issued_at": "2025-06-29 20:36:05",
+      "expires_at": "2025-11-10 04:46:44",
+      "revoked_at": "2026-04-24 03:05:36"
+    },
+    {
+      "refresh_token_id": "33a44109-b78b-49a8-9142-2387879f99a7",
+      "token_id": "describe",
+      "user_id": "32f496c1-d1ee-4e4a-9acf-f8c64bd8882c",
+      "token_hash": "write",
+      "is_revoked": false,
+      "issued_at": "2025-07-22 09:58:19",
+      "expires_at": "2025-05-30 10:15:17",
+      "revoked_at": "2025-05-19 04:49:13"
+    },
+    {
+      "refresh_token_id": "624b85a3-778d-47db-b157-0ba8ecab17a8",
+      "token_id": "three",
+      "user_id": "e6ed9511-51ba-4e75-af45-93e5a553031a",
+      "token_hash": "put",
+      "is_revoked": false,
+      "issued_at": "2026-07-07 09:39:39",
+      "expires_at": "2026-02-01 05:17:28",
+      "revoked_at": "2025-04-28 15:23:09"
+    },
+    {
+      "refresh_token_id": "2869ac56-9fe2-46dc-a161-b637a2bfe27c",
+      "token_id": "price",
+      "user_id": "aaf27835-a173-47d3-8d37-3ade2c990ae7",
+      "token_hash": "long",
+      "is_revoked": false,
+      "issued_at": "2025-11-22 01:38:56",
+      "expires_at": "2025-04-16 12:30:30",
+      "revoked_at": "2026-04-13 23:02:54"
+    },
+    {
+      "refresh_token_id": "2650b43c-5f6e-4591-9a8f-57cc7b2902eb",
+      "token_id": "guy",
+      "user_id": "774a900e-2b50-4f9c-9e01-567f9d1a3994",
+      "token_hash": "return",
+      "is_revoked": true,
+      "issued_at": "2026-06-21 08:05:53",
+      "expires_at": "2024-11-06 11:33:17",
+      "revoked_at": "2024-12-06 07:25:41"
+    },
+    {
+      "refresh_token_id": "dc4a4d1f-0aa4-499a-97ff-98898d62cf2e",
+      "token_id": "young",
+      "user_id": "a5f0e2a8-60ca-4a12-bd7a-e128feea597a",
+      "token_hash": "first",
+      "is_revoked": false,
+      "issued_at": "2025-03-18 04:04:15",
+      "expires_at": "2024-08-20 22:34:28",
+      "revoked_at": "2024-12-27 11:42:36"
+    },
+    {
+      "refresh_token_id": "096b827d-c1e9-455b-9ee1-129a80725ab2",
+      "token_id": "best",
+      "user_id": "a5cadcd9-65d8-4ecc-a40a-33e42501b9a0",
+      "token_hash": "resource",
+      "is_revoked": true,
+      "issued_at": "2026-07-02 08:11:59",
+      "expires_at": "2025-07-24 18:46:23",
+      "revoked_at": "2025-07-14 23:26:05"
+    },
+    {
+      "refresh_token_id": "9d6d1468-7f47-42aa-b576-3a8a13124c9d",
+      "token_id": "hit",
+      "user_id": "7da2b96a-ef48-4874-b1bc-e9ba80e7aeac",
+      "token_hash": "will",
+      "is_revoked": false,
+      "issued_at": "2025-12-13 23:59:38",
+      "expires_at": "2026-01-22 05:37:19",
+      "revoked_at": "2025-01-30 12:34:54"
+    },
+    {
+      "refresh_token_id": "47194f6b-7ac2-444a-b154-a36803d7d813",
+      "token_id": "radio",
+      "user_id": "7e372b07-b8d2-4037-b0e5-a176ef93dbe3",
+      "token_hash": "best",
+      "is_revoked": false,
+      "issued_at": "2025-10-13 22:27:43",
+      "expires_at": "2026-03-23 04:02:07",
+      "revoked_at": "2026-01-30 10:59:37"
+    },
+    {
+      "refresh_token_id": "925b2a35-46a9-4d36-a9c2-be6ab79927c9",
+      "token_id": "process",
+      "user_id": "2ba68636-0ff3-4d1a-850d-9be5e67f99ff",
+      "token_hash": "action",
+      "is_revoked": true,
+      "issued_at": "2025-06-25 18:25:13",
+      "expires_at": "2026-01-14 17:32:01",
+      "revoked_at": "2026-06-08 15:05:13"
+    },
+    {
+      "refresh_token_id": "72fb3e0e-280e-4e98-abce-8ee13304f9c4",
+      "token_id": "interesting",
+      "user_id": "10b55765-7e23-4f21-b260-9113bb557c55",
+      "token_hash": "hit",
+      "is_revoked": false,
+      "issued_at": "2026-03-08 18:17:08",
+      "expires_at": "2025-02-21 23:29:07",
+      "revoked_at": "2026-02-14 19:15:15"
+    },
+    {
+      "refresh_token_id": "014bbf1e-84cd-4220-a276-72a18a49a3da",
+      "token_id": "unit",
+      "user_id": "bd43b8a6-d603-4d41-8b82-91dbe3b54a98",
+      "token_hash": "ability",
+      "is_revoked": true,
+      "issued_at": "2025-11-28 21:32:01",
+      "expires_at": "2025-08-12 11:52:13",
+      "revoked_at": "2026-02-25 19:41:26"
+    },
+    {
+      "refresh_token_id": "392e948e-8369-4f73-bb45-96ce0d22c6d5",
+      "token_id": "country",
+      "user_id": "4ce9e0bf-a52a-4edc-afe3-b6253480217f",
+      "token_hash": "share",
+      "is_revoked": false,
+      "issued_at": "2025-09-14 16:31:42",
+      "expires_at": "2024-10-31 08:08:35",
+      "revoked_at": "2026-03-13 04:49:00"
+    },
+    {
+      "refresh_token_id": "e57f1a70-87de-4fb9-8d85-82527b3bd119",
+      "token_id": "ac27be64-5985-4cd5-abd2-5a4d1d91bdda",
+      "user_id": "aecd99b4-b8da-4406-b432-0be3d524a429",
+      "token_hash": "fly",
+      "is_revoked": false,
+      "issued_at": "2026-07-16 17:08:46",
+      "expires_at": "2025-07-15 17:40:37",
+      "revoked_at": "2025-04-15 05:10:43"
+    },
+    {
+      "refresh_token_id": "68b874a6-8399-4b24-a120-5110db9b9133",
+      "token_id": "8bfa5838-862a-4e76-b69e-0477a14a964a",
+      "user_id": "2ba68636-0ff3-4d1a-850d-9be5e67f99ff",
+      "token_hash": "0af3ada4-5080-407a-9060-9a19ec950446",
+      "is_revoked": true,
+      "issued_at": "2025-02-20 05:38:04",
+      "expires_at": "2025-08-28 15:25:17",
+      "revoked_at": "2025-11-03 15:01:16"
+    },
+    {
+      "refresh_token_id": "9af8224b-740a-4d29-9553-57c4a5d0563a",
+      "token_id": "8b8d5c3b-8a21-401c-a269-3cb477e15e16",
+      "user_id": "e6ed9511-51ba-4e75-af45-93e5a553031a",
+      "token_hash": "15747538-397e-4d5b-8cad-7a7fb4c480f1",
+      "is_revoked": false,
+      "issued_at": "2024-11-22 23:46:06",
+      "expires_at": "2026-03-27 10:06:10",
+      "revoked_at": "2026-01-27 06:19:59"
+    },
+    {
+      "refresh_token_id": "fbbc10b3-2a3d-41c6-842d-416ae5ccaf2b",
+      "token_id": "70a52afd-1929-4299-825f-8d4e5b138906",
+      "user_id": "9179682f-9c31-4d72-889f-040c285ef275",
+      "token_hash": "ee70d0f9-4635-4c8d-ba05-c80b561e29b6",
+      "is_revoked": true,
+      "issued_at": "2025-06-28 16:02:27",
+      "expires_at": "2025-10-20 01:35:43",
+      "revoked_at": "2025-04-20 11:23:48"
+    },
+    {
+      "refresh_token_id": "27ceaccc-d786-4549-bb59-062ff3290712",
+      "token_id": "2a8818fc-a5f5-41a1-b7ff-36541d7f473e",
+      "user_id": "2010bc37-e24b-4884-ad91-4d4edcc055bf",
+      "token_hash": "463784c8-d617-402d-b30f-0a29e5a32458",
+      "is_revoked": false,
+      "issued_at": "2025-01-08 21:45:59",
+      "expires_at": "2025-09-06 20:26:52",
+      "revoked_at": "2024-08-18 15:48:11"
+    },
+    {
+      "refresh_token_id": "1a65afe1-2828-442e-9335-5ac54e1b5be6",
+      "token_id": "5512e76c-e372-445a-9f6e-5bed0bd8caf5",
+      "user_id": "d7d1d3f1-d5b5-4863-9343-e4262e71e730",
+      "token_hash": "5cbe069d-d766-4757-a133-7bb6db57890a",
+      "is_revoked": true,
+      "issued_at": "2025-08-14 16:21:36",
+      "expires_at": "2024-11-06 23:47:45",
+      "revoked_at": "2025-08-16 20:43:08"
+    }
+  ]
+}

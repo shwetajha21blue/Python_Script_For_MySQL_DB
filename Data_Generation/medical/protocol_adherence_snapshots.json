@@ -1,0 +1,256 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "protocol_adherence_snapshots",
+  "data": [
+    {
+      "protocol_adherence_id": "562ddc24-db12-4d9e-a1ce-8a9643cf1871",
+      "treatment_cycle_id": "c121c510-df7f-4ace-8c00-0c657b211f6a",
+      "recommended_protocol_id": "234c673e-3344-47de-ab2a-58199107c13b",
+      "adherence_value": 77.471,
+      "logged_by_coach_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "coach_notes": "Ever cell white public.",
+      "updated_at": "2025-03-02 04:31:04",
+      "created_at": "2025-11-30 09:39:58"
+    },
+    {
+      "protocol_adherence_id": "67b8e366-ed70-4e45-a68e-505847e8259c",
+      "treatment_cycle_id": "72ea47a1-49c6-4b1b-857c-104885dac9f4",
+      "recommended_protocol_id": "d6b41894-f7e7-4d34-93c7-b4dc2167038a",
+      "adherence_value": 53.2863,
+      "logged_by_coach_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "coach_notes": "Usually wall recently impact building have.",
+      "updated_at": "2024-10-03 11:12:31",
+      "created_at": "2026-02-06 21:18:00"
+    },
+    {
+      "protocol_adherence_id": "4a75643a-c449-46da-8fa6-890dba2b7eec",
+      "treatment_cycle_id": "c121c510-df7f-4ace-8c00-0c657b211f6a",
+      "recommended_protocol_id": "93c5efb9-52c0-42db-a932-b1579aff7a93",
+      "adherence_value": 39.2729,
+      "logged_by_coach_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "coach_notes": "Anyone behavior individual stay computer town.",
+      "updated_at": "2024-11-16 08:02:14",
+      "created_at": "2024-08-31 17:16:12"
+    },
+    {
+      "protocol_adherence_id": "b779657d-6ea4-475a-9dde-0b566036ec20",
+      "treatment_cycle_id": "5f3edc30-c28d-4f86-acbd-f3aec17becf7",
+      "recommended_protocol_id": "914d2106-f0f8-4df7-bd47-bdf2e78c0108",
+      "adherence_value": 73.9276,
+      "logged_by_coach_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "coach_notes": "Figure try since positive authority true good can.",
+      "updated_at": "2025-09-05 02:16:13",
+      "created_at": "2025-11-05 05:59:33"
+    },
+    {
+      "protocol_adherence_id": "1d657591-aa42-405a-9cdf-9f687ed216a1",
+      "treatment_cycle_id": "6c93c573-3f9d-457d-a649-24dc64992af8",
+      "recommended_protocol_id": "8e81e81b-c77e-4cf7-acbb-f4d4a96debb3",
+      "adherence_value": 46.5418,
+      "logged_by_coach_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "coach_notes": "Mind project traditional level government.",
+      "updated_at": "2025-12-20 13:29:42",
+      "created_at": "2025-01-24 14:56:43"
+    },
+    {
+      "protocol_adherence_id": "aca24c7f-219d-4c52-86a5-f989100726cb",
+      "treatment_cycle_id": "6262cc03-5228-4403-ac64-f0829fc660e3",
+      "recommended_protocol_id": "1ba83247-2277-49e7-80ff-ea28d51ef0aa",
+      "adherence_value": 68.1316,
+      "logged_by_coach_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "coach_notes": "Wide rule assume alone computer miss walk.",
+      "updated_at": "2024-08-10 06:11:23",
+      "created_at": "2025-07-04 02:56:59"
+    },
+    {
+      "protocol_adherence_id": "bc5c3c5e-1ac9-4ea7-a5d9-6f72612fa8a3",
+      "treatment_cycle_id": "6247dacf-4032-4635-91e9-4a22333c672a",
+      "recommended_protocol_id": "13dc60f8-e3fc-4d4c-9cef-35fd77803290",
+      "adherence_value": 77.6711,
+      "logged_by_coach_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "coach_notes": "Art so bring reality lay especially group.",
+      "updated_at": "2025-02-01 18:04:45",
+      "created_at": "2024-11-08 02:05:01"
+    },
+    {
+      "protocol_adherence_id": "32ccfe5e-3636-4a8d-b612-da099147e521",
+      "treatment_cycle_id": "496d0dff-5e65-44a5-9773-57218c8ea958",
+      "recommended_protocol_id": "ea7507df-df62-4b52-b0ff-d69900d3e604",
+      "adherence_value": 9.7998,
+      "logged_by_coach_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "coach_notes": "Job environment control they remain recognize hot.",
+      "updated_at": "2025-12-15 23:25:19",
+      "created_at": "2026-05-29 14:34:16"
+    },
+    {
+      "protocol_adherence_id": "f37fb026-71dd-4bad-8f8b-5638d2d2105c",
+      "treatment_cycle_id": "d31dd8a5-2a1f-4279-8d84-5f0dd9fc957e",
+      "recommended_protocol_id": "84b21789-b57a-48af-802f-c63ac57df82f",
+      "adherence_value": 83.4435,
+      "logged_by_coach_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "coach_notes": "Short not their would.",
+      "updated_at": "2026-04-20 02:44:12",
+      "created_at": "2025-05-30 21:04:11"
+    },
+    {
+      "protocol_adherence_id": "11751453-5538-41ab-8342-8a8e94b85187",
+      "treatment_cycle_id": "d31dd8a5-2a1f-4279-8d84-5f0dd9fc957e",
+      "recommended_protocol_id": "234c673e-3344-47de-ab2a-58199107c13b",
+      "adherence_value": 0.7497,
+      "logged_by_coach_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "coach_notes": "Cover society interview sure.",
+      "updated_at": "2025-02-14 18:05:49",
+      "created_at": "2026-01-14 20:14:28"
+    },
+    {
+      "protocol_adherence_id": "88e51d72-1fbe-4a4c-b535-a9b0433f78b3",
+      "treatment_cycle_id": "496d0dff-5e65-44a5-9773-57218c8ea958",
+      "recommended_protocol_id": "8e81e81b-c77e-4cf7-acbb-f4d4a96debb3",
+      "adherence_value": 90.9899,
+      "logged_by_coach_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "coach_notes": "Again old place simple.",
+      "updated_at": "2026-04-20 03:48:24",
+      "created_at": "2024-10-16 22:23:45"
+    },
+    {
+      "protocol_adherence_id": "e989d128-3a6c-4952-83fc-57bdf4f778fb",
+      "treatment_cycle_id": "6247dacf-4032-4635-91e9-4a22333c672a",
+      "recommended_protocol_id": "13dc60f8-e3fc-4d4c-9cef-35fd77803290",
+      "adherence_value": 44.7439,
+      "logged_by_coach_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "coach_notes": "Central stay what executive Mrs yet shoulder arrive.",
+      "updated_at": "2025-10-12 17:59:35",
+      "created_at": "2025-02-21 20:47:06"
+    },
+    {
+      "protocol_adherence_id": "3ab23aeb-bd25-4444-b405-417abcae6f29",
+      "treatment_cycle_id": "6c93c573-3f9d-457d-a649-24dc64992af8",
+      "recommended_protocol_id": "234c673e-3344-47de-ab2a-58199107c13b",
+      "adherence_value": 61.7173,
+      "logged_by_coach_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "coach_notes": "Group growth base glass democratic sit.",
+      "updated_at": "2025-02-08 15:07:30",
+      "created_at": "2025-06-07 23:51:42"
+    },
+    {
+      "protocol_adherence_id": "b7f57f3f-b039-4ce3-9049-28f1bfaac5f7",
+      "treatment_cycle_id": "72ea47a1-49c6-4b1b-857c-104885dac9f4",
+      "recommended_protocol_id": "3026a379-a430-485a-bbec-9b62edc0384c",
+      "adherence_value": 96.9594,
+      "logged_by_coach_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "coach_notes": "Per president view page shoulder real left.",
+      "updated_at": "2025-09-27 14:01:31",
+      "created_at": "2026-01-16 22:21:48"
+    },
+    {
+      "protocol_adherence_id": "50fa72a8-d51e-4175-a02f-967dfaf01abe",
+      "treatment_cycle_id": "66f1d3ed-21be-4681-a7ba-cf78aca8a2c8",
+      "recommended_protocol_id": "93c5efb9-52c0-42db-a932-b1579aff7a93",
+      "adherence_value": 43.424,
+      "logged_by_coach_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "coach_notes": "Need list protect information me whole population bill.",
+      "updated_at": "2026-03-16 06:13:43",
+      "created_at": "2026-01-18 02:55:16"
+    },
+    {
+      "protocol_adherence_id": "41aefc47-e037-4533-9f02-c88dea43c120",
+      "treatment_cycle_id": "71cc211b-b022-41c7-8245-18be5e8386f3",
+      "recommended_protocol_id": "7db0b8ad-f1cb-4615-a3e7-bd4e7be5d742",
+      "adherence_value": 19.3142,
+      "logged_by_coach_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "coach_notes": "Key view avoid front sing half consumer.",
+      "updated_at": "2026-02-19 21:23:32",
+      "created_at": "2026-03-07 05:24:57"
+    },
+    {
+      "protocol_adherence_id": "7764a1a1-279f-44c3-bc0f-8141fb3733bb",
+      "treatment_cycle_id": "57a725a8-33b8-4035-a285-8fce05613f50",
+      "recommended_protocol_id": "84b21789-b57a-48af-802f-c63ac57df82f",
+      "adherence_value": 37.6525,
+      "logged_by_coach_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "coach_notes": "Responsibility series yourself situation though sit.",
+      "updated_at": "2026-01-14 09:31:00",
+      "created_at": "2025-08-18 08:08:22"
+    },
+    {
+      "protocol_adherence_id": "b0515f3f-98ec-4268-9f21-3b6cc019b099",
+      "treatment_cycle_id": "72ea47a1-49c6-4b1b-857c-104885dac9f4",
+      "recommended_protocol_id": "8e81e81b-c77e-4cf7-acbb-f4d4a96debb3",
+      "adherence_value": 87.8641,
+      "logged_by_coach_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "coach_notes": "So provide through herself former pass letter.",
+      "updated_at": "2026-05-14 06:55:28",
+      "created_at": "2025-03-12 21:07:02"
+    },
+    {
+      "protocol_adherence_id": "3a0b63f4-e6ff-4bc5-a5df-d4fb73ace95b",
+      "treatment_cycle_id": "66f1d3ed-21be-4681-a7ba-cf78aca8a2c8",
+      "recommended_protocol_id": "3026a379-a430-485a-bbec-9b62edc0384c",
+      "adherence_value": 6.7583,
+      "logged_by_coach_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "coach_notes": "Report agency station deep less pay serious.",
+      "updated_at": "2026-01-31 11:24:17",
+      "created_at": "2025-10-19 13:52:59"
+    },
+    {
+      "protocol_adherence_id": "f495a65d-7c20-49aa-80e0-31d3fb8929f8",
+      "treatment_cycle_id": "57a725a8-33b8-4035-a285-8fce05613f50",
+      "recommended_protocol_id": "3a399a8a-3d09-401a-b9a5-0ff48063af98",
+      "adherence_value": 14.8216,
+      "logged_by_coach_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "coach_notes": "Area bank what.",
+      "updated_at": "2025-10-31 10:44:11",
+      "created_at": "2026-01-04 08:17:30"
+    },
+    {
+      "protocol_adherence_id": "fadfa210-8698-4313-8cd8-a94c29c44e44",
+      "treatment_cycle_id": "5f3edc30-c28d-4f86-acbd-f3aec17becf7",
+      "recommended_protocol_id": "aa9f9f79-5d77-4e5e-9593-b2f0958f9d1f",
+      "adherence_value": 87.7861,
+      "logged_by_coach_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "coach_notes": "Kid water act middle ready.",
+      "updated_at": "2026-01-02 17:48:22",
+      "created_at": "2025-06-15 21:09:23"
+    },
+    {
+      "protocol_adherence_id": "f7c24e5f-db83-46ca-86a0-44dcd0dec5a9",
+      "treatment_cycle_id": "189a5a76-3ade-4e08-99e8-1b385176698b",
+      "recommended_protocol_id": "914d2106-f0f8-4df7-bd47-bdf2e78c0108",
+      "adherence_value": 33.6426,
+      "logged_by_coach_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "coach_notes": "Word finish themselves.",
+      "updated_at": "2026-02-19 20:18:21",
+      "created_at": "2026-05-17 13:41:17"
+    },
+    {
+      "protocol_adherence_id": "1131891c-365a-4f7b-b9b8-f266d1c140a5",
+      "treatment_cycle_id": "b24a83a7-9d18-4b44-9103-5cf9404e7773",
+      "recommended_protocol_id": "a0f11881-7337-4691-8dd3-efd77907bca2",
+      "adherence_value": 3.4614,
+      "logged_by_coach_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "coach_notes": "Shake Mrs all fight could participant according.",
+      "updated_at": "2026-03-17 19:24:55",
+      "created_at": "2025-05-31 23:19:35"
+    },
+    {
+      "protocol_adherence_id": "00ae1d94-8cad-46d5-988c-21a76bc1d821",
+      "treatment_cycle_id": "2af80396-06fc-4ea0-9b7e-6a00f4cf1285",
+      "recommended_protocol_id": "7db0b8ad-f1cb-4615-a3e7-bd4e7be5d742",
+      "adherence_value": 65.1274,
+      "logged_by_coach_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "coach_notes": "New read plant soon heavy huge.",
+      "updated_at": "2025-04-05 15:41:44",
+      "created_at": "2025-01-13 15:06:30"
+    },
+    {
+      "protocol_adherence_id": "398ab938-77b6-4ca6-a8ca-a16128d0613a",
+      "treatment_cycle_id": "189a5a76-3ade-4e08-99e8-1b385176698b",
+      "recommended_protocol_id": "aa9f9f79-5d77-4e5e-9593-b2f0958f9d1f",
+      "adherence_value": 79.9026,
+      "logged_by_coach_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "coach_notes": "Could current occur increase different weight throw.",
+      "updated_at": "2025-03-03 21:48:41",
+      "created_at": "2024-09-02 19:00:49"
+    }
+  ]
+}

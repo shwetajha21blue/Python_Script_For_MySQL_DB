@@ -1,0 +1,61 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "ri_methodologies",
+  "data": [
+    {
+      "ri_methodology_id": "ecae15fb-1dc6-479a-8f23-91d52e2912ba",
+      "methodology_code": "XU-1529",
+      "methodology_name": "Nicole Terry",
+      "alpha": 70.0869,
+      "beta": 98.902,
+      "custom_parameters": "{\"key\":\"value\"}",
+      "is_active": true,
+      "version": "during",
+      "created_at": "2025-11-12 07:09:26"
+    },
+    {
+      "ri_methodology_id": "62d0251d-c689-455e-ad9b-e3593e0e7fe5",
+      "methodology_code": "DV-4419",
+      "methodology_name": "Kathryn Valenzuela",
+      "alpha": 9.662,
+      "beta": 73.3422,
+      "custom_parameters": "{\"key\":\"value\"}",
+      "is_active": false,
+      "version": "difference",
+      "created_at": "2024-07-31 11:10:59"
+    },
+    {
+      "ri_methodology_id": "bb40b554-b1f6-4e5d-9691-263e8ac6da39",
+      "methodology_code": "IZ-9515",
+      "methodology_name": "Gabriel Ingram",
+      "alpha": 28.7116,
+      "beta": 50.9781,
+      "custom_parameters": "{\"key\":\"value\"}",
+      "is_active": true,
+      "version": "born",
+      "created_at": "2026-01-16 06:17:15"
+    },
+    {
+      "ri_methodology_id": "86b55659-a5f2-42df-9216-c883b94ed9cb",
+      "methodology_code": "ML-6651",
+      "methodology_name": "Laura Wilson",
+      "alpha": 34.9076,
+      "beta": 91.2897,
+      "custom_parameters": "{\"key\":\"value\"}",
+      "is_active": true,
+      "version": "usually",
+      "created_at": "2025-01-16 20:42:19"
+    },
+    {
+      "ri_methodology_id": "4d0bbc0e-1b99-467f-a777-ea2bdfcbc707",
+      "methodology_code": "MD-8655",
+      "methodology_name": "William Wallace",
+      "alpha": 84.7609,
+      "beta": 86.0321,
+      "custom_parameters": "{\"key\":\"value\"}",
+      "is_active": true,
+      "version": "population",
+      "created_at": "2025-08-07 18:58:39"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+    "database_name": "try_database",
+    "tables": [
+        {
+            "table_name": "users",
+            "columns": [
+                {
+                    "name": "user_id",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "first_name",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "last_name",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "date_of_birth",
+                    "type": "date",
+                    "nullable": true
+                },
+                {
+                    "name": "phone_number",
+                    "type": "varchar(10)",
+                    "nullable": true
+                },
+                {
+                    "name": "email",
+                    "type": "varchar",
+                    "nullable": true
+                },
+                {
+                    "name": "sex",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "nullable": true
+                },
+                {
+                    "name": "updated_at",
+                    "type": "timestamp",
+                    "nullable": true
+                },
+                {
+                    "name": "is_active",
+                    "type": "boolean",
+                    "nullable": true
+                }
+            ]
+        },
+        {
+            "table_name": "domain_config",
+            "columns": [
+                {
+                    "name": "domain_id",
+                    "type": "string",
+                    "nullable": false,
+                    "primary_key": true
+                },
+                {
+                    "name": "domain_code",
+                    "type": "string",
+                    "nullable": false,
+                    "unique": true
+                },
+                {
+                    "name": "domain_name",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "measures",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "predicts",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "default_weight",
+                    "type": "decimal",
+                    "nullable": true
+                },
+                {
+                    "name": "version_number",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "is_active",
+                    "type": "boolean",
+                    "nullable": true
+                },
+                {
+                    "name": "effective_from",
+                    "type": "timestamp",
+                    "nullable": true
+                },
+                {
+                    "name": "effective_to",
+                    "type": "timestamp",
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "nullable": true
+                }
+            ]
+        }
+    ]
+}

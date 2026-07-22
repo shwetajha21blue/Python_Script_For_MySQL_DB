@@ -1,0 +1,281 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "biomarker_weight_history",
+  "data": [
+    {
+      "biomarker_weight_history_id": "e6f23b81-1e00-4724-b5db-5b5855e0be47",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "biomarker_id": "3adab649-19b4-4eb2-8279-3a8e87ff8960",
+      "previous_weight": 63.4322,
+      "updated_weight": 13.5708,
+      "alpha_used": 27.3619,
+      "update_reason": "also",
+      "effective_from": "2025-01-27 13:58:04",
+      "created_at": "2024-12-02 08:48:25"
+    },
+    {
+      "biomarker_weight_history_id": "ebc405d5-a3b3-41e9-9156-5b7c1ca71d4d",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "biomarker_id": "d2377dda-bc99-4bb5-8e6a-134cc8153f08",
+      "previous_weight": 71.6292,
+      "updated_weight": 98.0428,
+      "alpha_used": 57.9402,
+      "update_reason": "simply",
+      "effective_from": "2026-06-24 18:37:49",
+      "created_at": "2025-02-28 02:03:37"
+    },
+    {
+      "biomarker_weight_history_id": "874f8e33-945f-4eb8-a826-e574f0fdb54e",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "biomarker_id": "a35b971f-74c6-41f4-89a6-44f30bf2c6ad",
+      "previous_weight": 5.7148,
+      "updated_weight": 69.6307,
+      "alpha_used": 29.274,
+      "update_reason": "couple",
+      "effective_from": "2024-12-15 20:38:46",
+      "created_at": "2026-02-28 15:17:51"
+    },
+    {
+      "biomarker_weight_history_id": "48e0d2ae-2587-4a99-9ad4-cc5321772c5a",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "biomarker_id": "da8e6192-a873-4526-9c00-f2b2d2891a4d",
+      "previous_weight": 22.8247,
+      "updated_weight": 80.3898,
+      "alpha_used": 22.9264,
+      "update_reason": "chair",
+      "effective_from": "2026-02-24 22:11:09",
+      "created_at": "2025-01-21 11:11:45"
+    },
+    {
+      "biomarker_weight_history_id": "890dea19-15c8-4866-8a8b-971c2435e544",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "biomarker_id": "35adda5f-2e73-4443-a8a6-42caf280da02",
+      "previous_weight": 18.3606,
+      "updated_weight": 78.9359,
+      "alpha_used": 52.8283,
+      "update_reason": "suffer",
+      "effective_from": "2024-09-01 00:07:21",
+      "created_at": "2025-02-16 11:50:37"
+    },
+    {
+      "biomarker_weight_history_id": "ec45baf3-76d6-4629-8bf4-558b1c75f144",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "biomarker_id": "17cb13b8-7c5b-4885-8824-2ff831c0d8a1",
+      "previous_weight": 9.7254,
+      "updated_weight": 74.6876,
+      "alpha_used": 20.3374,
+      "update_reason": "attorney",
+      "effective_from": "2024-09-10 06:28:37",
+      "created_at": "2026-03-06 22:48:10"
+    },
+    {
+      "biomarker_weight_history_id": "459cce6b-a6d2-492f-9f4f-3eb00f5d01f9",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "biomarker_id": "cb94a8a2-4389-49f6-abc1-ee75bd3aa9f2",
+      "previous_weight": 93.2727,
+      "updated_weight": 58.7441,
+      "alpha_used": 48.4431,
+      "update_reason": "in",
+      "effective_from": "2025-03-26 15:22:09",
+      "created_at": "2026-06-20 10:46:13"
+    },
+    {
+      "biomarker_weight_history_id": "c1278004-3648-4f14-b685-91cfdae704ad",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "biomarker_id": "cb94a8a2-4389-49f6-abc1-ee75bd3aa9f2",
+      "previous_weight": 14.5594,
+      "updated_weight": 63.6125,
+      "alpha_used": 37.9092,
+      "update_reason": "computer",
+      "effective_from": "2024-12-30 23:25:18",
+      "created_at": "2026-01-19 22:51:51"
+    },
+    {
+      "biomarker_weight_history_id": "e34a72f6-ad70-4a60-bf85-567adf1792b1",
+      "user_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "biomarker_id": "17cb13b8-7c5b-4885-8824-2ff831c0d8a1",
+      "previous_weight": 80.8764,
+      "updated_weight": 48.835,
+      "alpha_used": 93.1882,
+      "update_reason": "this",
+      "effective_from": "2025-05-27 01:14:30",
+      "created_at": "2025-04-22 00:39:18"
+    },
+    {
+      "biomarker_weight_history_id": "b9a16252-83f6-448a-86c6-8ad00e0cca8a",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "biomarker_id": "69d4844d-2c3f-4966-9580-21275ebfd12e",
+      "previous_weight": 91.9481,
+      "updated_weight": 59.7644,
+      "alpha_used": 22.2966,
+      "update_reason": "high",
+      "effective_from": "2026-05-14 00:37:36",
+      "created_at": "2025-10-10 01:40:44"
+    },
+    {
+      "biomarker_weight_history_id": "26209dfb-c46f-42da-92a7-6f3ae3ae4d3e",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "biomarker_id": "b334fd1a-8f80-4681-9b80-4d7bf0603fa5",
+      "previous_weight": 63.964,
+      "updated_weight": 1.9896,
+      "alpha_used": 15.0171,
+      "update_reason": "against",
+      "effective_from": "2025-02-01 23:45:24",
+      "created_at": "2026-07-15 01:53:50"
+    },
+    {
+      "biomarker_weight_history_id": "b08aa4af-2819-4600-abee-179c988c203c",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "biomarker_id": "98c3969b-0c52-4e75-8d02-5ba66dd2ec77",
+      "previous_weight": 23.1226,
+      "updated_weight": 23.6063,
+      "alpha_used": 19.1095,
+      "update_reason": "suddenly",
+      "effective_from": "2026-04-16 12:28:35",
+      "created_at": "2026-03-20 22:34:53"
+    },
+    {
+      "biomarker_weight_history_id": "3456c4e4-1359-4f46-9fa7-a9cd35e7ca29",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "biomarker_id": "a43de9dd-0abf-492c-b030-fc9405fe39ac",
+      "previous_weight": 95.9504,
+      "updated_weight": 51.5269,
+      "alpha_used": 46.2043,
+      "update_reason": "less",
+      "effective_from": "2026-02-12 16:00:02",
+      "created_at": "2025-08-30 11:16:49"
+    },
+    {
+      "biomarker_weight_history_id": "65803fc5-51de-4997-932f-ee1faac66bc5",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "biomarker_id": "a35b971f-74c6-41f4-89a6-44f30bf2c6ad",
+      "previous_weight": 50.2211,
+      "updated_weight": 35.1996,
+      "alpha_used": 58.2002,
+      "update_reason": "some",
+      "effective_from": "2025-10-05 09:39:51",
+      "created_at": "2026-04-10 13:18:18"
+    },
+    {
+      "biomarker_weight_history_id": "78f370c7-a591-4cfa-b7ff-b6108fcee572",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "biomarker_id": "35adda5f-2e73-4443-a8a6-42caf280da02",
+      "previous_weight": 19.8574,
+      "updated_weight": 53.6836,
+      "alpha_used": 95.5149,
+      "update_reason": "eat",
+      "effective_from": "2025-11-28 18:44:21",
+      "created_at": "2024-09-21 17:37:24"
+    },
+    {
+      "biomarker_weight_history_id": "aa92331d-f6d5-4c30-87da-10d3c8b623da",
+      "user_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "biomarker_id": "3cb16c2d-b539-46f7-8ebe-8e65e6b7d4ae",
+      "previous_weight": 87.8255,
+      "updated_weight": 53.9947,
+      "alpha_used": 41.5915,
+      "update_reason": "former",
+      "effective_from": "2025-02-22 00:05:44",
+      "created_at": "2025-02-18 11:58:50"
+    },
+    {
+      "biomarker_weight_history_id": "309e09b7-7530-4a62-a306-7ea8dcb1ba6d",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "biomarker_id": "98c3969b-0c52-4e75-8d02-5ba66dd2ec77",
+      "previous_weight": 6.7763,
+      "updated_weight": 71.4804,
+      "alpha_used": 48.3758,
+      "update_reason": "perhaps",
+      "effective_from": "2025-06-29 14:50:05",
+      "created_at": "2025-05-26 08:56:44"
+    },
+    {
+      "biomarker_weight_history_id": "fbb4906e-5abe-478a-9925-9a73d5c182fe",
+      "user_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "biomarker_id": "cb94a8a2-4389-49f6-abc1-ee75bd3aa9f2",
+      "previous_weight": 55.7781,
+      "updated_weight": 97.6393,
+      "alpha_used": 3.6158,
+      "update_reason": "myself",
+      "effective_from": "2026-03-20 04:55:28",
+      "created_at": "2025-03-31 09:06:27"
+    },
+    {
+      "biomarker_weight_history_id": "e3927f9b-3e35-4859-b8f2-c5be0709346f",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "biomarker_id": "4e07c419-4f1d-4bab-a6a7-0e36357602c2",
+      "previous_weight": 84.0249,
+      "updated_weight": 49.0892,
+      "alpha_used": 61.1624,
+      "update_reason": "floor",
+      "effective_from": "2024-09-16 12:25:22",
+      "created_at": "2025-03-05 23:12:02"
+    },
+    {
+      "biomarker_weight_history_id": "de8436c4-203d-4ed9-8393-c1b65c8bf4a7",
+      "user_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "biomarker_id": "8191752e-7a74-4acb-80bc-bbceb2c08f5b",
+      "previous_weight": 37.1412,
+      "updated_weight": 21.9447,
+      "alpha_used": 74.0157,
+      "update_reason": "letter",
+      "effective_from": "2026-06-21 21:14:01",
+      "created_at": "2024-07-25 20:11:50"
+    },
+    {
+      "biomarker_weight_history_id": "8ba43b47-24f5-457d-9a3e-a52eb5cbb122",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "biomarker_id": "a43de9dd-0abf-492c-b030-fc9405fe39ac",
+      "previous_weight": 25.6021,
+      "updated_weight": 85.2101,
+      "alpha_used": 37.603,
+      "update_reason": "music",
+      "effective_from": "2025-06-12 03:12:52",
+      "created_at": "2026-06-03 05:08:33"
+    },
+    {
+      "biomarker_weight_history_id": "0802003e-6281-49c1-b136-bebd8dd16f19",
+      "user_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "biomarker_id": "69d4844d-2c3f-4966-9580-21275ebfd12e",
+      "previous_weight": 27.7556,
+      "updated_weight": 87.7591,
+      "alpha_used": 53.6093,
+      "update_reason": "nature",
+      "effective_from": "2025-01-17 08:38:51",
+      "created_at": "2025-01-31 07:00:18"
+    },
+    {
+      "biomarker_weight_history_id": "2f453571-79d9-49e4-9364-faf6ab6fd3e2",
+      "user_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "biomarker_id": "12ac7fcb-c272-42dc-9059-4062acd1db97",
+      "previous_weight": 9.2758,
+      "updated_weight": 64.8448,
+      "alpha_used": 67.1436,
+      "update_reason": "section",
+      "effective_from": "2024-12-22 16:25:09",
+      "created_at": "2025-07-20 17:16:23"
+    },
+    {
+      "biomarker_weight_history_id": "0f71f077-1076-4ff1-aa1a-67b398b9b593",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "biomarker_id": "8f18df5d-6945-4829-bccb-5547c2f765d1",
+      "previous_weight": 11.6365,
+      "updated_weight": 47.6656,
+      "alpha_used": 57.1691,
+      "update_reason": "focus",
+      "effective_from": "2026-04-17 10:35:56",
+      "created_at": "2026-01-22 05:15:32"
+    },
+    {
+      "biomarker_weight_history_id": "1c889dd2-bae4-44fe-b695-4a24a903c417",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "biomarker_id": "8191752e-7a74-4acb-80bc-bbceb2c08f5b",
+      "previous_weight": 57.6638,
+      "updated_weight": 38.1084,
+      "alpha_used": 78.6406,
+      "update_reason": "open",
+      "effective_from": "2025-05-07 17:03:37",
+      "created_at": "2025-11-16 23:57:35"
+    }
+  ]
+}

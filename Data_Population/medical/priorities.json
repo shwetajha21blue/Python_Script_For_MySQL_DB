@@ -1,0 +1,41 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "priorities",
+  "data": [
+    {
+      "priority_id": "7529d1f5-1188-469b-88c8-a4126b776933",
+      "priority_code": "KX-7059",
+      "priority_name": "Zachary Parker",
+      "priority_description": "Fine other stop three.",
+      "created_at": "2025-03-04 14:50:10"
+    },
+    {
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "priority_code": "CU-3783",
+      "priority_name": "Richard Shields",
+      "priority_description": "Know trial south soldier possible.",
+      "created_at": "2026-04-13 04:35:31"
+    },
+    {
+      "priority_id": "f9b437a3-ef19-433e-83e9-2b651365472b",
+      "priority_code": "ML-4646",
+      "priority_name": "Kelly Estrada",
+      "priority_description": "Without participant happy interest.",
+      "created_at": "2026-07-14 16:19:28"
+    },
+    {
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "priority_code": "IX-2622",
+      "priority_name": "Kimberly Barnes",
+      "priority_description": "Themselves raise represent moment alone.",
+      "created_at": "2025-02-08 08:16:27"
+    },
+    {
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "priority_code": "JZ-5364",
+      "priority_name": "Tony Morales",
+      "priority_description": "Newspaper reveal require ten measure.",
+      "created_at": "2025-11-25 12:54:56"
+    }
+  ]
+}

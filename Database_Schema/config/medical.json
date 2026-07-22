@@ -1,0 +1,2514 @@
+{
+    "database_name": "shweta_database",
+    "tables": [
+        {
+            "table_name": "users",
+            "columns": [
+                {
+                    "name": "user_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "first_name",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "last_name",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "date_of_birth",
+                    "type": "date",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "phone_number",
+                    "type": "varchar(10)",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "email",
+                    "type": "varchar",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "sex",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "updated_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "is_active",
+                    "type": "boolean",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": []
+        },
+        {
+            "table_name": "domain_config",
+            "columns": [
+                {
+                    "name": "domain_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "domain_code",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": true,
+                    "nullable": false
+                },
+                {
+                    "name": "domain_name",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "measures",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "predicts",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "default_weight",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "version_number",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "is_active",
+                    "type": "boolean",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "effective_from",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "effective_to",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": []
+        },
+        {
+            "table_name": "biomarker_master",
+            "columns": [
+                {
+                    "name": "biomarker_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "domain_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "biomarker_code",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": true,
+                    "nullable": false
+                },
+                {
+                    "name": "biomarker_name",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "biomarker_description",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "domain_id",
+                    "references_table": "domain_config",
+                    "references_column": "domain_id"
+                }
+            ]
+        },
+        {
+            "table_name": "assessment_sessions",
+            "columns": [
+                {
+                    "name": "assessment_session_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "user_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "session_name",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "session_type",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "assessment_timestamp",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "user_id",
+                    "references_table": "users",
+                    "references_column": "user_id"
+                }
+            ]
+        },
+        {
+            "table_name": "biomarker_observations",
+            "columns": [
+                {
+                    "name": "biomarker_observation_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "assessment_session_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "biomarker_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "raw_value",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "observation_source",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "observation_status",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "quality_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "observed_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "assessment_session_id",
+                    "references_table": "assessment_sessions",
+                    "references_column": "assessment_session_id"
+                },
+                {
+                    "column": "biomarker_id",
+                    "references_table": "biomarker_master",
+                    "references_column": "biomarker_id"
+                }
+            ]
+        },
+        {
+            "table_name": "biomarker_model_config",
+            "columns": [
+                {
+                    "name": "biomarker_model_config_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "biomarker_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "model_type",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "x0",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "k",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "gaussian_mu",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "gaussian_sigma",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "clinical_weight",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "risk_model_weight",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "trend_weight",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "variability_weight",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "version_number",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "is_active",
+                    "type": "boolean",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "effective_from",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "effective_to",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "biomarker_id",
+                    "references_table": "biomarker_master",
+                    "references_column": "biomarker_id"
+                }
+            ]
+        },
+        {
+            "table_name": "resilience_band_config",
+            "columns": [
+                {
+                    "name": "band_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "band_name",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "score_min",
+                    "type": "int",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "score_max",
+                    "type": "int",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "description",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": []
+        },
+        {
+            "table_name": "ri_methodologies",
+            "columns": [
+                {
+                    "name": "ri_methodology_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "methodology_code",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": true,
+                    "nullable": true
+                },
+                {
+                    "name": "methodology_name",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "alpha",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "beta",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "custom_parameters",
+                    "type": "json",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "is_active",
+                    "type": "boolean",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "version",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": []
+        },
+        {
+            "table_name": "priorities",
+            "columns": [
+                {
+                    "name": "priority_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "priority_code",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": true,
+                    "nullable": true
+                },
+                {
+                    "name": "priority_name",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "priority_description",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": []
+        },
+        {
+            "table_name": "protocols",
+            "columns": [
+                {
+                    "name": "protocol_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "protocol_code",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": true,
+                    "nullable": true
+                },
+                {
+                    "name": "protocol_name",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "protocol_description",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "protocol_type",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "evidence_level",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": []
+        },
+        {
+            "table_name": "recommendation_events",
+            "columns": [
+                {
+                    "name": "recommendation_event_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "assessment_session_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "user_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "recommendation_reasoning",
+                    "type": "json",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "recommendation_version",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "assessment_session_id",
+                    "references_table": "assessment_sessions",
+                    "references_column": "assessment_session_id"
+                },
+                {
+                    "column": "user_id",
+                    "references_table": "users",
+                    "references_column": "user_id"
+                }
+            ]
+        },
+        {
+            "table_name": "treatment_cycles",
+            "columns": [
+                {
+                    "name": "treatment_cycle_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "user_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "recommendation_event_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "baseline_session_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "followup_session_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "status",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "started_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "ended_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "user_id",
+                    "references_table": "users",
+                    "references_column": "user_id"
+                },
+                {
+                    "column": "recommendation_event_id",
+                    "references_table": "recommendation_events",
+                    "references_column": "recommendation_event_id"
+                },
+                {
+                    "column": "baseline_session_id",
+                    "references_table": "assessment_sessions",
+                    "references_column": "assessment_session_id"
+                },
+                {
+                    "column": "followup_session_id",
+                    "references_table": "assessment_sessions",
+                    "references_column": "assessment_session_id"
+                }
+            ]
+        },
+        {
+            "table_name": "recommended_protocols",
+            "columns": [
+                {
+                    "name": "recommended_protocol_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "recommendation_event_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "recommended_priority_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "protocol_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "recommendation_event_id",
+                    "references_table": "recommendation_events",
+                    "references_column": "recommendation_event_id"
+                },
+                {
+                    "column": "recommended_priority_id",
+                    "references_table": "recommended_priorities",
+                    "references_column": "recommended_priority_id"
+                },
+                {
+                    "column": "protocol_id",
+                    "references_table": "protocols",
+                    "references_column": "protocol_id"
+                }
+            ]
+        },
+        {
+            "table_name": "user_profiles",
+            "columns": [
+                {
+                    "name": "user_profile_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "user_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": true,
+                    "nullable": false
+                },
+                {
+                    "name": "height_cm",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "weight_kg",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "body_fat_percent",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "training_status",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "primary_sport",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "smoking_status",
+                    "type": "boolean",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "alcohol_frequency",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "sleep_target_hours",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "updated_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "user_id",
+                    "references_table": "users",
+                    "references_column": "user_id"
+                }
+            ]
+        },
+        {
+            "table_name": "biomarker_clinical_config",
+            "columns": [
+                {
+                    "name": "biomarker_clinical_config_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "biomarker_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "biomarker_name",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "unit",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "normalization_type",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "optimal_direction",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "physiological_min",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "physiological_max",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "clinical_meaning",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "why_it_matters",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "version_number",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "is_active",
+                    "type": "boolean",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "effective_from",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "effective_to",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "biomarker_id",
+                    "references_table": "biomarker_master",
+                    "references_column": "biomarker_id"
+                }
+            ]
+        },
+        {
+            "table_name": "biomarker_clinical_ranges",
+            "columns": [
+                {
+                    "name": "biomarker_clinical_range_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "biomarker_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "range_label",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "range_min",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "range_max",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "clinical_interpretation",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "risk_priority",
+                    "type": "int",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "biomarker_id",
+                    "references_table": "biomarker_master",
+                    "references_column": "biomarker_id"
+                }
+            ]
+        },
+        {
+            "table_name": "biomarker_scores",
+            "columns": [
+                {
+                    "name": "biomarker_score_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "biomarker_observation_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": true,
+                    "nullable": false
+                },
+                {
+                    "name": "biomarker_model_config_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "clinical_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "risk_model_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "trend_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "variability_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "final_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "assigned_band_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "confidence_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "biomarker_observation_id",
+                    "references_table": "biomarker_observations",
+                    "references_column": "biomarker_observation_id"
+                },
+                {
+                    "column": "biomarker_model_config_id",
+                    "references_table": "biomarker_model_config",
+                    "references_column": "biomarker_model_config_id"
+                },
+                {
+                    "column": "assigned_band_id",
+                    "references_table": "resilience_band_config",
+                    "references_column": "band_id"
+                }
+            ]
+        },
+        {
+            "table_name": "domain_scores",
+            "columns": [
+                {
+                    "name": "domain_score_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "assessment_session_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "domain_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "domain_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "assessment_session_id",
+                    "references_table": "assessment_sessions",
+                    "references_column": "assessment_session_id"
+                },
+                {
+                    "column": "domain_id",
+                    "references_table": "domain_config",
+                    "references_column": "domain_id"
+                }
+            ]
+        },
+        {
+            "table_name": "resilience_index_scores",
+            "columns": [
+                {
+                    "name": "resilience_index_score_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "assessment_session_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": true,
+                    "nullable": false
+                },
+                {
+                    "name": "ri_methodology_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "domain_component_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "wearable_component_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "final_resilience_index",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "assessment_session_id",
+                    "references_table": "assessment_sessions",
+                    "references_column": "assessment_session_id"
+                },
+                {
+                    "column": "ri_methodology_id",
+                    "references_table": "ri_methodologies",
+                    "references_column": "ri_methodology_id"
+                }
+            ]
+        },
+        {
+            "table_name": "biomarker_weight_history",
+            "columns": [
+                {
+                    "name": "biomarker_weight_history_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "user_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "biomarker_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "previous_weight",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "updated_weight",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "alpha_used",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "update_reason",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "effective_from",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "user_id",
+                    "references_table": "users",
+                    "references_column": "user_id"
+                },
+                {
+                    "column": "biomarker_id",
+                    "references_table": "biomarker_master",
+                    "references_column": "biomarker_id"
+                }
+            ]
+        },
+        {
+            "table_name": "biomarker_band_priorities",
+            "columns": [
+                {
+                    "name": "biomarker_band_priority_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "biomarker_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "band_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "priority_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "priority_rank",
+                    "type": "int",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "version_number",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "is_active",
+                    "type": "boolean",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "effective_from",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "effective_to",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "biomarker_id",
+                    "references_table": "biomarker_master",
+                    "references_column": "biomarker_id"
+                },
+                {
+                    "column": "band_id",
+                    "references_table": "resilience_band_config",
+                    "references_column": "band_id"
+                },
+                {
+                    "column": "priority_id",
+                    "references_table": "priorities",
+                    "references_column": "priority_id"
+                }
+            ]
+        },
+        {
+            "table_name": "domain_band_priorities",
+            "columns": [
+                {
+                    "name": "domain_band_priority_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "domain_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "band_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "priority_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "priority_rank",
+                    "type": "int",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "version_number",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "is_active",
+                    "type": "boolean",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "effective_from",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "effective_to",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "domain_id",
+                    "references_table": "domain_config",
+                    "references_column": "domain_id"
+                },
+                {
+                    "column": "band_id",
+                    "references_table": "resilience_band_config",
+                    "references_column": "band_id"
+                },
+                {
+                    "column": "priority_id",
+                    "references_table": "priorities",
+                    "references_column": "priority_id"
+                }
+            ]
+        },
+        {
+            "table_name": "biomarker_priority_protocol_mapping",
+            "columns": [
+                {
+                    "name": "biomarker_pp_mapping_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "priority_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "protocol_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "priority_id",
+                    "references_table": "priorities",
+                    "references_column": "priority_id"
+                },
+                {
+                    "column": "protocol_id",
+                    "references_table": "protocols",
+                    "references_column": "protocol_id"
+                }
+            ]
+        },
+        {
+            "table_name": "domain_priority_protocol_mapping",
+            "columns": [
+                {
+                    "name": "domain_pp_mapping_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "priority_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "protocol_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "priority_id",
+                    "references_table": "priorities",
+                    "references_column": "priority_id"
+                },
+                {
+                    "column": "protocol_id",
+                    "references_table": "protocols",
+                    "references_column": "protocol_id"
+                }
+            ]
+        },
+        {
+            "table_name": "recommendation_snapshot",
+            "columns": [
+                {
+                    "name": "recommendation_snapshot_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "recommendation_event_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "biomarker_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "domain_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "raw_value",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "normalized_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "clinical_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "risk_model_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "trend_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "variability_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "final_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "biomarker_weight",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "assigned_band",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "model_version",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "config_version",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "recommendation_event_id",
+                    "references_table": "recommendation_events",
+                    "references_column": "recommendation_event_id"
+                },
+                {
+                    "column": "biomarker_id",
+                    "references_table": "biomarker_master",
+                    "references_column": "biomarker_id"
+                },
+                {
+                    "column": "domain_id",
+                    "references_table": "domain_config",
+                    "references_column": "domain_id"
+                }
+            ]
+        },
+        {
+            "table_name": "recommended_priorities",
+            "columns": [
+                {
+                    "name": "recommended_priority_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "recommendation_event_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "biomarker_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "domain_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "source_type",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "biomarker_score_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "priority_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "band_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "recommendation_event_id",
+                    "references_table": "recommendation_events",
+                    "references_column": "recommendation_event_id"
+                },
+                {
+                    "column": "biomarker_id",
+                    "references_table": "biomarker_master",
+                    "references_column": "biomarker_id"
+                },
+                {
+                    "column": "domain_id",
+                    "references_table": "domain_config",
+                    "references_column": "domain_id"
+                },
+                {
+                    "column": "biomarker_score_id",
+                    "references_table": "biomarker_scores",
+                    "references_column": "biomarker_score_id"
+                },
+                {
+                    "column": "priority_id",
+                    "references_table": "priorities",
+                    "references_column": "priority_id"
+                },
+                {
+                    "column": "band_id",
+                    "references_table": "resilience_band_config",
+                    "references_column": "band_id"
+                }
+            ]
+        },
+        {
+            "table_name": "protocol_adherence_snapshots",
+            "columns": [
+                {
+                    "name": "protocol_adherence_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "treatment_cycle_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "recommended_protocol_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "adherence_value",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "logged_by_coach_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "coach_notes",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "updated_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "treatment_cycle_id",
+                    "references_table": "treatment_cycles",
+                    "references_column": "treatment_cycle_id"
+                },
+                {
+                    "column": "recommended_protocol_id",
+                    "references_table": "recommended_protocols",
+                    "references_column": "recommended_protocol_id"
+                },
+                {
+                    "column": "logged_by_coach_id",
+                    "references_table": "users",
+                    "references_column": "user_id"
+                }
+            ]
+        },
+        {
+            "table_name": "wearable_scores",
+            "columns": [
+                {
+                    "name": "wearable_score_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "user_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "assessment_session_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "wearable_source",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "biomarker_code",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "baseline_score",
+                    "type": "float",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "variability_score",
+                    "type": "float",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "trend_score",
+                    "type": "float",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "coverage_score",
+                    "type": "float",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "final_biomarker_score",
+                    "type": "float",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "source_intake_score",
+                    "type": "float",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "final_wearable_score",
+                    "type": "float",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "methodology_version",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "config_version",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": []
+        },
+        {
+            "table_name": "user_adaptive_wearable_weights",
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "user_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "target_type",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "target_name",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "parent_source",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "weight",
+                    "type": "float",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "confidence_score",
+                    "type": "float",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "data_consistency_score",
+                    "type": "float",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "updated_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": []
+        },
+        {
+            "table_name": "wearable_data_files",
+            "columns": [
+                {
+                    "name": "wearable_file_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "user_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "wearable_source",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "file_name",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "storage_uri",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "file_format",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "ingestion_status",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "start_time",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "end_time",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "uploaded_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "processed_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "error_message",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "row_count",
+                    "type": "int",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "metadata",
+                    "type": "json",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": []
+        },
+        {
+            "table_name": "oura_data",
+            "columns": [
+                {
+                    "name": "oura_data_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "assessment_session_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "record_date",
+                    "type": "date",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "average_rhr",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "sleep_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "activity_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "readiness_score",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "updated_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "assessment_session_id",
+                    "references_table": "assessment_sessions",
+                    "references_column": "assessment_session_id"
+                }
+            ]
+        },
+        {
+            "table_name": "apple_watch_data",
+            "columns": [
+                {
+                    "name": "apple_watch_data_id",
+                    "type": "string",
+                    "primary_key": true,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "assessment_session_id",
+                    "type": "string",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "record_date",
+                    "type": "date",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": false
+                },
+                {
+                    "name": "record_time",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "step_count",
+                    "type": "int",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "distance_km",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "energy_burned_kcal",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "flights_climbed",
+                    "type": "int",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "walking_double_support_percentage",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "walking_speed_kmh",
+                    "type": "decimal",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "created_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                },
+                {
+                    "name": "updated_at",
+                    "type": "timestamp",
+                    "primary_key": false,
+                    "unique": false,
+                    "nullable": true
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "assessment_session_id",
+                    "references_table": "assessment_sessions",
+                    "references_column": "assessment_session_id"
+                }
+            ]
+        }
+    ]
+}

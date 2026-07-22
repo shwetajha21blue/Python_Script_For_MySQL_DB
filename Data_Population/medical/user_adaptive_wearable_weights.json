@@ -1,0 +1,61 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "user_adaptive_wearable_weights",
+  "data": [
+    {
+      "id": "2f25c740-0a58-4043-8628-745b3e057a39",
+      "user_id": "interesting",
+      "target_type": "late",
+      "target_name": "Gabrielle Vega",
+      "parent_source": "begin",
+      "weight": 0.099485,
+      "confidence_score": 0.384985,
+      "data_consistency_score": 0.977885,
+      "updated_at": "2026-03-20 11:57:09"
+    },
+    {
+      "id": "07a2121e-74f9-40e2-92ac-338598f75aa3",
+      "user_id": "few",
+      "target_type": "camera",
+      "target_name": "Anthony Woods",
+      "parent_source": "rich",
+      "weight": 0.673038,
+      "confidence_score": 0.294787,
+      "data_consistency_score": 0.351695,
+      "updated_at": "2024-11-10 15:11:48"
+    },
+    {
+      "id": "64821469-5539-4e2c-a6c7-2b309df66993",
+      "user_id": "pattern",
+      "target_type": "left",
+      "target_name": "Jennifer Rhodes",
+      "parent_source": "population",
+      "weight": 0.333026,
+      "confidence_score": 0.47266,
+      "data_consistency_score": 0.052362,
+      "updated_at": "2025-03-15 18:34:12"
+    },
+    {
+      "id": "8d3d7dc2-ebe5-4bc4-84fc-0b6ee8a4d4ce",
+      "user_id": "half",
+      "target_type": "according",
+      "target_name": "Melissa Grant",
+      "parent_source": "work",
+      "weight": 0.857123,
+      "confidence_score": 0.190311,
+      "data_consistency_score": 0.059203,
+      "updated_at": "2026-04-22 11:57:58"
+    },
+    {
+      "id": "46b9c491-7fe0-4c43-b8ac-bd468019434c",
+      "user_id": "reason",
+      "target_type": "run",
+      "target_name": "Russell Lopez",
+      "parent_source": "fast",
+      "weight": 0.440972,
+      "confidence_score": 0.974739,
+      "data_consistency_score": 0.03936,
+      "updated_at": "2026-05-06 17:38:02"
+    }
+  ]
+}

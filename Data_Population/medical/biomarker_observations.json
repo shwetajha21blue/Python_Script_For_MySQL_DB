@@ -1,0 +1,281 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "biomarker_observations",
+  "data": [
+    {
+      "biomarker_observation_id": "8efaf4fa-97fa-4cc6-8d32-9bc5a109763b",
+      "assessment_session_id": "361c94f4-f751-4f77-b9fe-541b74a2fa35",
+      "biomarker_id": "12ac7fcb-c272-42dc-9059-4062acd1db97",
+      "raw_value": 78.6986,
+      "observation_source": "medical",
+      "observation_status": "help",
+      "quality_score": 40.6715,
+      "observed_at": "2024-10-09 07:26:52",
+      "created_at": "2025-12-11 02:45:14"
+    },
+    {
+      "biomarker_observation_id": "811cce2a-ef76-4345-8c59-850c1083cd9b",
+      "assessment_session_id": "598ee363-8e9d-44b1-b8a0-6a05ae79c245",
+      "biomarker_id": "72e902c1-f847-4923-9a55-9bc1b6aae381",
+      "raw_value": 73.918,
+      "observation_source": "environmental",
+      "observation_status": "collection",
+      "quality_score": 68.6677,
+      "observed_at": "2025-06-25 20:47:02",
+      "created_at": "2025-03-27 07:54:00"
+    },
+    {
+      "biomarker_observation_id": "71cce459-e4dd-40d7-8190-a11ffe1f453c",
+      "assessment_session_id": "cf32bd6a-2d4a-4c6f-961e-0148ad3e54f3",
+      "biomarker_id": "a43de9dd-0abf-492c-b030-fc9405fe39ac",
+      "raw_value": 97.5151,
+      "observation_source": "plant",
+      "observation_status": "thus",
+      "quality_score": 19.4841,
+      "observed_at": "2025-04-25 00:00:25",
+      "created_at": "2025-11-10 20:16:29"
+    },
+    {
+      "biomarker_observation_id": "112f3191-4d83-4175-b1f3-fbec3ff9bc4b",
+      "assessment_session_id": "361c94f4-f751-4f77-b9fe-541b74a2fa35",
+      "biomarker_id": "baa54880-25ae-4d87-9863-d735f8582901",
+      "raw_value": 58.7229,
+      "observation_source": "blood",
+      "observation_status": "east",
+      "quality_score": 76.378,
+      "observed_at": "2025-03-03 03:08:33",
+      "created_at": "2025-02-03 07:45:37"
+    },
+    {
+      "biomarker_observation_id": "eec3fcfe-11fe-40a8-b13d-65b92151807f",
+      "assessment_session_id": "7544f09a-eaec-4b97-b463-55bcd3d47860",
+      "biomarker_id": "a43de9dd-0abf-492c-b030-fc9405fe39ac",
+      "raw_value": 73.6254,
+      "observation_source": "buy",
+      "observation_status": "crime",
+      "quality_score": 31.2128,
+      "observed_at": "2025-11-05 13:05:28",
+      "created_at": "2025-11-22 13:56:48"
+    },
+    {
+      "biomarker_observation_id": "a73e27ef-2f79-46ba-9b5f-546c2ac65f4d",
+      "assessment_session_id": "7b3ac96b-9e1c-4275-8cc2-46119d84a9fe",
+      "biomarker_id": "46b78f79-6f8f-4d13-b0d5-942405e1a325",
+      "raw_value": 75.0244,
+      "observation_source": "own",
+      "observation_status": "fact",
+      "quality_score": 19.2912,
+      "observed_at": "2024-10-06 20:58:22",
+      "created_at": "2025-06-15 04:07:17"
+    },
+    {
+      "biomarker_observation_id": "e8b3ab21-f6bc-4eb6-83e8-1468af6b861f",
+      "assessment_session_id": "7544f09a-eaec-4b97-b463-55bcd3d47860",
+      "biomarker_id": "673d7c2f-b87b-44ce-a2e1-b81bb8a30118",
+      "raw_value": 42.1622,
+      "observation_source": "miss",
+      "observation_status": "family",
+      "quality_score": 16.5817,
+      "observed_at": "2024-12-17 09:58:48",
+      "created_at": "2025-09-29 18:11:09"
+    },
+    {
+      "biomarker_observation_id": "39fb5a93-27f9-489f-bac8-8aa958e7986f",
+      "assessment_session_id": "217243ca-0dae-4d3e-a152-1a6f7da58e14",
+      "biomarker_id": "baa54880-25ae-4d87-9863-d735f8582901",
+      "raw_value": 53.1232,
+      "observation_source": "idea",
+      "observation_status": "sister",
+      "quality_score": 80.0654,
+      "observed_at": "2025-08-10 19:05:36",
+      "created_at": "2024-12-03 17:15:20"
+    },
+    {
+      "biomarker_observation_id": "47a6854d-4d44-4b33-86eb-25e0c778385b",
+      "assessment_session_id": "e54b406b-2bb7-4097-9b58-12902e75800e",
+      "biomarker_id": "f6bdac43-34b7-4336-9f0c-720987ef61c5",
+      "raw_value": 97.3952,
+      "observation_source": "skin",
+      "observation_status": "economic",
+      "quality_score": 86.7623,
+      "observed_at": "2025-02-21 16:08:32",
+      "created_at": "2024-11-01 05:17:26"
+    },
+    {
+      "biomarker_observation_id": "8964a37d-9385-4b10-9651-0791f0e5b5f8",
+      "assessment_session_id": "e3848a70-4aca-42a8-8459-e49372f35a8c",
+      "biomarker_id": "baa54880-25ae-4d87-9863-d735f8582901",
+      "raw_value": 76.6426,
+      "observation_source": "write",
+      "observation_status": "culture",
+      "quality_score": 81.1255,
+      "observed_at": "2024-08-27 14:59:01",
+      "created_at": "2025-06-02 07:56:48"
+    },
+    {
+      "biomarker_observation_id": "690c27ca-6380-4bab-b0f9-7c5a2011bbef",
+      "assessment_session_id": "1e1379f1-467f-44b4-bd21-50c835a9be71",
+      "biomarker_id": "3adab649-19b4-4eb2-8279-3a8e87ff8960",
+      "raw_value": 41.7047,
+      "observation_source": "trouble",
+      "observation_status": "six",
+      "quality_score": 29.972,
+      "observed_at": "2024-09-28 22:00:24",
+      "created_at": "2025-08-19 19:36:50"
+    },
+    {
+      "biomarker_observation_id": "629ea7da-6df2-436c-87c3-db92acde28e1",
+      "assessment_session_id": "f63c0879-9b2f-41b2-ac26-178dcfc2e86a",
+      "biomarker_id": "69d4844d-2c3f-4966-9580-21275ebfd12e",
+      "raw_value": 7.1468,
+      "observation_source": "it",
+      "observation_status": "pay",
+      "quality_score": 76.6338,
+      "observed_at": "2025-06-22 03:47:30",
+      "created_at": "2025-02-03 03:10:46"
+    },
+    {
+      "biomarker_observation_id": "fc8b2a4e-a6f6-41ef-89ea-cc8431e79ecc",
+      "assessment_session_id": "7544f09a-eaec-4b97-b463-55bcd3d47860",
+      "biomarker_id": "673d7c2f-b87b-44ce-a2e1-b81bb8a30118",
+      "raw_value": 0.2842,
+      "observation_source": "next",
+      "observation_status": "forget",
+      "quality_score": 42.236,
+      "observed_at": "2024-12-15 19:33:32",
+      "created_at": "2025-08-20 07:43:44"
+    },
+    {
+      "biomarker_observation_id": "dfc1603f-f647-4d92-be11-d11f0790a9bb",
+      "assessment_session_id": "1e1379f1-467f-44b4-bd21-50c835a9be71",
+      "biomarker_id": "baa54880-25ae-4d87-9863-d735f8582901",
+      "raw_value": 52.9691,
+      "observation_source": "affect",
+      "observation_status": "once",
+      "quality_score": 31.5827,
+      "observed_at": "2025-11-11 07:52:09",
+      "created_at": "2026-04-14 12:40:08"
+    },
+    {
+      "biomarker_observation_id": "2598988c-c1ed-4aef-bbd6-f4d259f0683d",
+      "assessment_session_id": "4d6d64c3-aece-4f1b-9248-932e82f01ae9",
+      "biomarker_id": "673d7c2f-b87b-44ce-a2e1-b81bb8a30118",
+      "raw_value": 21.0927,
+      "observation_source": "trip",
+      "observation_status": "break",
+      "quality_score": 13.6043,
+      "observed_at": "2025-10-25 19:45:55",
+      "created_at": "2024-11-20 19:22:42"
+    },
+    {
+      "biomarker_observation_id": "7ef6d373-3753-41c2-82d3-7f9dd0248c11",
+      "assessment_session_id": "7544f09a-eaec-4b97-b463-55bcd3d47860",
+      "biomarker_id": "8f18df5d-6945-4829-bccb-5547c2f765d1",
+      "raw_value": 45.7652,
+      "observation_source": "best",
+      "observation_status": "arm",
+      "quality_score": 90.7528,
+      "observed_at": "2025-12-27 22:05:02",
+      "created_at": "2024-11-03 19:34:46"
+    },
+    {
+      "biomarker_observation_id": "68379146-77d3-462f-b450-bb2eb7c00f65",
+      "assessment_session_id": "96f6bca4-b767-4c06-a73b-7d0df94eeaf3",
+      "biomarker_id": "72e902c1-f847-4923-9a55-9bc1b6aae381",
+      "raw_value": 4.8658,
+      "observation_source": "country",
+      "observation_status": "put",
+      "quality_score": 58.2201,
+      "observed_at": "2026-01-22 17:53:33",
+      "created_at": "2025-03-12 23:03:49"
+    },
+    {
+      "biomarker_observation_id": "37678934-275f-4f5b-8dba-3b19be058972",
+      "assessment_session_id": "3b9c66ba-d849-4205-ac24-377a669466fd",
+      "biomarker_id": "8191752e-7a74-4acb-80bc-bbceb2c08f5b",
+      "raw_value": 56.342,
+      "observation_source": "can",
+      "observation_status": "somebody",
+      "quality_score": 76.776,
+      "observed_at": "2024-09-06 17:34:07",
+      "created_at": "2025-04-20 01:51:32"
+    },
+    {
+      "biomarker_observation_id": "667dbc35-9146-4bc4-a345-06a0d85a188e",
+      "assessment_session_id": "7544f09a-eaec-4b97-b463-55bcd3d47860",
+      "biomarker_id": "a43de9dd-0abf-492c-b030-fc9405fe39ac",
+      "raw_value": 53.6158,
+      "observation_source": "collection",
+      "observation_status": "picture",
+      "quality_score": 57.3176,
+      "observed_at": "2026-04-08 23:36:20",
+      "created_at": "2026-05-14 02:31:49"
+    },
+    {
+      "biomarker_observation_id": "c13a1ef1-69bc-4e7e-8797-edc2be9650b4",
+      "assessment_session_id": "4c41aa69-8706-4cb4-930c-9730d0175d0b",
+      "biomarker_id": "cb94a8a2-4389-49f6-abc1-ee75bd3aa9f2",
+      "raw_value": 38.5273,
+      "observation_source": "artist",
+      "observation_status": "each",
+      "quality_score": 2.8207,
+      "observed_at": "2025-07-09 03:15:06",
+      "created_at": "2025-09-14 07:15:57"
+    },
+    {
+      "biomarker_observation_id": "b94939a5-3586-4bcf-aba7-f758f1424300",
+      "assessment_session_id": "7b3ac96b-9e1c-4275-8cc2-46119d84a9fe",
+      "biomarker_id": "3cb16c2d-b539-46f7-8ebe-8e65e6b7d4ae",
+      "raw_value": 94.4336,
+      "observation_source": "officer",
+      "observation_status": "collection",
+      "quality_score": 84.7907,
+      "observed_at": "2024-08-30 10:55:21",
+      "created_at": "2025-12-22 00:15:27"
+    },
+    {
+      "biomarker_observation_id": "e0aa8304-21a9-49c2-935a-1b7048729ac1",
+      "assessment_session_id": "7b3ac96b-9e1c-4275-8cc2-46119d84a9fe",
+      "biomarker_id": "8191752e-7a74-4acb-80bc-bbceb2c08f5b",
+      "raw_value": 37.0082,
+      "observation_source": "but",
+      "observation_status": "behind",
+      "quality_score": 2.878,
+      "observed_at": "2026-07-01 00:02:02",
+      "created_at": "2026-02-15 00:42:09"
+    },
+    {
+      "biomarker_observation_id": "374ff501-123c-4aca-b828-0b61d4ed4703",
+      "assessment_session_id": "96f6bca4-b767-4c06-a73b-7d0df94eeaf3",
+      "biomarker_id": "17cb13b8-7c5b-4885-8824-2ff831c0d8a1",
+      "raw_value": 10.4666,
+      "observation_source": "yeah",
+      "observation_status": "budget",
+      "quality_score": 84.3653,
+      "observed_at": "2025-08-16 02:16:11",
+      "created_at": "2025-12-21 00:56:55"
+    },
+    {
+      "biomarker_observation_id": "241cfb0e-d687-464c-8378-8faa6c7a9bc6",
+      "assessment_session_id": "3b9c66ba-d849-4205-ac24-377a669466fd",
+      "biomarker_id": "69d4844d-2c3f-4966-9580-21275ebfd12e",
+      "raw_value": 98.622,
+      "observation_source": "feel",
+      "observation_status": "fall",
+      "quality_score": 43.7825,
+      "observed_at": "2025-10-18 19:39:55",
+      "created_at": "2025-03-30 23:26:43"
+    },
+    {
+      "biomarker_observation_id": "3ab658f2-f817-4337-8ae1-632d78d54023",
+      "assessment_session_id": "157cd57a-3754-4519-956d-85f43c9a941b",
+      "biomarker_id": "a35b971f-74c6-41f4-89a6-44f30bf2c6ad",
+      "raw_value": 37.9561,
+      "observation_source": "opportunity",
+      "observation_status": "cut",
+      "quality_score": 12.4374,
+      "observed_at": "2025-10-15 08:09:30",
+      "created_at": "2026-01-23 02:51:27"
+    }
+  ]
+}

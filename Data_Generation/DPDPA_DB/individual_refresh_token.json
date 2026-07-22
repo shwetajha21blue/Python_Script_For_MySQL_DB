@@ -1,0 +1,906 @@
+{
+  "database_name": "dpdpa_database",
+  "table_name": "individual_refresh_token",
+  "data": [
+    {
+      "individual_refresh_token_id": "080f4c62-0de8-44ea-bbf0-c15c42b99d7c",
+      "individual_id": "herself",
+      "token_hash": "ground",
+      "is_revoked": true,
+      "issued_at": "2026-04-15 18:46:25",
+      "expires_at": "2025-07-19 22:36:23",
+      "revoked_at": "2026-01-17 00:41:14"
+    },
+    {
+      "individual_refresh_token_id": "488a9184-0eb2-4621-9316-c3d8f2da36cc",
+      "individual_id": "there",
+      "token_hash": "red",
+      "is_revoked": false,
+      "issued_at": "2024-09-22 13:10:24",
+      "expires_at": "2025-07-29 16:05:30",
+      "revoked_at": "2026-03-31 10:03:13"
+    },
+    {
+      "individual_refresh_token_id": "b13b9537-8658-4831-9be0-0d18d88440ec",
+      "individual_id": "phone",
+      "token_hash": "much",
+      "is_revoked": true,
+      "issued_at": "2026-05-11 16:17:40",
+      "expires_at": "2026-04-10 01:41:32",
+      "revoked_at": "2026-02-02 11:08:14"
+    },
+    {
+      "individual_refresh_token_id": "040595c2-2dd2-4ddc-b2b0-45a84eaadc3f",
+      "individual_id": "poor",
+      "token_hash": "business",
+      "is_revoked": false,
+      "issued_at": "2025-01-16 02:51:38",
+      "expires_at": "2024-09-16 11:23:00",
+      "revoked_at": "2024-10-04 08:33:34"
+    },
+    {
+      "individual_refresh_token_id": "366bbd39-f58c-4f23-a17d-ff39e9b313ff",
+      "individual_id": "business",
+      "token_hash": "similar",
+      "is_revoked": true,
+      "issued_at": "2025-02-22 04:29:50",
+      "expires_at": "2026-06-21 07:00:24",
+      "revoked_at": "2025-04-25 06:25:11"
+    },
+    {
+      "individual_refresh_token_id": "b35b315a-e6e1-4d2f-97e4-33db5fb9e73b",
+      "individual_id": "certainly",
+      "token_hash": "change",
+      "is_revoked": false,
+      "issued_at": "2025-12-31 02:04:12",
+      "expires_at": "2026-06-10 21:07:02",
+      "revoked_at": "2024-12-10 07:24:12"
+    },
+    {
+      "individual_refresh_token_id": "8d3d314f-f449-4e9e-9c6b-662116588aa6",
+      "individual_id": "seek",
+      "token_hash": "early",
+      "is_revoked": true,
+      "issued_at": "2025-03-15 02:22:33",
+      "expires_at": "2026-04-06 14:08:26",
+      "revoked_at": "2024-10-01 18:10:18"
+    },
+    {
+      "individual_refresh_token_id": "a5123928-2bf0-4cdb-8f48-1c2715540343",
+      "individual_id": "sure",
+      "token_hash": "series",
+      "is_revoked": false,
+      "issued_at": "2025-07-02 10:11:30",
+      "expires_at": "2024-10-21 11:41:05",
+      "revoked_at": "2026-02-03 18:43:04"
+    },
+    {
+      "individual_refresh_token_id": "2c595f47-6eef-4186-b2f1-ab63f3f9f0e2",
+      "individual_id": "lot",
+      "token_hash": "the",
+      "is_revoked": false,
+      "issued_at": "2026-05-14 21:18:35",
+      "expires_at": "2025-03-28 21:14:57",
+      "revoked_at": "2025-10-23 05:26:14"
+    },
+    {
+      "individual_refresh_token_id": "219605e7-e9a6-470d-ada9-149c53d7c73f",
+      "individual_id": "say",
+      "token_hash": "language",
+      "is_revoked": true,
+      "issued_at": "2026-03-28 05:20:25",
+      "expires_at": "2025-11-04 23:52:50",
+      "revoked_at": "2025-06-06 23:21:40"
+    },
+    {
+      "individual_refresh_token_id": "5432f23b-7576-4c4e-b1a2-49cc434053a9",
+      "individual_id": "glass",
+      "token_hash": "edge",
+      "is_revoked": false,
+      "issued_at": "2024-12-31 17:06:16",
+      "expires_at": "2024-08-27 03:56:23",
+      "revoked_at": "2025-02-12 09:50:37"
+    },
+    {
+      "individual_refresh_token_id": "37bc36e9-fca5-443f-96a4-ee31aaee8493",
+      "individual_id": "Congress",
+      "token_hash": "know",
+      "is_revoked": false,
+      "issued_at": "2024-07-22 14:50:53",
+      "expires_at": "2026-05-03 19:26:46",
+      "revoked_at": "2025-07-10 07:40:44"
+    },
+    {
+      "individual_refresh_token_id": "75987be3-9900-482e-89f0-5ef93f81872a",
+      "individual_id": "give",
+      "token_hash": "himself",
+      "is_revoked": true,
+      "issued_at": "2024-12-30 00:51:38",
+      "expires_at": "2024-08-27 11:09:38",
+      "revoked_at": "2024-11-10 02:49:21"
+    },
+    {
+      "individual_refresh_token_id": "be21fdc6-c314-4785-bb7e-791bba2afed2",
+      "individual_id": "surface",
+      "token_hash": "standard",
+      "is_revoked": true,
+      "issued_at": "2025-01-22 17:38:03",
+      "expires_at": "2026-02-08 07:37:34",
+      "revoked_at": "2024-10-11 17:39:22"
+    },
+    {
+      "individual_refresh_token_id": "29b54d48-06ea-4b47-886a-7245d79f97fd",
+      "individual_id": "collection",
+      "token_hash": "many",
+      "is_revoked": false,
+      "issued_at": "2025-11-19 19:47:53",
+      "expires_at": "2025-05-12 15:18:25",
+      "revoked_at": "2026-01-25 19:06:31"
+    },
+    {
+      "individual_refresh_token_id": "8a7579e7-9c1a-4739-8742-2c1b6c339e05",
+      "individual_id": "serve",
+      "token_hash": "past",
+      "is_revoked": true,
+      "issued_at": "2025-05-08 13:44:57",
+      "expires_at": "2026-07-06 10:35:45",
+      "revoked_at": "2025-10-10 05:22:42"
+    },
+    {
+      "individual_refresh_token_id": "6b3020f4-4f1b-4e59-8ab1-f5f4f981dd02",
+      "individual_id": "mind",
+      "token_hash": "figure",
+      "is_revoked": true,
+      "issued_at": "2026-06-20 16:53:57",
+      "expires_at": "2025-03-17 08:31:10",
+      "revoked_at": "2024-12-29 17:25:32"
+    },
+    {
+      "individual_refresh_token_id": "d91e9bae-37e7-4d4c-ba46-a442c9dc1900",
+      "individual_id": "pick",
+      "token_hash": "go",
+      "is_revoked": false,
+      "issued_at": "2026-04-14 11:35:12",
+      "expires_at": "2024-11-19 17:31:29",
+      "revoked_at": "2025-11-02 03:09:37"
+    },
+    {
+      "individual_refresh_token_id": "02f44177-e2b1-4524-b77b-04a66ed8b0f4",
+      "individual_id": "fire",
+      "token_hash": "weight",
+      "is_revoked": true,
+      "issued_at": "2025-07-20 03:38:36",
+      "expires_at": "2025-09-12 06:53:18",
+      "revoked_at": "2026-05-12 01:11:55"
+    },
+    {
+      "individual_refresh_token_id": "605a1d87-9611-4785-bb9a-891d37c7897b",
+      "individual_id": "what",
+      "token_hash": "plant",
+      "is_revoked": false,
+      "issued_at": "2024-12-28 02:12:38",
+      "expires_at": "2026-07-02 17:44:43",
+      "revoked_at": "2025-03-01 03:03:28"
+    },
+    {
+      "individual_refresh_token_id": "b59c17ed-de7d-45ea-ab01-bc066f82240c",
+      "individual_id": "give",
+      "token_hash": "threat",
+      "is_revoked": true,
+      "issued_at": "2025-06-17 04:22:02",
+      "expires_at": "2025-11-25 16:24:16",
+      "revoked_at": "2026-04-24 08:28:42"
+    },
+    {
+      "individual_refresh_token_id": "66e471cb-ee82-473b-98fc-86298d5132cc",
+      "individual_id": "pattern",
+      "token_hash": "south",
+      "is_revoked": false,
+      "issued_at": "2026-01-10 13:13:21",
+      "expires_at": "2026-04-25 13:44:52",
+      "revoked_at": "2025-11-02 16:36:15"
+    },
+    {
+      "individual_refresh_token_id": "96082220-a034-41d0-9404-fae43c9c3783",
+      "individual_id": "hair",
+      "token_hash": "heavy",
+      "is_revoked": true,
+      "issued_at": "2026-03-02 00:57:41",
+      "expires_at": "2025-08-20 17:18:49",
+      "revoked_at": "2024-10-31 11:29:01"
+    },
+    {
+      "individual_refresh_token_id": "db00473d-d48a-4c88-8ef3-2b3f109d4183",
+      "individual_id": "floor",
+      "token_hash": "beyond",
+      "is_revoked": false,
+      "issued_at": "2025-09-29 17:35:09",
+      "expires_at": "2026-05-07 22:13:01",
+      "revoked_at": "2026-05-21 06:54:02"
+    },
+    {
+      "individual_refresh_token_id": "e0be4b37-aea8-4575-8e65-b8e5b7be7dae",
+      "individual_id": "herself",
+      "token_hash": "nearly",
+      "is_revoked": false,
+      "issued_at": "2024-09-09 19:08:20",
+      "expires_at": "2025-06-07 15:44:35",
+      "revoked_at": "2024-11-30 08:39:13"
+    },
+    {
+      "individual_refresh_token_id": "7924dc77-f973-44b4-87a1-0318892b620c",
+      "individual_id": "officer",
+      "token_hash": "military",
+      "is_revoked": true,
+      "issued_at": "2026-05-22 05:31:22",
+      "expires_at": "2025-04-25 03:35:28",
+      "revoked_at": "2024-10-31 00:10:50"
+    },
+    {
+      "individual_refresh_token_id": "5aea4f39-4660-4e01-8e71-8a27a60453e3",
+      "individual_id": "hair",
+      "token_hash": "enter",
+      "is_revoked": true,
+      "issued_at": "2024-11-11 03:00:00",
+      "expires_at": "2025-06-05 05:53:37",
+      "revoked_at": "2026-05-12 10:19:52"
+    },
+    {
+      "individual_refresh_token_id": "c6004bf9-4927-4204-8587-0ee3ff0cae7c",
+      "individual_id": "follow",
+      "token_hash": "eye",
+      "is_revoked": false,
+      "issued_at": "2025-12-15 06:36:24",
+      "expires_at": "2026-06-19 05:39:25",
+      "revoked_at": "2026-04-21 06:40:54"
+    },
+    {
+      "individual_refresh_token_id": "6f2da28c-62d0-4cea-8278-bb23355f2516",
+      "individual_id": "e670b288-ff73-499d-a451-7ee9b72fef73",
+      "token_hash": "maintain",
+      "is_revoked": false,
+      "issued_at": "2024-10-08 17:26:14",
+      "expires_at": "2025-01-11 19:24:02",
+      "revoked_at": "2025-12-30 18:08:06"
+    },
+    {
+      "individual_refresh_token_id": "950f6def-11b4-456d-ad12-380bafa94078",
+      "individual_id": "Republican",
+      "token_hash": "board",
+      "is_revoked": true,
+      "issued_at": "2024-09-19 16:45:08",
+      "expires_at": "2026-01-30 19:15:18",
+      "revoked_at": "2025-04-08 06:41:41"
+    },
+    {
+      "individual_refresh_token_id": "28a45746-6525-4fd4-95b2-d25c2edbbdfd",
+      "individual_id": "party",
+      "token_hash": "find",
+      "is_revoked": true,
+      "issued_at": "2025-09-06 23:40:14",
+      "expires_at": "2025-11-26 22:53:32",
+      "revoked_at": "2025-05-20 18:46:26"
+    },
+    {
+      "individual_refresh_token_id": "73bd39f2-3dfd-41d1-9f83-d348b368d2b4",
+      "individual_id": "end",
+      "token_hash": "argue",
+      "is_revoked": true,
+      "issued_at": "2025-06-30 16:59:31",
+      "expires_at": "2025-01-03 17:43:24",
+      "revoked_at": "2025-04-04 14:26:27"
+    },
+    {
+      "individual_refresh_token_id": "3b074b3a-ab9c-42ae-ac8d-ffbdde9be405",
+      "individual_id": "go",
+      "token_hash": "ahead",
+      "is_revoked": false,
+      "issued_at": "2026-05-19 18:31:58",
+      "expires_at": "2024-08-06 02:38:39",
+      "revoked_at": "2024-10-27 00:29:42"
+    },
+    {
+      "individual_refresh_token_id": "b7f66a57-c826-4235-b912-26ab9f0bcc53",
+      "individual_id": "remain",
+      "token_hash": "movement",
+      "is_revoked": false,
+      "issued_at": "2025-12-04 20:24:11",
+      "expires_at": "2025-06-19 16:53:34",
+      "revoked_at": "2026-05-25 16:10:33"
+    },
+    {
+      "individual_refresh_token_id": "6adf204c-8bb3-4cfa-8106-5b7697dde387",
+      "individual_id": "serve",
+      "token_hash": "back",
+      "is_revoked": true,
+      "issued_at": "2025-02-02 21:32:07",
+      "expires_at": "2024-11-02 21:23:36",
+      "revoked_at": "2024-08-25 19:28:28"
+    },
+    {
+      "individual_refresh_token_id": "0f9748d2-8284-4c72-8f9a-47703987a243",
+      "individual_id": "fight",
+      "token_hash": "wait",
+      "is_revoked": false,
+      "issued_at": "2024-10-25 07:40:16",
+      "expires_at": "2025-01-09 15:51:57",
+      "revoked_at": "2024-10-05 10:46:40"
+    },
+    {
+      "individual_refresh_token_id": "e1f9c9da-cd9b-42e6-85ea-f6f632f755c8",
+      "individual_id": "blue",
+      "token_hash": "Mrs",
+      "is_revoked": false,
+      "issued_at": "2025-03-12 12:36:59",
+      "expires_at": "2024-10-18 02:42:08",
+      "revoked_at": "2024-12-28 04:34:09"
+    },
+    {
+      "individual_refresh_token_id": "59bc2728-de8f-4494-bf92-ad1e78c1a721",
+      "individual_id": "hair",
+      "token_hash": "rise",
+      "is_revoked": true,
+      "issued_at": "2024-08-25 09:58:33",
+      "expires_at": "2024-12-12 04:55:46",
+      "revoked_at": "2026-05-05 12:13:48"
+    },
+    {
+      "individual_refresh_token_id": "bcad236e-30cf-4024-8bc1-641c094923d1",
+      "individual_id": "on",
+      "token_hash": "world",
+      "is_revoked": true,
+      "issued_at": "2024-11-04 10:00:08",
+      "expires_at": "2025-09-02 19:28:37",
+      "revoked_at": "2024-08-02 17:07:17"
+    },
+    {
+      "individual_refresh_token_id": "2a87d54f-a963-42c8-b31c-2bb52ac79641",
+      "individual_id": "78d1d5b7-0f76-4d6d-ab80-81f627c35a46",
+      "token_hash": "night",
+      "is_revoked": true,
+      "issued_at": "2025-02-28 20:41:28",
+      "expires_at": "2026-02-15 20:50:37",
+      "revoked_at": "2024-09-22 19:29:08"
+    },
+    {
+      "individual_refresh_token_id": "94a32e0a-12d6-44c2-bec4-7144dfcfa946",
+      "individual_id": "notice",
+      "token_hash": "lot",
+      "is_revoked": false,
+      "issued_at": "2025-08-21 20:55:58",
+      "expires_at": "2026-03-21 16:19:36",
+      "revoked_at": "2024-12-26 15:07:54"
+    },
+    {
+      "individual_refresh_token_id": "aa1a4875-5bf4-41bf-8160-9b0daa9cfddd",
+      "individual_id": "million",
+      "token_hash": "indeed",
+      "is_revoked": false,
+      "issued_at": "2025-06-18 16:55:52",
+      "expires_at": "2024-10-02 03:23:12",
+      "revoked_at": "2025-11-12 17:26:20"
+    },
+    {
+      "individual_refresh_token_id": "d3e35c21-ff61-458a-8189-567e535082bd",
+      "individual_id": "rise",
+      "token_hash": "audience",
+      "is_revoked": false,
+      "issued_at": "2025-12-10 02:42:04",
+      "expires_at": "2025-12-03 19:47:14",
+      "revoked_at": "2025-10-30 06:16:57"
+    },
+    {
+      "individual_refresh_token_id": "9fa7d3f4-16a3-44d6-9655-43deaa05996e",
+      "individual_id": "very",
+      "token_hash": "research",
+      "is_revoked": true,
+      "issued_at": "2024-11-30 21:00:55",
+      "expires_at": "2026-02-12 23:42:18",
+      "revoked_at": "2026-03-14 18:33:16"
+    },
+    {
+      "individual_refresh_token_id": "d4e8d979-e331-4137-8649-ba8224d3a0d7",
+      "individual_id": "follow",
+      "token_hash": "final",
+      "is_revoked": false,
+      "issued_at": "2026-03-05 19:27:52",
+      "expires_at": "2024-12-01 00:48:23",
+      "revoked_at": "2025-08-25 17:55:20"
+    },
+    {
+      "individual_refresh_token_id": "f71c9b09-5d40-4e65-a1c9-ca38df8cc4c4",
+      "individual_id": "there",
+      "token_hash": "my",
+      "is_revoked": true,
+      "issued_at": "2026-02-23 01:47:30",
+      "expires_at": "2025-05-09 03:45:43",
+      "revoked_at": "2024-12-25 12:18:53"
+    },
+    {
+      "individual_refresh_token_id": "b1af50ee-92dd-4052-a6a4-32af88b74aaf",
+      "individual_id": "food",
+      "token_hash": "letter",
+      "is_revoked": true,
+      "issued_at": "2024-11-02 17:12:01",
+      "expires_at": "2024-10-01 21:14:45",
+      "revoked_at": "2026-07-11 15:11:12"
+    },
+    {
+      "individual_refresh_token_id": "49b615f3-2f6e-4cfc-90db-e9de75be5cba",
+      "individual_id": "authority",
+      "token_hash": "yard",
+      "is_revoked": true,
+      "issued_at": "2026-04-12 04:08:41",
+      "expires_at": "2025-05-22 10:12:14",
+      "revoked_at": "2024-08-10 07:38:26"
+    },
+    {
+      "individual_refresh_token_id": "ea7c5fcd-35bc-43bf-994b-80a770dca7ef",
+      "individual_id": "on",
+      "token_hash": "service",
+      "is_revoked": false,
+      "issued_at": "2024-12-02 06:59:00",
+      "expires_at": "2026-04-27 01:08:55",
+      "revoked_at": "2025-12-10 18:46:15"
+    },
+    {
+      "individual_refresh_token_id": "9dd18e2b-7334-4bce-a2fc-cf47786dcaf9",
+      "individual_id": "herself",
+      "token_hash": "adult",
+      "is_revoked": false,
+      "issued_at": "2026-03-22 00:24:34",
+      "expires_at": "2025-12-11 02:15:57",
+      "revoked_at": "2026-05-30 21:41:51"
+    },
+    {
+      "individual_refresh_token_id": "4d787461-9dc6-4cf1-b19b-19874da82400",
+      "individual_id": "chair",
+      "token_hash": "reveal",
+      "is_revoked": true,
+      "issued_at": "2026-04-10 03:22:22",
+      "expires_at": "2024-09-28 09:55:02",
+      "revoked_at": "2025-03-17 19:51:58"
+    },
+    {
+      "individual_refresh_token_id": "31978d9e-f177-4f74-955d-f8978e95163f",
+      "individual_id": "position",
+      "token_hash": "difference",
+      "is_revoked": true,
+      "issued_at": "2025-04-15 20:47:18",
+      "expires_at": "2025-04-03 13:34:54",
+      "revoked_at": "2026-03-28 10:12:08"
+    },
+    {
+      "individual_refresh_token_id": "cb64214a-3326-46e6-a170-3a3de0a2cfef",
+      "individual_id": "expert",
+      "token_hash": "class",
+      "is_revoked": true,
+      "issued_at": "2025-08-13 14:42:18",
+      "expires_at": "2025-10-17 07:18:19",
+      "revoked_at": "2026-03-24 13:03:07"
+    },
+    {
+      "individual_refresh_token_id": "6f924e73-e3b6-4d5d-a298-09047d4117c4",
+      "individual_id": "business",
+      "token_hash": "commercial",
+      "is_revoked": false,
+      "issued_at": "2025-04-26 23:50:24",
+      "expires_at": "2025-05-31 00:58:49",
+      "revoked_at": "2026-03-02 12:50:27"
+    },
+    {
+      "individual_refresh_token_id": "bb2c0cc6-9fe8-4b3c-823c-d3b41205dd64",
+      "individual_id": "chair",
+      "token_hash": "face",
+      "is_revoked": false,
+      "issued_at": "2025-10-25 17:55:42",
+      "expires_at": "2025-09-30 07:13:28",
+      "revoked_at": "2026-06-21 04:05:45"
+    },
+    {
+      "individual_refresh_token_id": "2c922073-c52d-4191-985c-a4d1927f64b9",
+      "individual_id": "five",
+      "token_hash": "age",
+      "is_revoked": true,
+      "issued_at": "2025-07-24 04:17:46",
+      "expires_at": "2025-11-03 09:59:32",
+      "revoked_at": "2025-06-05 15:25:28"
+    },
+    {
+      "individual_refresh_token_id": "0708a48e-4439-4f92-a4b9-c2cbfb9341b4",
+      "individual_id": "authority",
+      "token_hash": "amount",
+      "is_revoked": true,
+      "issued_at": "2024-12-22 11:09:54",
+      "expires_at": "2025-03-16 04:03:16",
+      "revoked_at": "2026-02-17 00:28:00"
+    },
+    {
+      "individual_refresh_token_id": "dc954fa8-b918-4dbc-bc9d-11843be717d0",
+      "individual_id": "record",
+      "token_hash": "same",
+      "is_revoked": false,
+      "issued_at": "2025-04-08 12:08:30",
+      "expires_at": "2025-03-15 08:36:42",
+      "revoked_at": "2026-06-04 00:29:50"
+    },
+    {
+      "individual_refresh_token_id": "8904a89c-b3b1-4c53-92f1-40d6b6279542",
+      "individual_id": "record",
+      "token_hash": "section",
+      "is_revoked": true,
+      "issued_at": "2025-10-04 13:03:00",
+      "expires_at": "2024-07-26 13:22:35",
+      "revoked_at": "2026-01-28 06:42:39"
+    },
+    {
+      "individual_refresh_token_id": "657495bc-97bc-4bb5-bdbb-3726d561062a",
+      "individual_id": "million",
+      "token_hash": "development",
+      "is_revoked": true,
+      "issued_at": "2026-02-27 03:23:42",
+      "expires_at": "2025-04-16 14:40:57",
+      "revoked_at": "2025-08-07 02:09:30"
+    },
+    {
+      "individual_refresh_token_id": "f236b390-a63c-4ab9-93e4-46ad57c67492",
+      "individual_id": "position",
+      "token_hash": "under",
+      "is_revoked": false,
+      "issued_at": "2024-08-17 08:22:16",
+      "expires_at": "2025-10-07 15:55:23",
+      "revoked_at": "2026-05-11 18:16:03"
+    },
+    {
+      "individual_refresh_token_id": "9657040b-873c-4abc-8e8e-9adb8eb5ce97",
+      "individual_id": "five",
+      "token_hash": "community",
+      "is_revoked": false,
+      "issued_at": "2026-03-02 20:41:22",
+      "expires_at": "2025-06-22 03:49:08",
+      "revoked_at": "2024-07-24 15:18:47"
+    },
+    {
+      "individual_refresh_token_id": "6a457d51-88e4-49b2-b9c2-2e993160a022",
+      "individual_id": "million",
+      "token_hash": "production",
+      "is_revoked": false,
+      "issued_at": "2025-01-17 23:18:41",
+      "expires_at": "2025-09-22 23:48:39",
+      "revoked_at": "2025-10-10 10:36:25"
+    },
+    {
+      "individual_refresh_token_id": "ad85298d-84b9-4f42-a583-6a92794f0741",
+      "individual_id": "chair",
+      "token_hash": "remain",
+      "is_revoked": false,
+      "issued_at": "2025-10-01 02:05:07",
+      "expires_at": "2026-04-04 11:53:12",
+      "revoked_at": "2025-05-12 22:08:10"
+    },
+    {
+      "individual_refresh_token_id": "7270d8ba-ba41-4315-af49-0acc0f060b08",
+      "individual_id": "put",
+      "token_hash": "performance",
+      "is_revoked": true,
+      "issued_at": "2026-04-09 23:53:17",
+      "expires_at": "2026-04-23 01:56:32",
+      "revoked_at": "2025-09-21 14:12:14"
+    },
+    {
+      "individual_refresh_token_id": "362d7308-6cb1-4732-b5b9-af44455475e0",
+      "individual_id": "sign",
+      "token_hash": "range",
+      "is_revoked": false,
+      "issued_at": "2025-01-16 00:59:55",
+      "expires_at": "2024-12-28 12:20:57",
+      "revoked_at": "2025-11-12 12:34:03"
+    },
+    {
+      "individual_refresh_token_id": "462d07c2-2e20-462b-8d3d-8d5d11cc8b90",
+      "individual_id": "up",
+      "token_hash": "until",
+      "is_revoked": false,
+      "issued_at": "2025-07-27 12:46:20",
+      "expires_at": "2025-09-13 02:36:30",
+      "revoked_at": "2026-01-02 02:55:34"
+    },
+    {
+      "individual_refresh_token_id": "fe5b313c-f57f-4527-86ef-dbc205c3e70a",
+      "individual_id": "officer",
+      "token_hash": "sister",
+      "is_revoked": false,
+      "issued_at": "2025-12-28 01:53:52",
+      "expires_at": "2024-11-15 03:18:41",
+      "revoked_at": "2025-11-21 09:46:39"
+    },
+    {
+      "individual_refresh_token_id": "6fcc5612-c89c-4d95-9ccc-572fc31afa3c",
+      "individual_id": "certainly",
+      "token_hash": "way",
+      "is_revoked": false,
+      "issued_at": "2025-06-22 05:53:04",
+      "expires_at": "2025-06-18 18:24:24",
+      "revoked_at": "2024-11-16 00:34:07"
+    },
+    {
+      "individual_refresh_token_id": "8c03ed1b-34ae-40f2-8344-7a70e1936f2d",
+      "individual_id": "tend",
+      "token_hash": "say",
+      "is_revoked": true,
+      "issued_at": "2025-04-18 07:05:44",
+      "expires_at": "2025-10-11 13:28:45",
+      "revoked_at": "2024-09-13 21:28:26"
+    },
+    {
+      "individual_refresh_token_id": "1a18053a-c902-47f8-993d-963f140c6b51",
+      "individual_id": "small",
+      "token_hash": "where",
+      "is_revoked": true,
+      "issued_at": "2026-04-05 23:54:25",
+      "expires_at": "2026-05-11 14:01:01",
+      "revoked_at": "2025-11-19 10:15:01"
+    },
+    {
+      "individual_refresh_token_id": "189c5922-2221-4cec-af41-4a4e59949359",
+      "individual_id": "glass",
+      "token_hash": "suffer",
+      "is_revoked": false,
+      "issued_at": "2025-06-03 03:54:18",
+      "expires_at": "2026-01-25 21:03:44",
+      "revoked_at": "2025-12-29 09:58:38"
+    },
+    {
+      "individual_refresh_token_id": "393875e3-ffff-4aeb-967f-0119e35e070d",
+      "individual_id": "certainly",
+      "token_hash": "today",
+      "is_revoked": false,
+      "issued_at": "2025-03-03 14:19:25",
+      "expires_at": "2024-12-11 07:50:03",
+      "revoked_at": "2025-02-04 17:26:12"
+    },
+    {
+      "individual_refresh_token_id": "bdd2297e-2c8a-49ba-aa1e-767d3a804559",
+      "individual_id": "region",
+      "token_hash": "discover",
+      "is_revoked": false,
+      "issued_at": "2025-09-23 17:22:29",
+      "expires_at": "2026-01-08 15:09:02",
+      "revoked_at": "2026-01-13 21:04:21"
+    },
+    {
+      "individual_refresh_token_id": "a930dfc6-4229-4da8-b63f-1610dfea8dc0",
+      "individual_id": "b5d2dde3-4312-4ebc-86e9-6b554569c1d0",
+      "token_hash": "break",
+      "is_revoked": true,
+      "issued_at": "2026-06-19 23:19:03",
+      "expires_at": "2025-05-23 09:34:29",
+      "revoked_at": "2025-12-09 16:45:00"
+    },
+    {
+      "individual_refresh_token_id": "c46de983-f303-4456-83b4-653d3daeaf90",
+      "individual_id": "rise",
+      "token_hash": "capital",
+      "is_revoked": false,
+      "issued_at": "2026-05-29 14:25:11",
+      "expires_at": "2025-04-12 03:37:10",
+      "revoked_at": "2026-02-25 23:02:21"
+    },
+    {
+      "individual_refresh_token_id": "f4507110-fdd6-4a40-a4ec-02e99527bb12",
+      "individual_id": "five",
+      "token_hash": "these",
+      "is_revoked": true,
+      "issued_at": "2026-01-10 15:49:13",
+      "expires_at": "2025-11-04 23:46:32",
+      "revoked_at": "2025-12-25 18:52:26"
+    },
+    {
+      "individual_refresh_token_id": "9b96cdcb-c52d-49f4-aaa6-fc5243d6cdaf",
+      "individual_id": "clearly",
+      "token_hash": "expert",
+      "is_revoked": true,
+      "issued_at": "2024-09-03 13:57:23",
+      "expires_at": "2024-12-14 11:16:47",
+      "revoked_at": "2025-01-14 06:22:09"
+    },
+    {
+      "individual_refresh_token_id": "a8ccb8a6-c596-4aae-8032-b9e532506651",
+      "individual_id": "PM",
+      "token_hash": "shoulder",
+      "is_revoked": false,
+      "issued_at": "2024-11-02 20:42:42",
+      "expires_at": "2025-11-08 01:28:40",
+      "revoked_at": "2025-06-30 17:37:34"
+    },
+    {
+      "individual_refresh_token_id": "2a681b32-2e3b-4e8f-b91f-04a000be8d3d",
+      "individual_id": "approach",
+      "token_hash": "vote",
+      "is_revoked": false,
+      "issued_at": "2024-11-20 12:11:00",
+      "expires_at": "2025-08-08 04:21:20",
+      "revoked_at": "2026-06-08 08:25:35"
+    },
+    {
+      "individual_refresh_token_id": "e749fd4e-7f69-47d7-bbfa-8cff529dd566",
+      "individual_id": "popular",
+      "token_hash": "police",
+      "is_revoked": true,
+      "issued_at": "2025-12-12 05:50:49",
+      "expires_at": "2025-05-22 15:56:45",
+      "revoked_at": "2025-03-15 09:13:39"
+    },
+    {
+      "individual_refresh_token_id": "1cd81ab3-8cb6-4f42-9ac0-312661fd7640",
+      "individual_id": "e670b288-ff73-499d-a451-7ee9b72fef73",
+      "token_hash": "rate",
+      "is_revoked": false,
+      "issued_at": "2026-05-05 11:53:42",
+      "expires_at": "2025-02-11 19:30:10",
+      "revoked_at": "2025-05-11 06:27:01"
+    },
+    {
+      "individual_refresh_token_id": "ebbe2163-b96e-431e-b875-9897a23764c7",
+      "individual_id": "hair",
+      "token_hash": "full",
+      "is_revoked": true,
+      "issued_at": "2024-11-08 23:17:56",
+      "expires_at": "2025-02-11 07:52:41",
+      "revoked_at": "2024-10-25 01:46:43"
+    },
+    {
+      "individual_refresh_token_id": "e0ab7723-4777-4a22-a4f8-9711bde0c0f4",
+      "individual_id": "million",
+      "token_hash": "buy",
+      "is_revoked": true,
+      "issued_at": "2024-11-30 18:31:56",
+      "expires_at": "2026-02-01 03:19:58",
+      "revoked_at": "2024-12-30 06:32:50"
+    },
+    {
+      "individual_refresh_token_id": "c40b39ae-de2e-4e20-8024-2bab125b67aa",
+      "individual_id": "start",
+      "token_hash": "itself",
+      "is_revoked": false,
+      "issued_at": "2024-10-10 11:49:34",
+      "expires_at": "2025-09-28 05:01:18",
+      "revoked_at": "2025-11-30 04:18:38"
+    },
+    {
+      "individual_refresh_token_id": "671f4dfb-94a3-4e28-88bc-92ace34b684f",
+      "individual_id": "give",
+      "token_hash": "price",
+      "is_revoked": false,
+      "issued_at": "2025-12-17 07:58:32",
+      "expires_at": "2024-10-03 15:47:27",
+      "revoked_at": "2024-11-27 13:25:05"
+    },
+    {
+      "individual_refresh_token_id": "018fd8e5-061c-4499-959c-d28d3c920f8a",
+      "individual_id": "common",
+      "token_hash": "leave",
+      "is_revoked": false,
+      "issued_at": "2025-08-22 23:16:22",
+      "expires_at": "2026-02-06 01:45:44",
+      "revoked_at": "2025-03-31 20:01:54"
+    },
+    {
+      "individual_refresh_token_id": "81ae5df5-d9c1-4d01-ba77-8d96ab89ffac",
+      "individual_id": "anything",
+      "token_hash": "scientist",
+      "is_revoked": true,
+      "issued_at": "2026-06-30 07:34:45",
+      "expires_at": "2025-11-22 14:01:43",
+      "revoked_at": "2026-05-08 00:34:42"
+    },
+    {
+      "individual_refresh_token_id": "6b00e5cc-004e-441e-918a-ab1542d971bb",
+      "individual_id": "start",
+      "token_hash": "need",
+      "is_revoked": false,
+      "issued_at": "2025-08-10 21:51:30",
+      "expires_at": "2025-04-10 16:22:26",
+      "revoked_at": "2026-03-07 18:41:38"
+    },
+    {
+      "individual_refresh_token_id": "23082131-ed3b-4517-8788-1d8e50df5780",
+      "individual_id": "run",
+      "token_hash": "than",
+      "is_revoked": true,
+      "issued_at": "2026-06-01 13:17:39",
+      "expires_at": "2025-10-14 22:29:15",
+      "revoked_at": "2025-02-08 09:25:26"
+    },
+    {
+      "individual_refresh_token_id": "ebb538b5-3f1d-40f5-8756-2a498c9d1ea1",
+      "individual_id": "every",
+      "token_hash": "ball",
+      "is_revoked": false,
+      "issued_at": "2025-08-09 00:12:41",
+      "expires_at": "2024-07-28 05:47:19",
+      "revoked_at": "2025-12-18 14:49:18"
+    },
+    {
+      "individual_refresh_token_id": "1ba37589-1a8f-40e3-8441-558fff857346",
+      "individual_id": "soon",
+      "token_hash": "realize",
+      "is_revoked": true,
+      "issued_at": "2026-02-05 17:29:42",
+      "expires_at": "2024-11-25 15:41:46",
+      "revoked_at": "2025-03-20 19:04:16"
+    },
+    {
+      "individual_refresh_token_id": "92b55b9e-aa00-4ee2-94d5-be6b2c1aa5e0",
+      "individual_id": "soon",
+      "token_hash": "through",
+      "is_revoked": true,
+      "issued_at": "2026-03-15 15:31:22",
+      "expires_at": "2025-08-16 20:42:24",
+      "revoked_at": "2026-04-06 09:10:46"
+    },
+    {
+      "individual_refresh_token_id": "d4b183e1-8b00-41a2-9070-285fe7823c0a",
+      "individual_id": "answer",
+      "token_hash": "family",
+      "is_revoked": true,
+      "issued_at": "2025-04-06 12:37:01",
+      "expires_at": "2026-06-26 06:55:28",
+      "revoked_at": "2025-09-30 00:57:40"
+    },
+    {
+      "individual_refresh_token_id": "6de76e2e-8ac9-4cae-94f0-36f4e4e446b6",
+      "individual_id": "party",
+      "token_hash": "process",
+      "is_revoked": false,
+      "issued_at": "2025-11-09 22:30:47",
+      "expires_at": "2026-01-01 17:49:11",
+      "revoked_at": "2026-05-14 01:52:13"
+    },
+    {
+      "individual_refresh_token_id": "9a35778f-62ee-4368-ba9e-feda94c14760",
+      "individual_id": "million",
+      "token_hash": "fly",
+      "is_revoked": true,
+      "issued_at": "2024-09-24 00:30:16",
+      "expires_at": "2026-01-18 15:27:47",
+      "revoked_at": "2024-12-26 15:48:22"
+    },
+    {
+      "individual_refresh_token_id": "3468b136-1cd2-4687-8a32-ce4c8e002aad",
+      "individual_id": "herself",
+      "token_hash": "western",
+      "is_revoked": false,
+      "issued_at": "2026-03-31 18:47:35",
+      "expires_at": "2025-11-02 02:55:15",
+      "revoked_at": "2025-06-30 14:44:57"
+    },
+    {
+      "individual_refresh_token_id": "7bbee0f0-13ca-4a24-a00b-01430c17fa9e",
+      "individual_id": "brother",
+      "token_hash": "674506d4-5395-49f8-a1bb-6b617900a683",
+      "is_revoked": false,
+      "issued_at": "2025-02-11 09:08:08",
+      "expires_at": "2025-06-12 05:42:55",
+      "revoked_at": "2025-04-24 06:36:15"
+    },
+    {
+      "individual_refresh_token_id": "b260bf7a-c6cd-47c0-831b-13a612475dce",
+      "individual_id": "million",
+      "token_hash": "0197578f-99a0-476e-8bdf-c18e10bd3486",
+      "is_revoked": false,
+      "issued_at": "2024-10-29 17:28:59",
+      "expires_at": "2026-01-21 05:32:57",
+      "revoked_at": "2024-10-11 14:55:23"
+    },
+    {
+      "individual_refresh_token_id": "0f322851-671b-40e7-a2f4-b91e00182f04",
+      "individual_id": "put",
+      "token_hash": "12187bce-f106-44bc-99aa-6c40372f895c",
+      "is_revoked": false,
+      "issued_at": "2025-09-27 16:24:02",
+      "expires_at": "2026-07-17 23:11:52",
+      "revoked_at": "2025-09-02 18:21:09"
+    }
+  ]
+}

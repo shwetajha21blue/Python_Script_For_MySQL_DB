@@ -1,0 +1,156 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "biomarker_priority_protocol_mapping",
+  "data": [
+    {
+      "biomarker_pp_mapping_id": "c5973928-6ddb-438d-a93a-f2a869280b10",
+      "priority_id": "f9b437a3-ef19-433e-83e9-2b651365472b",
+      "protocol_id": "92f6d3d7-dfde-46cc-8dc2-2a0112a8f123",
+      "created_at": "2025-02-04 01:04:27"
+    },
+    {
+      "biomarker_pp_mapping_id": "d25d8ed0-f689-484c-add3-44df3113384b",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "protocol_id": "2f3a5a37-c8f8-423b-a4a9-9f04633b8ee7",
+      "created_at": "2024-09-08 01:55:29"
+    },
+    {
+      "biomarker_pp_mapping_id": "020dea1a-09c1-4c51-9e9c-8312657c035f",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2025-10-21 16:00:05"
+    },
+    {
+      "biomarker_pp_mapping_id": "f816b822-1697-44e7-b13c-3c44fdd94181",
+      "priority_id": "f9b437a3-ef19-433e-83e9-2b651365472b",
+      "protocol_id": "3cce4cba-bfd4-4fef-8cd4-1724aa1804a2",
+      "created_at": "2026-01-27 23:03:23"
+    },
+    {
+      "biomarker_pp_mapping_id": "cceceab5-3904-4815-bd01-43dc8675b8df",
+      "priority_id": "f9b437a3-ef19-433e-83e9-2b651365472b",
+      "protocol_id": "3cce4cba-bfd4-4fef-8cd4-1724aa1804a2",
+      "created_at": "2024-08-02 16:48:27"
+    },
+    {
+      "biomarker_pp_mapping_id": "3c6df0a0-c0b1-4138-a6ff-02ba5bf02489",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "protocol_id": "2f3a5a37-c8f8-423b-a4a9-9f04633b8ee7",
+      "created_at": "2026-06-15 23:40:19"
+    },
+    {
+      "biomarker_pp_mapping_id": "cf0c8390-d8e0-4a12-a4a3-fa37a2a622d5",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2026-06-03 01:43:46"
+    },
+    {
+      "biomarker_pp_mapping_id": "aa3da91b-4e6d-4529-b0dd-e82d170784ea",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2024-10-10 17:10:23"
+    },
+    {
+      "biomarker_pp_mapping_id": "d2d8939e-767a-4a39-abd0-8494ddcbc7de",
+      "priority_id": "f9b437a3-ef19-433e-83e9-2b651365472b",
+      "protocol_id": "5b9a1841-dec6-4434-be8f-52c86233b2ad",
+      "created_at": "2025-04-06 14:56:46"
+    },
+    {
+      "biomarker_pp_mapping_id": "71f85c4d-0494-42f1-9fec-a896aaef5403",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2024-12-07 05:29:05"
+    },
+    {
+      "biomarker_pp_mapping_id": "54845a5d-1e42-41a1-a09e-eff540a8e016",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "protocol_id": "3cce4cba-bfd4-4fef-8cd4-1724aa1804a2",
+      "created_at": "2024-10-18 19:15:48"
+    },
+    {
+      "biomarker_pp_mapping_id": "5a2e45b4-f40b-4a40-88aa-66dfef79d36f",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "protocol_id": "3cce4cba-bfd4-4fef-8cd4-1724aa1804a2",
+      "created_at": "2025-01-21 07:44:56"
+    },
+    {
+      "biomarker_pp_mapping_id": "92289c7d-a508-4c99-a4d3-4ba5cf5e3516",
+      "priority_id": "7529d1f5-1188-469b-88c8-a4126b776933",
+      "protocol_id": "92f6d3d7-dfde-46cc-8dc2-2a0112a8f123",
+      "created_at": "2025-08-22 14:12:21"
+    },
+    {
+      "biomarker_pp_mapping_id": "2f0d1fad-faf0-4313-b381-34653835147a",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "protocol_id": "2f3a5a37-c8f8-423b-a4a9-9f04633b8ee7",
+      "created_at": "2024-07-30 00:55:33"
+    },
+    {
+      "biomarker_pp_mapping_id": "0eb45c54-3201-492b-8eff-54225bb21a54",
+      "priority_id": "7529d1f5-1188-469b-88c8-a4126b776933",
+      "protocol_id": "2f3a5a37-c8f8-423b-a4a9-9f04633b8ee7",
+      "created_at": "2025-06-21 14:29:50"
+    },
+    {
+      "biomarker_pp_mapping_id": "9b6d6249-a60c-40bc-b02a-53118854a23e",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "protocol_id": "2f3a5a37-c8f8-423b-a4a9-9f04633b8ee7",
+      "created_at": "2026-02-13 13:50:35"
+    },
+    {
+      "biomarker_pp_mapping_id": "ac6ce366-1d6b-4abd-b25e-7a1e6d9a01b2",
+      "priority_id": "f9b437a3-ef19-433e-83e9-2b651365472b",
+      "protocol_id": "3cce4cba-bfd4-4fef-8cd4-1724aa1804a2",
+      "created_at": "2025-07-20 20:12:44"
+    },
+    {
+      "biomarker_pp_mapping_id": "c1059f31-4d34-41fa-9ccd-fd0618b63944",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2025-10-16 15:48:03"
+    },
+    {
+      "biomarker_pp_mapping_id": "0a0932db-e675-4c8a-a471-d3264fb4f0ec",
+      "priority_id": "f9b437a3-ef19-433e-83e9-2b651365472b",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2024-08-29 15:48:07"
+    },
+    {
+      "biomarker_pp_mapping_id": "371630a6-39b9-4e57-8e0a-6a58acbed631",
+      "priority_id": "f9b437a3-ef19-433e-83e9-2b651365472b",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2025-08-09 18:54:48"
+    },
+    {
+      "biomarker_pp_mapping_id": "03a0f781-9533-4071-bd24-cf341dbb3f6a",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2026-01-29 19:24:15"
+    },
+    {
+      "biomarker_pp_mapping_id": "20d290c5-8649-46fd-aab9-09c72af96e1f",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "protocol_id": "92f6d3d7-dfde-46cc-8dc2-2a0112a8f123",
+      "created_at": "2025-05-21 19:44:48"
+    },
+    {
+      "biomarker_pp_mapping_id": "5afb01e9-de28-40ca-93f7-a7274cea4b52",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "protocol_id": "3cce4cba-bfd4-4fef-8cd4-1724aa1804a2",
+      "created_at": "2025-01-11 19:55:52"
+    },
+    {
+      "biomarker_pp_mapping_id": "67a768f4-88c1-4508-b73c-59dbfdcd614b",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2025-11-14 20:48:53"
+    },
+    {
+      "biomarker_pp_mapping_id": "59ba099a-18c5-4b34-b0db-c8e1e47260ab",
+      "priority_id": "7529d1f5-1188-469b-88c8-a4126b776933",
+      "protocol_id": "5b9a1841-dec6-4434-be8f-52c86233b2ad",
+      "created_at": "2024-09-21 19:44:24"
+    }
+  ]
+}

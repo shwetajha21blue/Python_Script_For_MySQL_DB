@@ -1,0 +1,281 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "treatment_cycles",
+  "data": [
+    {
+      "treatment_cycle_id": "feb0d563-f315-464d-ac7d-cee5120aecc5",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "recommendation_event_id": "5f392d17-ce55-4fd9-b71f-f51299effd8f",
+      "baseline_session_id": "4d6d64c3-aece-4f1b-9248-932e82f01ae9",
+      "followup_session_id": "217243ca-0dae-4d3e-a152-1a6f7da58e14",
+      "status": "six",
+      "started_at": "2025-08-07 01:07:19",
+      "ended_at": "2025-02-02 12:26:58",
+      "created_at": "2025-09-24 12:18:01"
+    },
+    {
+      "treatment_cycle_id": "0fdaab42-ab4a-4fba-848d-a4ee7959253a",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "recommendation_event_id": "011cb89f-516a-44e3-b708-c1261750c899",
+      "baseline_session_id": "e7e79100-b431-4260-86ba-621159b6b456",
+      "followup_session_id": "4c41aa69-8706-4cb4-930c-9730d0175d0b",
+      "status": "reflect",
+      "started_at": "2025-04-21 10:21:54",
+      "ended_at": "2026-05-22 12:13:21",
+      "created_at": "2024-11-03 10:55:01"
+    },
+    {
+      "treatment_cycle_id": "a03053b3-a317-48f5-ac7d-1e30e7ae475a",
+      "user_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "recommendation_event_id": "5d43b3d7-f81a-492e-b8a1-ac0e88c2737d",
+      "baseline_session_id": "217243ca-0dae-4d3e-a152-1a6f7da58e14",
+      "followup_session_id": "e54b406b-2bb7-4097-9b58-12902e75800e",
+      "status": "office",
+      "started_at": "2026-05-16 21:01:24",
+      "ended_at": "2025-04-17 05:41:22",
+      "created_at": "2026-01-16 13:04:33"
+    },
+    {
+      "treatment_cycle_id": "b24a83a7-9d18-4b44-9103-5cf9404e7773",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "recommendation_event_id": "5bcc2573-92d2-45e5-894f-0d02988e9825",
+      "baseline_session_id": "7544f09a-eaec-4b97-b463-55bcd3d47860",
+      "followup_session_id": "4c41aa69-8706-4cb4-930c-9730d0175d0b",
+      "status": "final",
+      "started_at": "2025-05-06 10:17:33",
+      "ended_at": "2024-07-31 04:18:13",
+      "created_at": "2024-08-03 05:44:29"
+    },
+    {
+      "treatment_cycle_id": "189a5a76-3ade-4e08-99e8-1b385176698b",
+      "user_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "recommendation_event_id": "6b2b0084-78fd-437b-9bd1-841f0da7bc6d",
+      "baseline_session_id": "a74a810b-1f82-4d62-b122-01e0d53455d1",
+      "followup_session_id": "4d6d64c3-aece-4f1b-9248-932e82f01ae9",
+      "status": "wear",
+      "started_at": "2024-08-17 12:30:30",
+      "ended_at": "2026-04-28 16:47:01",
+      "created_at": "2025-02-05 10:05:52"
+    },
+    {
+      "treatment_cycle_id": "9aeabc7b-2f8b-4575-a74e-193280e2bd35",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_event_id": "243ad539-ae1b-47a8-8be1-884f23fa2b08",
+      "baseline_session_id": "361c94f4-f751-4f77-b9fe-541b74a2fa35",
+      "followup_session_id": "598ee363-8e9d-44b1-b8a0-6a05ae79c245",
+      "status": "even",
+      "started_at": "2025-12-09 00:34:16",
+      "ended_at": "2026-02-19 03:57:54",
+      "created_at": "2025-02-01 00:30:48"
+    },
+    {
+      "treatment_cycle_id": "6c93c573-3f9d-457d-a649-24dc64992af8",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "recommendation_event_id": "24851fa7-67b2-40bb-b2d5-02325ebd47e5",
+      "baseline_session_id": "e3848a70-4aca-42a8-8459-e49372f35a8c",
+      "followup_session_id": "7544f09a-eaec-4b97-b463-55bcd3d47860",
+      "status": "employee",
+      "started_at": "2026-07-19 09:38:09",
+      "ended_at": "2024-08-18 06:21:59",
+      "created_at": "2024-12-12 07:01:19"
+    },
+    {
+      "treatment_cycle_id": "4f53c782-1b0d-48fd-8056-ea6fed9bcb09",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_event_id": "0f6ae6a7-11c5-45ea-ae94-c3d031001c27",
+      "baseline_session_id": "1e1379f1-467f-44b4-bd21-50c835a9be71",
+      "followup_session_id": "8e39e159-4b32-4a87-bc52-6641b2e171c7",
+      "status": "energy",
+      "started_at": "2024-10-14 18:21:53",
+      "ended_at": "2024-10-18 05:46:38",
+      "created_at": "2025-01-26 13:18:09"
+    },
+    {
+      "treatment_cycle_id": "abaeee4a-335d-4b83-bf18-8afc740e8819",
+      "user_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "recommendation_event_id": "f827d7a8-cd80-47a4-aa05-7936f512a49d",
+      "baseline_session_id": "7544f09a-eaec-4b97-b463-55bcd3d47860",
+      "followup_session_id": "7b3ac96b-9e1c-4275-8cc2-46119d84a9fe",
+      "status": "coach",
+      "started_at": "2024-10-24 14:18:10",
+      "ended_at": "2026-02-21 12:56:46",
+      "created_at": "2025-05-08 09:08:00"
+    },
+    {
+      "treatment_cycle_id": "5f3edc30-c28d-4f86-acbd-f3aec17becf7",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "recommendation_event_id": "87c8bd05-c47c-44e2-8ae9-a767953f60d9",
+      "baseline_session_id": "f63c0879-9b2f-41b2-ac26-178dcfc2e86a",
+      "followup_session_id": "7b3ac96b-9e1c-4275-8cc2-46119d84a9fe",
+      "status": "identify",
+      "started_at": "2025-08-26 15:10:07",
+      "ended_at": "2025-12-24 04:24:06",
+      "created_at": "2026-05-28 19:03:10"
+    },
+    {
+      "treatment_cycle_id": "57a725a8-33b8-4035-a285-8fce05613f50",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "recommendation_event_id": "caa9e907-56a8-4806-8bc2-e91c0b0c54b9",
+      "baseline_session_id": "96ffca46-16c9-4f5f-98e1-650157b03212",
+      "followup_session_id": "97c22d52-b696-4cb4-a383-a706ce58746b",
+      "status": "site",
+      "started_at": "2025-09-11 21:04:05",
+      "ended_at": "2025-12-15 20:36:09",
+      "created_at": "2025-11-23 15:01:59"
+    },
+    {
+      "treatment_cycle_id": "c121c510-df7f-4ace-8c00-0c657b211f6a",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "recommendation_event_id": "5f392d17-ce55-4fd9-b71f-f51299effd8f",
+      "baseline_session_id": "217243ca-0dae-4d3e-a152-1a6f7da58e14",
+      "followup_session_id": "96ffca46-16c9-4f5f-98e1-650157b03212",
+      "status": "wall",
+      "started_at": "2025-08-31 06:09:16",
+      "ended_at": "2024-11-15 14:37:17",
+      "created_at": "2024-11-21 09:32:00"
+    },
+    {
+      "treatment_cycle_id": "71cc211b-b022-41c7-8245-18be5e8386f3",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_event_id": "91557d74-360d-4990-a95c-c828d24b27eb",
+      "baseline_session_id": "935f483c-dbc6-4899-95c8-fa3610ceb6ca",
+      "followup_session_id": "4c41aa69-8706-4cb4-930c-9730d0175d0b",
+      "status": "after",
+      "started_at": "2025-11-13 02:51:43",
+      "ended_at": "2025-01-03 03:26:04",
+      "created_at": "2024-07-23 12:32:51"
+    },
+    {
+      "treatment_cycle_id": "7ad36e81-59e9-4ea6-b403-b4ef9c8b6de7",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_event_id": "24851fa7-67b2-40bb-b2d5-02325ebd47e5",
+      "baseline_session_id": "4d6d64c3-aece-4f1b-9248-932e82f01ae9",
+      "followup_session_id": "97c22d52-b696-4cb4-a383-a706ce58746b",
+      "status": "image",
+      "started_at": "2026-04-11 02:15:01",
+      "ended_at": "2025-08-12 03:45:18",
+      "created_at": "2024-10-15 04:59:17"
+    },
+    {
+      "treatment_cycle_id": "d31dd8a5-2a1f-4279-8d84-5f0dd9fc957e",
+      "user_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "recommendation_event_id": "6b2b0084-78fd-437b-9bd1-841f0da7bc6d",
+      "baseline_session_id": "598ee363-8e9d-44b1-b8a0-6a05ae79c245",
+      "followup_session_id": "1e1379f1-467f-44b4-bd21-50c835a9be71",
+      "status": "seat",
+      "started_at": "2025-02-05 06:03:03",
+      "ended_at": "2024-10-09 04:39:55",
+      "created_at": "2026-05-19 04:35:38"
+    },
+    {
+      "treatment_cycle_id": "2af80396-06fc-4ea0-9b7e-6a00f4cf1285",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_event_id": "77c9e714-ea57-4d5c-a839-a52222d3a81d",
+      "baseline_session_id": "e89e7817-93da-4c12-929f-9369961b3d07",
+      "followup_session_id": "96f6bca4-b767-4c06-a73b-7d0df94eeaf3",
+      "status": "try",
+      "started_at": "2025-11-01 16:02:53",
+      "ended_at": "2026-07-04 08:47:13",
+      "created_at": "2025-07-27 19:45:01"
+    },
+    {
+      "treatment_cycle_id": "6247dacf-4032-4635-91e9-4a22333c672a",
+      "user_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "recommendation_event_id": "91557d74-360d-4990-a95c-c828d24b27eb",
+      "baseline_session_id": "4d6d64c3-aece-4f1b-9248-932e82f01ae9",
+      "followup_session_id": "3b9c66ba-d849-4205-ac24-377a669466fd",
+      "status": "dinner",
+      "started_at": "2025-05-19 10:02:54",
+      "ended_at": "2025-10-25 04:45:48",
+      "created_at": "2024-10-10 06:25:11"
+    },
+    {
+      "treatment_cycle_id": "78c0df77-c9b6-474a-8d36-11143dfe20c4",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_event_id": "250c5939-4159-4209-a66b-5d49fd449c00",
+      "baseline_session_id": "4c41aa69-8706-4cb4-930c-9730d0175d0b",
+      "followup_session_id": "7b3ac96b-9e1c-4275-8cc2-46119d84a9fe",
+      "status": "always",
+      "started_at": "2025-09-03 06:16:07",
+      "ended_at": "2026-03-10 23:22:10",
+      "created_at": "2025-11-13 02:07:30"
+    },
+    {
+      "treatment_cycle_id": "72ea47a1-49c6-4b1b-857c-104885dac9f4",
+      "user_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "recommendation_event_id": "91557d74-360d-4990-a95c-c828d24b27eb",
+      "baseline_session_id": "f63c0879-9b2f-41b2-ac26-178dcfc2e86a",
+      "followup_session_id": "f63c0879-9b2f-41b2-ac26-178dcfc2e86a",
+      "status": "soon",
+      "started_at": "2026-05-02 10:11:30",
+      "ended_at": "2026-07-11 12:15:45",
+      "created_at": "2025-02-25 18:34:31"
+    },
+    {
+      "treatment_cycle_id": "0b8601e4-cd9b-450f-a13c-88955a9b9b27",
+      "user_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "recommendation_event_id": "0e18f63f-30fc-486d-9de8-80b9523a55e1",
+      "baseline_session_id": "a74a810b-1f82-4d62-b122-01e0d53455d1",
+      "followup_session_id": "f63c0879-9b2f-41b2-ac26-178dcfc2e86a",
+      "status": "finally",
+      "started_at": "2024-11-16 17:56:55",
+      "ended_at": "2024-08-21 16:26:42",
+      "created_at": "2025-03-14 01:55:44"
+    },
+    {
+      "treatment_cycle_id": "f3ff5af8-8193-4664-ab20-7db514b1ff15",
+      "user_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "recommendation_event_id": "5f392d17-ce55-4fd9-b71f-f51299effd8f",
+      "baseline_session_id": "217243ca-0dae-4d3e-a152-1a6f7da58e14",
+      "followup_session_id": "f63c0879-9b2f-41b2-ac26-178dcfc2e86a",
+      "status": "significant",
+      "started_at": "2026-04-15 06:54:15",
+      "ended_at": "2025-12-17 04:50:01",
+      "created_at": "2026-01-31 07:53:25"
+    },
+    {
+      "treatment_cycle_id": "6707c306-0898-45d1-ad1c-34c0c5b29743",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "recommendation_event_id": "f827d7a8-cd80-47a4-aa05-7936f512a49d",
+      "baseline_session_id": "96ffca46-16c9-4f5f-98e1-650157b03212",
+      "followup_session_id": "e3848a70-4aca-42a8-8459-e49372f35a8c",
+      "status": "space",
+      "started_at": "2025-11-04 22:59:58",
+      "ended_at": "2024-08-01 17:52:22",
+      "created_at": "2025-11-07 19:28:00"
+    },
+    {
+      "treatment_cycle_id": "66f1d3ed-21be-4681-a7ba-cf78aca8a2c8",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "recommendation_event_id": "b7ade6e0-9ca7-4f13-a923-48d0432bef5c",
+      "baseline_session_id": "8e39e159-4b32-4a87-bc52-6641b2e171c7",
+      "followup_session_id": "6027a855-46dc-4b1b-a5a5-427613014fe1",
+      "status": "the",
+      "started_at": "2026-03-25 03:39:32",
+      "ended_at": "2025-10-13 16:41:27",
+      "created_at": "2026-04-17 17:41:43"
+    },
+    {
+      "treatment_cycle_id": "496d0dff-5e65-44a5-9773-57218c8ea958",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_event_id": "e0be6f53-5109-43e0-a411-17e9b762547f",
+      "baseline_session_id": "cf32bd6a-2d4a-4c6f-961e-0148ad3e54f3",
+      "followup_session_id": "157cd57a-3754-4519-956d-85f43c9a941b",
+      "status": "night",
+      "started_at": "2025-03-18 18:32:28",
+      "ended_at": "2025-12-18 15:48:33",
+      "created_at": "2025-11-06 23:40:29"
+    },
+    {
+      "treatment_cycle_id": "6262cc03-5228-4403-ac64-f0829fc660e3",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "recommendation_event_id": "34f45107-a96a-4736-baac-3ae6d54e9cf3",
+      "baseline_session_id": "ec0e4069-9bff-4981-b17d-6ffe78726af7",
+      "followup_session_id": "1e1379f1-467f-44b4-bd21-50c835a9be71",
+      "status": "specific",
+      "started_at": "2024-10-26 16:08:14",
+      "ended_at": "2026-03-29 16:03:38",
+      "created_at": "2026-04-07 23:17:49"
+    }
+  ]
+}

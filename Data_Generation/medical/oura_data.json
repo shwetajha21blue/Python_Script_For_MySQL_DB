@@ -1,0 +1,281 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "oura_data",
+  "data": [
+    {
+      "oura_data_id": "62a8f2b6-33e7-4107-acbe-8e3de63c0ae1",
+      "assessment_session_id": "4c41aa69-8706-4cb4-930c-9730d0175d0b",
+      "record_date": "2026-05-06",
+      "average_rhr": 39.5376,
+      "sleep_score": 11.9937,
+      "activity_score": 42.1947,
+      "readiness_score": 76.1391,
+      "created_at": "2025-01-17 20:13:45",
+      "updated_at": "2025-11-03 04:36:47"
+    },
+    {
+      "oura_data_id": "cc00b9a1-318e-441e-a8bf-d0ea4d360722",
+      "assessment_session_id": "8e39e159-4b32-4a87-bc52-6641b2e171c7",
+      "record_date": "2025-10-15",
+      "average_rhr": 66.2968,
+      "sleep_score": 0.5111,
+      "activity_score": 35.5255,
+      "readiness_score": 71.3412,
+      "created_at": "2024-12-20 14:21:53",
+      "updated_at": "2024-12-18 07:18:40"
+    },
+    {
+      "oura_data_id": "3dd10394-132b-468a-bebd-1b83d48ce73f",
+      "assessment_session_id": "3b9c66ba-d849-4205-ac24-377a669466fd",
+      "record_date": "2024-07-28",
+      "average_rhr": 49.3855,
+      "sleep_score": 65.0024,
+      "activity_score": 17.4016,
+      "readiness_score": 4.519,
+      "created_at": "2025-09-24 02:46:32",
+      "updated_at": "2026-02-13 19:54:56"
+    },
+    {
+      "oura_data_id": "43d42463-c947-43a5-8c3a-28a770dd4f25",
+      "assessment_session_id": "3b9c66ba-d849-4205-ac24-377a669466fd",
+      "record_date": "2024-10-19",
+      "average_rhr": 2.1435,
+      "sleep_score": 85.1262,
+      "activity_score": 44.2496,
+      "readiness_score": 5.4162,
+      "created_at": "2026-01-16 16:04:30",
+      "updated_at": "2025-10-19 07:05:10"
+    },
+    {
+      "oura_data_id": "4a81802c-1e50-4e54-b190-71a30fe4b11d",
+      "assessment_session_id": "8e39e159-4b32-4a87-bc52-6641b2e171c7",
+      "record_date": "2026-03-16",
+      "average_rhr": 52.5145,
+      "sleep_score": 3.2063,
+      "activity_score": 48.0664,
+      "readiness_score": 56.7605,
+      "created_at": "2025-06-28 17:46:19",
+      "updated_at": "2024-08-11 15:57:31"
+    },
+    {
+      "oura_data_id": "1133b1f5-cb8b-4516-91fc-a8ec030e5446",
+      "assessment_session_id": "e89e7817-93da-4c12-929f-9369961b3d07",
+      "record_date": "2026-07-06",
+      "average_rhr": 29.3944,
+      "sleep_score": 33.2758,
+      "activity_score": 47.9047,
+      "readiness_score": 20.2023,
+      "created_at": "2025-06-07 09:12:35",
+      "updated_at": "2024-12-16 03:39:12"
+    },
+    {
+      "oura_data_id": "f6e6061d-8560-4de6-8790-2e2b61134c16",
+      "assessment_session_id": "f89d7f24-941c-4f12-a56e-b9513144959d",
+      "record_date": "2025-03-18",
+      "average_rhr": 40.6042,
+      "sleep_score": 63.419,
+      "activity_score": 54.7786,
+      "readiness_score": 70.6935,
+      "created_at": "2024-11-03 07:33:48",
+      "updated_at": "2024-11-15 04:43:56"
+    },
+    {
+      "oura_data_id": "06b63cd6-c6d4-47c2-a6c1-e13353cced34",
+      "assessment_session_id": "4d6d64c3-aece-4f1b-9248-932e82f01ae9",
+      "record_date": "2025-09-11",
+      "average_rhr": 68.9389,
+      "sleep_score": 47.5808,
+      "activity_score": 26.4703,
+      "readiness_score": 1.8533,
+      "created_at": "2024-11-15 16:55:26",
+      "updated_at": "2025-06-09 00:45:32"
+    },
+    {
+      "oura_data_id": "5a634212-2af9-484e-9c06-c56c1848e64a",
+      "assessment_session_id": "7b3ac96b-9e1c-4275-8cc2-46119d84a9fe",
+      "record_date": "2026-06-20",
+      "average_rhr": 65.7691,
+      "sleep_score": 31.4955,
+      "activity_score": 10.1726,
+      "readiness_score": 83.9275,
+      "created_at": "2025-02-11 23:00:01",
+      "updated_at": "2026-03-06 15:52:49"
+    },
+    {
+      "oura_data_id": "da186dee-a269-4841-8f22-e4b8f7da8036",
+      "assessment_session_id": "157cd57a-3754-4519-956d-85f43c9a941b",
+      "record_date": "2026-04-02",
+      "average_rhr": 32.6886,
+      "sleep_score": 65.2897,
+      "activity_score": 97.6301,
+      "readiness_score": 9.3587,
+      "created_at": "2026-03-10 07:05:18",
+      "updated_at": "2025-11-13 18:02:13"
+    },
+    {
+      "oura_data_id": "d0084ce1-fb42-450e-8abc-6544a9ad27d2",
+      "assessment_session_id": "cf32bd6a-2d4a-4c6f-961e-0148ad3e54f3",
+      "record_date": "2026-01-07",
+      "average_rhr": 99.994,
+      "sleep_score": 9.2844,
+      "activity_score": 91.8189,
+      "readiness_score": 17.6363,
+      "created_at": "2024-07-30 15:36:47",
+      "updated_at": "2025-07-23 12:48:51"
+    },
+    {
+      "oura_data_id": "6bc77fcb-a6dd-4432-8977-d4f8d3239918",
+      "assessment_session_id": "8e39e159-4b32-4a87-bc52-6641b2e171c7",
+      "record_date": "2026-04-22",
+      "average_rhr": 66.6297,
+      "sleep_score": 3.7409,
+      "activity_score": 90.218,
+      "readiness_score": 31.2684,
+      "created_at": "2026-01-25 07:29:12",
+      "updated_at": "2025-12-30 09:17:45"
+    },
+    {
+      "oura_data_id": "fbe08d62-a53b-453a-b77e-cdc4cb479295",
+      "assessment_session_id": "1e1379f1-467f-44b4-bd21-50c835a9be71",
+      "record_date": "2024-09-13",
+      "average_rhr": 22.1121,
+      "sleep_score": 73.7862,
+      "activity_score": 53.7359,
+      "readiness_score": 80.7364,
+      "created_at": "2024-11-20 23:55:29",
+      "updated_at": "2024-09-07 21:54:35"
+    },
+    {
+      "oura_data_id": "7760d1e4-8604-4d3e-b9c4-d923d3ca3b08",
+      "assessment_session_id": "e7e79100-b431-4260-86ba-621159b6b456",
+      "record_date": "2025-01-13",
+      "average_rhr": 39.4052,
+      "sleep_score": 40.5179,
+      "activity_score": 23.6977,
+      "readiness_score": 62.7563,
+      "created_at": "2025-08-30 17:10:58",
+      "updated_at": "2025-11-03 02:04:16"
+    },
+    {
+      "oura_data_id": "ead0ccc7-bf76-400d-b111-44cf119ba1d0",
+      "assessment_session_id": "f89d7f24-941c-4f12-a56e-b9513144959d",
+      "record_date": "2026-06-12",
+      "average_rhr": 62.2314,
+      "sleep_score": 99.3996,
+      "activity_score": 76.9704,
+      "readiness_score": 65.4582,
+      "created_at": "2024-12-26 14:30:15",
+      "updated_at": "2025-01-07 17:23:33"
+    },
+    {
+      "oura_data_id": "d819f978-a096-40bb-b4d0-349c9c2ee0ae",
+      "assessment_session_id": "f89d7f24-941c-4f12-a56e-b9513144959d",
+      "record_date": "2024-10-30",
+      "average_rhr": 40.9608,
+      "sleep_score": 90.2017,
+      "activity_score": 5.3723,
+      "readiness_score": 75.6532,
+      "created_at": "2025-10-20 12:35:31",
+      "updated_at": "2024-08-14 18:35:07"
+    },
+    {
+      "oura_data_id": "636aa815-2afa-4cd3-99ec-0e873ed16562",
+      "assessment_session_id": "96ffca46-16c9-4f5f-98e1-650157b03212",
+      "record_date": "2026-02-02",
+      "average_rhr": 95.5347,
+      "sleep_score": 5.1903,
+      "activity_score": 31.2958,
+      "readiness_score": 24.2466,
+      "created_at": "2026-05-25 22:28:54",
+      "updated_at": "2025-07-28 18:38:43"
+    },
+    {
+      "oura_data_id": "5cb928bd-6f05-4471-baa2-c7fecfe228d4",
+      "assessment_session_id": "157cd57a-3754-4519-956d-85f43c9a941b",
+      "record_date": "2026-03-03",
+      "average_rhr": 3.0785,
+      "sleep_score": 19.6352,
+      "activity_score": 24.2161,
+      "readiness_score": 18.5966,
+      "created_at": "2024-07-23 01:37:47",
+      "updated_at": "2026-01-04 10:45:00"
+    },
+    {
+      "oura_data_id": "fcc142c4-16ff-4e15-9bfc-b2b86f34e94a",
+      "assessment_session_id": "6027a855-46dc-4b1b-a5a5-427613014fe1",
+      "record_date": "2025-07-09",
+      "average_rhr": 32.0597,
+      "sleep_score": 40.8436,
+      "activity_score": 76.9026,
+      "readiness_score": 58.9828,
+      "created_at": "2024-09-23 15:08:26",
+      "updated_at": "2025-05-10 10:34:11"
+    },
+    {
+      "oura_data_id": "0cfb4b2e-6682-454c-bd53-fb1e7e3c607f",
+      "assessment_session_id": "935f483c-dbc6-4899-95c8-fa3610ceb6ca",
+      "record_date": "2025-06-19",
+      "average_rhr": 60.2496,
+      "sleep_score": 57.1679,
+      "activity_score": 97.6056,
+      "readiness_score": 30.881,
+      "created_at": "2025-04-09 23:52:46",
+      "updated_at": "2024-08-28 12:06:04"
+    },
+    {
+      "oura_data_id": "38c14fa4-d0ff-4f88-8b6b-832b271894a3",
+      "assessment_session_id": "3b9c66ba-d849-4205-ac24-377a669466fd",
+      "record_date": "2024-08-08",
+      "average_rhr": 57.3817,
+      "sleep_score": 11.7553,
+      "activity_score": 61.5238,
+      "readiness_score": 25.3581,
+      "created_at": "2024-09-29 05:56:03",
+      "updated_at": "2025-12-12 13:32:11"
+    },
+    {
+      "oura_data_id": "7dd99f40-8530-419a-9954-fe29072b72f0",
+      "assessment_session_id": "4d6d64c3-aece-4f1b-9248-932e82f01ae9",
+      "record_date": "2026-03-31",
+      "average_rhr": 90.586,
+      "sleep_score": 14.7458,
+      "activity_score": 3.9574,
+      "readiness_score": 27.4808,
+      "created_at": "2025-12-08 06:23:20",
+      "updated_at": "2025-10-06 10:20:42"
+    },
+    {
+      "oura_data_id": "30b02bc5-ef8a-4dc8-8984-9c09683453eb",
+      "assessment_session_id": "f89d7f24-941c-4f12-a56e-b9513144959d",
+      "record_date": "2025-03-07",
+      "average_rhr": 75.1759,
+      "sleep_score": 71.5165,
+      "activity_score": 91.7663,
+      "readiness_score": 23.4085,
+      "created_at": "2026-02-02 05:34:54",
+      "updated_at": "2025-04-28 15:31:38"
+    },
+    {
+      "oura_data_id": "a7514611-43d1-47fb-98da-7dc5ba2f9584",
+      "assessment_session_id": "7544f09a-eaec-4b97-b463-55bcd3d47860",
+      "record_date": "2026-03-30",
+      "average_rhr": 57.6014,
+      "sleep_score": 56.8124,
+      "activity_score": 54.0217,
+      "readiness_score": 1.5371,
+      "created_at": "2024-08-29 05:03:36",
+      "updated_at": "2026-04-23 00:57:26"
+    },
+    {
+      "oura_data_id": "ab44b456-a3ed-4f1d-815e-49b54e3ec6ef",
+      "assessment_session_id": "4c41aa69-8706-4cb4-930c-9730d0175d0b",
+      "record_date": "2025-11-23",
+      "average_rhr": 12.4101,
+      "sleep_score": 15.663,
+      "activity_score": 12.9591,
+      "readiness_score": 90.0583,
+      "created_at": "2025-04-01 04:22:23",
+      "updated_at": "2025-08-08 07:13:20"
+    }
+  ]
+}

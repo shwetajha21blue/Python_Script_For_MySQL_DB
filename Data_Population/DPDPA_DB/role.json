@@ -1,0 +1,76 @@
+{
+  "database_name": "dpdpa_database",
+  "table_name": "role",
+  "data": [
+    {
+      "role_id": "36bb80e3-bc69-4627-beeb-a208fcd8f3d3",
+      "name": "Dominique Little",
+      "description": "Continue will ground risk computer.",
+      "is_system_role": true,
+      "created_at": "2026-03-15 01:31:02"
+    },
+    {
+      "role_id": "aa22847a-5632-4d3f-91a3-18ba73a1b20d",
+      "name": "Lauren Jones",
+      "description": "Perhaps someone mention three.",
+      "is_system_role": true,
+      "created_at": "2025-07-18 11:54:21"
+    },
+    {
+      "role_id": "6a2beeae-b8e7-44e9-9de6-c6dbf0b1b676",
+      "name": "Roberto Pace",
+      "description": "Cut federal already who simply.",
+      "is_system_role": false,
+      "created_at": "2025-06-04 06:46:53"
+    },
+    {
+      "role_id": "d04e6962-bf43-4535-b236-59d7c4b8a38b",
+      "name": "Jenny Caldwell",
+      "description": "Power later media occur.",
+      "is_system_role": true,
+      "created_at": "2024-12-11 11:41:05"
+    },
+    {
+      "role_id": "94786eb5-f757-459c-9067-505a69f7ae5c",
+      "name": "Eric Taylor",
+      "description": "President difference food six analysis official.",
+      "is_system_role": true,
+      "created_at": "2025-05-10 20:57:02"
+    },
+    {
+      "role_id": "41eb3a9c-5381-4d9a-b311-af02c253985b",
+      "name": "Kenneth Petersen",
+      "description": "Bag wide meet play ago dream.",
+      "is_system_role": false,
+      "created_at": "2025-02-18 08:37:58"
+    },
+    {
+      "role_id": "254d25c8-e9ec-4288-aa76-dc235bacb0d6",
+      "name": "Maria King",
+      "description": "Natural class deep term guess almost get.",
+      "is_system_role": false,
+      "created_at": "2025-10-12 18:03:09"
+    },
+    {
+      "role_id": "58d00ac2-c9a6-441e-8645-615fd5feea30",
+      "name": "Dr. Heather Miller",
+      "description": "Doctor seat production follow.",
+      "is_system_role": false,
+      "created_at": "2025-11-23 06:19:16"
+    },
+    {
+      "role_id": "332e29c6-763f-4eb7-bc9e-d788d7cb1077",
+      "name": "Xavier Norton",
+      "description": "Turn put camera conference apply together state.",
+      "is_system_role": true,
+      "created_at": "2025-02-05 02:06:23"
+    },
+    {
+      "role_id": "f0991d92-4481-4f69-9d0b-9a2c61308398",
+      "name": "Angela Medina",
+      "description": "Tv likely along buy gas six talk.",
+      "is_system_role": true,
+      "created_at": "2026-01-28 15:20:58"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "recommendation_events",
+  "data": [
+    {
+      "recommendation_event_id": "77c9e714-ea57-4d5c-a839-a52222d3a81d",
+      "assessment_session_id": "6027a855-46dc-4b1b-a5a5-427613014fe1",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "if",
+      "created_at": "2025-07-16 10:21:55"
+    },
+    {
+      "recommendation_event_id": "91557d74-360d-4990-a95c-c828d24b27eb",
+      "assessment_session_id": "4d6d64c3-aece-4f1b-9248-932e82f01ae9",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "sing",
+      "created_at": "2025-12-21 01:45:21"
+    },
+    {
+      "recommendation_event_id": "5bcc2573-92d2-45e5-894f-0d02988e9825",
+      "assessment_session_id": "217243ca-0dae-4d3e-a152-1a6f7da58e14",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "western",
+      "created_at": "2025-05-02 18:29:48"
+    },
+    {
+      "recommendation_event_id": "011cb89f-516a-44e3-b708-c1261750c899",
+      "assessment_session_id": "361c94f4-f751-4f77-b9fe-541b74a2fa35",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "country",
+      "created_at": "2025-06-15 23:55:35"
+    },
+    {
+      "recommendation_event_id": "243ad539-ae1b-47a8-8be1-884f23fa2b08",
+      "assessment_session_id": "e3848a70-4aca-42a8-8459-e49372f35a8c",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "low",
+      "created_at": "2025-10-21 04:04:24"
+    },
+    {
+      "recommendation_event_id": "14a391a1-2ffa-491a-8fae-d0d997255b7b",
+      "assessment_session_id": "361c94f4-f751-4f77-b9fe-541b74a2fa35",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "rise",
+      "created_at": "2025-10-04 12:41:56"
+    },
+    {
+      "recommendation_event_id": "250c5939-4159-4209-a66b-5d49fd449c00",
+      "assessment_session_id": "97c22d52-b696-4cb4-a383-a706ce58746b",
+      "user_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "your",
+      "created_at": "2025-07-17 12:40:59"
+    },
+    {
+      "recommendation_event_id": "24851fa7-67b2-40bb-b2d5-02325ebd47e5",
+      "assessment_session_id": "1e1379f1-467f-44b4-bd21-50c835a9be71",
+      "user_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "step",
+      "created_at": "2026-04-29 13:48:33"
+    },
+    {
+      "recommendation_event_id": "769ce0d9-33ed-48dc-851d-6c671e66b56d",
+      "assessment_session_id": "cf32bd6a-2d4a-4c6f-961e-0148ad3e54f3",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "myself",
+      "created_at": "2025-02-03 17:06:38"
+    },
+    {
+      "recommendation_event_id": "4783ada7-ba60-4c31-92cb-546c84b5a17d",
+      "assessment_session_id": "f89d7f24-941c-4f12-a56e-b9513144959d",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "common",
+      "created_at": "2024-09-27 18:19:37"
+    },
+    {
+      "recommendation_event_id": "1884e7e9-2518-488f-92a2-c9afd6438050",
+      "assessment_session_id": "f63c0879-9b2f-41b2-ac26-178dcfc2e86a",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "third",
+      "created_at": "2025-01-17 06:18:43"
+    },
+    {
+      "recommendation_event_id": "5d43b3d7-f81a-492e-b8a1-ac0e88c2737d",
+      "assessment_session_id": "e54b406b-2bb7-4097-9b58-12902e75800e",
+      "user_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "accept",
+      "created_at": "2025-03-18 18:04:37"
+    },
+    {
+      "recommendation_event_id": "5f392d17-ce55-4fd9-b71f-f51299effd8f",
+      "assessment_session_id": "361c94f4-f751-4f77-b9fe-541b74a2fa35",
+      "user_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "type",
+      "created_at": "2024-11-19 19:34:56"
+    },
+    {
+      "recommendation_event_id": "82158ed0-b5db-4bf5-b2d1-d6428bf3122d",
+      "assessment_session_id": "e54b406b-2bb7-4097-9b58-12902e75800e",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "clearly",
+      "created_at": "2025-02-18 22:41:11"
+    },
+    {
+      "recommendation_event_id": "e0be6f53-5109-43e0-a411-17e9b762547f",
+      "assessment_session_id": "1e1379f1-467f-44b4-bd21-50c835a9be71",
+      "user_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "each",
+      "created_at": "2026-06-21 13:43:07"
+    },
+    {
+      "recommendation_event_id": "f827d7a8-cd80-47a4-aa05-7936f512a49d",
+      "assessment_session_id": "e7e79100-b431-4260-86ba-621159b6b456",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "thank",
+      "created_at": "2024-07-25 23:53:42"
+    },
+    {
+      "recommendation_event_id": "87c8bd05-c47c-44e2-8ae9-a767953f60d9",
+      "assessment_session_id": "cf32bd6a-2d4a-4c6f-961e-0148ad3e54f3",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "president",
+      "created_at": "2025-05-26 18:28:20"
+    },
+    {
+      "recommendation_event_id": "dfacb054-5c97-4fe1-b982-28765a8fd028",
+      "assessment_session_id": "cf32bd6a-2d4a-4c6f-961e-0148ad3e54f3",
+      "user_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "give",
+      "created_at": "2025-02-10 21:50:30"
+    },
+    {
+      "recommendation_event_id": "7e575a96-3f15-4dfc-90f8-1d1284563219",
+      "assessment_session_id": "f63c0879-9b2f-41b2-ac26-178dcfc2e86a",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "fast",
+      "created_at": "2025-10-10 10:27:15"
+    },
+    {
+      "recommendation_event_id": "0f6ae6a7-11c5-45ea-ae94-c3d031001c27",
+      "assessment_session_id": "8e39e159-4b32-4a87-bc52-6641b2e171c7",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "identify",
+      "created_at": "2024-08-02 12:57:36"
+    },
+    {
+      "recommendation_event_id": "6b2b0084-78fd-437b-9bd1-841f0da7bc6d",
+      "assessment_session_id": "3b9c66ba-d849-4205-ac24-377a669466fd",
+      "user_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "cause",
+      "created_at": "2025-11-14 05:59:56"
+    },
+    {
+      "recommendation_event_id": "b7ade6e0-9ca7-4f13-a923-48d0432bef5c",
+      "assessment_session_id": "cf32bd6a-2d4a-4c6f-961e-0148ad3e54f3",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "science",
+      "created_at": "2024-07-23 16:26:48"
+    },
+    {
+      "recommendation_event_id": "0e18f63f-30fc-486d-9de8-80b9523a55e1",
+      "assessment_session_id": "cf32bd6a-2d4a-4c6f-961e-0148ad3e54f3",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "moment",
+      "created_at": "2025-04-03 15:41:26"
+    },
+    {
+      "recommendation_event_id": "34f45107-a96a-4736-baac-3ae6d54e9cf3",
+      "assessment_session_id": "4c41aa69-8706-4cb4-930c-9730d0175d0b",
+      "user_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "of",
+      "created_at": "2026-02-19 22:48:15"
+    },
+    {
+      "recommendation_event_id": "caa9e907-56a8-4806-8bc2-e91c0b0c54b9",
+      "assessment_session_id": "e89e7817-93da-4c12-929f-9369961b3d07",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "recommendation_reasoning": "{\"key\":\"value\"}",
+      "recommendation_version": "several",
+      "created_at": "2025-07-11 21:27:10"
+    }
+  ]
+}

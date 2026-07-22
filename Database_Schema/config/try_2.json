@@ -1,0 +1,67 @@
+{
+    "database_name": "try_2_database",
+    "tables": [
+        {
+            "table_name": "users",
+            "columns": [
+                {
+                    "name": "user_id",
+                    "type": "string",
+                    "nullable": false,
+                    "primary_key": true,
+                    "unique": true
+                },
+                {
+                    "name": "first_name",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "last_name",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "email",
+                    "type": "string",
+                    "nullable": false,
+                    "unique": true
+                }
+            ]
+        },
+        {
+            "table_name": "orders",
+            "columns": [
+                {
+                    "name": "order_id",
+                    "type": "string",
+                    "nullable": false,
+                    "primary_key": true,
+                    "unique": true
+                },
+                {
+                    "name": "user_id",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "order_date",
+                    "type": "date",
+                    "nullable": false
+                },
+                {
+                    "name": "total_amount",
+                    "type": "float",
+                    "nullable": false
+                }
+            ],
+            "foreign_keys": [
+                {
+                    "column": "user_id",
+                    "references_table": "users",
+                    "references_column": "user_id"
+                }
+            ]
+        }
+    ]
+}

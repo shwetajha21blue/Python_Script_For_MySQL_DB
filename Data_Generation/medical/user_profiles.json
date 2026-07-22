@@ -1,0 +1,76 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "user_profiles",
+  "data": [
+    {
+      "user_profile_id": "e6129b28-13d7-4932-9c09-f2862065804c",
+      "user_id": "b619f541-fca8-4c46-a9a1-a8d18bbb9d9e",
+      "height_cm": 39.4151,
+      "weight_kg": 42.0962,
+      "body_fat_percent": 14.3704,
+      "training_status": "how",
+      "primary_sport": "father",
+      "smoking_status": false,
+      "alcohol_frequency": "employee",
+      "sleep_target_hours": 32.4161,
+      "created_at": "2025-12-30 21:42:24",
+      "updated_at": "2026-05-05 22:30:38"
+    },
+    {
+      "user_profile_id": "b2f314d0-861c-4184-9ad8-109c0ee27824",
+      "user_id": "be039913-50d4-4fd2-b211-0ba5d4f65ff1",
+      "height_cm": 97.6547,
+      "weight_kg": 72.5492,
+      "body_fat_percent": 56.5961,
+      "training_status": "million",
+      "primary_sport": "ability",
+      "smoking_status": true,
+      "alcohol_frequency": "believe",
+      "sleep_target_hours": 83.2027,
+      "created_at": "2026-07-02 00:23:06",
+      "updated_at": "2026-05-12 21:47:34"
+    },
+    {
+      "user_profile_id": "c9247416-3a60-4a7d-bb8a-da626739ab0c",
+      "user_id": "88bc4a72-0bd8-48f8-8e2d-a4e98143cb71",
+      "height_cm": 86.8049,
+      "weight_kg": 67.8438,
+      "body_fat_percent": 28.8666,
+      "training_status": "his",
+      "primary_sport": "now",
+      "smoking_status": false,
+      "alcohol_frequency": "which",
+      "sleep_target_hours": 24.6223,
+      "created_at": "2026-01-18 07:53:47",
+      "updated_at": "2025-08-13 02:39:24"
+    },
+    {
+      "user_profile_id": "b031ba62-86c4-4486-9c98-b890c083ce60",
+      "user_id": "3de4095b-e750-4d56-a0bd-66bd12501abf",
+      "height_cm": 62.6827,
+      "weight_kg": 99.1717,
+      "body_fat_percent": 32.9951,
+      "training_status": "front",
+      "primary_sport": "market",
+      "smoking_status": false,
+      "alcohol_frequency": "receive",
+      "sleep_target_hours": 14.6593,
+      "created_at": "2025-07-15 04:06:00",
+      "updated_at": "2024-11-28 12:21:27"
+    },
+    {
+      "user_profile_id": "8906b7eb-18b4-4972-bd57-5500d0e61c0a",
+      "user_id": "9b2b19cc-c79d-4148-b893-99c44d625883",
+      "height_cm": 75.7865,
+      "weight_kg": 12.7053,
+      "body_fat_percent": 90.375,
+      "training_status": "contain",
+      "primary_sport": "young",
+      "smoking_status": true,
+      "alcohol_frequency": "teach",
+      "sleep_target_hours": 37.9466,
+      "created_at": "2024-09-02 00:22:29",
+      "updated_at": "2025-11-09 05:23:14"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "database_name": "dpdpa_database",
+  "table_name": "organization",
+  "data": [
+    {
+      "org_id": "b93a8c20-a835-4570-a30e-47cc659219dc",
+      "name": "Ronald Silva",
+      "organization_key": "18da48b1-0b66-43f2-aebd-67d75ec5175b",
+      "contact_email": "thomascandice@example.org",
+      "status": "d971b9e9-613c-43fb-af0f-65732cd7776f",
+      "default_retention_years": 335,
+      "created_at": "2026-02-28 23:31:11",
+      "updated_at": "2025-07-31 12:22:27"
+    },
+    {
+      "org_id": "4e3b52cf-3550-4d15-be75-74a97b3a8298",
+      "name": "Thomas Torres",
+      "organization_key": "0a172217-98a8-4668-ab87-c905396b004a",
+      "contact_email": "jimmy78@example.org",
+      "status": "22bc51a1-0688-4739-b435-8e31cb0bf467",
+      "default_retention_years": 488,
+      "created_at": "2026-04-16 06:27:05",
+      "updated_at": "2024-12-10 16:43:13"
+    },
+    {
+      "org_id": "fbf48b50-ab30-4a66-a3b7-b1c6a1188a94",
+      "name": "Paul Young",
+      "organization_key": "c30a5eb7-7e96-42c3-b672-62e368c3c8d5",
+      "contact_email": "melissa02@example.org",
+      "status": "4a1b9bfd-c43c-4ec6-bf52-20d98d01816c",
+      "default_retention_years": 769,
+      "created_at": "2024-12-15 01:28:18",
+      "updated_at": "2026-05-30 14:58:09"
+    },
+    {
+      "org_id": "59b9f09a-81ae-4029-a579-12952e481164",
+      "name": "Joseph Mcintosh",
+      "organization_key": "71067325-0e91-467a-bd85-53e374f321a5",
+      "contact_email": "hparker@example.com",
+      "status": "0c7f2eba-0d35-4418-b4e8-d44f618362a8",
+      "default_retention_years": 524,
+      "created_at": "2025-08-09 05:30:15",
+      "updated_at": "2025-08-26 06:22:33"
+    },
+    {
+      "org_id": "6e220b50-18cf-4eae-bd37-51c5a8242b00",
+      "name": "Gregory Thomas MD",
+      "organization_key": "e6da58e2-46d9-46b0-af65-b49603e3cfbc",
+      "contact_email": "tammy30@example.net",
+      "status": "8e699897-1309-46d7-9dc4-00cecff566d5",
+      "default_retention_years": 483,
+      "created_at": "2026-02-12 19:02:34",
+      "updated_at": "2025-03-27 23:34:21"
+    },
+    {
+      "org_id": "1f10a2f8-2e5f-4d68-8f72-0d110fbaa917",
+      "name": "Christopher Miller",
+      "organization_key": "36fcb60a-c3af-44f2-a384-df6b2b0a5578",
+      "contact_email": "tmorris@example.com",
+      "status": "d8b466f3-cb37-4816-8f23-47c1f72b8bfb",
+      "default_retention_years": 816,
+      "created_at": "2026-05-12 03:49:21",
+      "updated_at": "2025-02-16 15:43:20"
+    },
+    {
+      "org_id": "0e2528f6-1960-40b6-a383-14a674404623",
+      "name": "Joseph Phillips",
+      "organization_key": "d55d12c6-9de8-4759-9cbf-eb66c342d950",
+      "contact_email": "cookrobert@example.com",
+      "status": "b1f70553-433c-42b7-ae5a-c915381e2ed5",
+      "default_retention_years": 499,
+      "created_at": "2024-08-04 17:29:10",
+      "updated_at": "2026-03-20 10:14:49"
+    },
+    {
+      "org_id": "32387471-5635-4b84-a7fa-331283884e28",
+      "name": "Leah Salazar",
+      "organization_key": "9d3323ab-68ed-4d0e-918a-63743a216ae2",
+      "contact_email": "brandon43@example.com",
+      "status": "558c1138-0a08-4b0c-9b25-650f88e5d851",
+      "default_retention_years": 226,
+      "created_at": "2025-01-29 20:50:04",
+      "updated_at": "2025-01-16 11:04:28"
+    },
+    {
+      "org_id": "67d28e92-46bb-4269-acc8-e39cb773859f",
+      "name": "James Bryant",
+      "organization_key": "a8349bd4-1cb9-41df-887c-45c9a5e1f7b4",
+      "contact_email": "aaronwatson@example.net",
+      "status": "392a201d-1ebf-4841-8c11-e1cd6cb73fe6",
+      "default_retention_years": 361,
+      "created_at": "2026-05-22 00:42:18",
+      "updated_at": "2025-01-06 03:47:36"
+    },
+    {
+      "org_id": "63e14189-c998-44d7-97f1-9879594c964c",
+      "name": "Joyce Beck",
+      "organization_key": "7a383f88-886d-4946-842b-594898ef90be",
+      "contact_email": "hrodriguez@example.org",
+      "status": "f868c101-f605-45c2-9e9b-8be05ecb3da4",
+      "default_retention_years": 225,
+      "created_at": "2025-03-04 05:56:46",
+      "updated_at": "2025-09-26 12:41:00"
+    }
+  ]
+}

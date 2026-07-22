@@ -1,0 +1,256 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "biomarker_clinical_ranges",
+  "data": [
+    {
+      "biomarker_clinical_range_id": "33b2c65e-6864-426c-9242-d8c060a01600",
+      "biomarker_id": "cb94a8a2-4389-49f6-abc1-ee75bd3aa9f2",
+      "range_label": "government",
+      "range_min": 58.5063,
+      "range_max": 22.951,
+      "clinical_interpretation": "TV",
+      "risk_priority": 112,
+      "created_at": "2025-06-13 21:28:51"
+    },
+    {
+      "biomarker_clinical_range_id": "7842ff90-8e3f-4de3-bc9b-a72ed0056dc1",
+      "biomarker_id": "12ac7fcb-c272-42dc-9059-4062acd1db97",
+      "range_label": "room",
+      "range_min": 49.0243,
+      "range_max": 34.4944,
+      "clinical_interpretation": "argue",
+      "risk_priority": 450,
+      "created_at": "2025-08-04 23:44:52"
+    },
+    {
+      "biomarker_clinical_range_id": "808f93a8-e29e-4278-94ef-2a486f7c66e5",
+      "biomarker_id": "b334fd1a-8f80-4681-9b80-4d7bf0603fa5",
+      "range_label": "drug",
+      "range_min": 62.6843,
+      "range_max": 93.3255,
+      "clinical_interpretation": "also",
+      "risk_priority": 553,
+      "created_at": "2025-06-05 19:05:57"
+    },
+    {
+      "biomarker_clinical_range_id": "299fd039-e76d-4c03-a56e-471a86bfc0ea",
+      "biomarker_id": "da8e6192-a873-4526-9c00-f2b2d2891a4d",
+      "range_label": "quickly",
+      "range_min": 34.7316,
+      "range_max": 25.9738,
+      "clinical_interpretation": "edge",
+      "risk_priority": 28,
+      "created_at": "2024-09-11 16:20:20"
+    },
+    {
+      "biomarker_clinical_range_id": "b0f2edd9-e0a4-4054-8c58-3137572b1ff0",
+      "biomarker_id": "7497d0cf-30a4-4ac8-981a-9d7b54b9c27e",
+      "range_label": "easy",
+      "range_min": 35.1625,
+      "range_max": 57.1975,
+      "clinical_interpretation": "chance",
+      "risk_priority": 472,
+      "created_at": "2026-06-19 06:59:29"
+    },
+    {
+      "biomarker_clinical_range_id": "ea817ad3-49a0-4892-9602-1fde25ad466d",
+      "biomarker_id": "baa54880-25ae-4d87-9863-d735f8582901",
+      "range_label": "work",
+      "range_min": 1.9014,
+      "range_max": 62.3965,
+      "clinical_interpretation": "city",
+      "risk_priority": 389,
+      "created_at": "2025-11-08 13:29:46"
+    },
+    {
+      "biomarker_clinical_range_id": "7397b041-4496-4591-91f4-d1d5737993b4",
+      "biomarker_id": "8191752e-7a74-4acb-80bc-bbceb2c08f5b",
+      "range_label": "reduce",
+      "range_min": 10.2615,
+      "range_max": 62.5616,
+      "clinical_interpretation": "travel",
+      "risk_priority": 266,
+      "created_at": "2025-11-18 20:21:04"
+    },
+    {
+      "biomarker_clinical_range_id": "3ce3a7f7-569b-4f8f-b4e6-ed1e3d73c5e0",
+      "biomarker_id": "17cb13b8-7c5b-4885-8824-2ff831c0d8a1",
+      "range_label": "accept",
+      "range_min": 66.7879,
+      "range_max": 31.3634,
+      "clinical_interpretation": "he",
+      "risk_priority": 984,
+      "created_at": "2026-05-13 12:28:21"
+    },
+    {
+      "biomarker_clinical_range_id": "5dd79ee6-b59d-43ff-93c0-462a5e706c72",
+      "biomarker_id": "3cb16c2d-b539-46f7-8ebe-8e65e6b7d4ae",
+      "range_label": "this",
+      "range_min": 47.9377,
+      "range_max": 90.497,
+      "clinical_interpretation": "lawyer",
+      "risk_priority": 65,
+      "created_at": "2025-05-28 18:28:09"
+    },
+    {
+      "biomarker_clinical_range_id": "aab3db63-219b-4b39-a117-d1ad152a0650",
+      "biomarker_id": "673d7c2f-b87b-44ce-a2e1-b81bb8a30118",
+      "range_label": "focus",
+      "range_min": 33.6526,
+      "range_max": 33.2598,
+      "clinical_interpretation": "ability",
+      "risk_priority": 410,
+      "created_at": "2026-01-05 10:36:46"
+    },
+    {
+      "biomarker_clinical_range_id": "5dec55da-9024-44d3-9815-6892440f9227",
+      "biomarker_id": "35adda5f-2e73-4443-a8a6-42caf280da02",
+      "range_label": "its",
+      "range_min": 19.7011,
+      "range_max": 34.4266,
+      "clinical_interpretation": "above",
+      "risk_priority": 666,
+      "created_at": "2025-01-01 04:34:30"
+    },
+    {
+      "biomarker_clinical_range_id": "14333ecc-f4cc-44bc-b52c-a241c099ee6a",
+      "biomarker_id": "baa54880-25ae-4d87-9863-d735f8582901",
+      "range_label": "moment",
+      "range_min": 16.3812,
+      "range_max": 0.9587,
+      "clinical_interpretation": "any",
+      "risk_priority": 846,
+      "created_at": "2025-11-24 08:00:31"
+    },
+    {
+      "biomarker_clinical_range_id": "f4b22e3e-6714-410f-88db-dd31ffe5aa55",
+      "biomarker_id": "12ac7fcb-c272-42dc-9059-4062acd1db97",
+      "range_label": "head",
+      "range_min": 51.1105,
+      "range_max": 6.9915,
+      "clinical_interpretation": "care",
+      "risk_priority": 966,
+      "created_at": "2026-01-06 06:52:30"
+    },
+    {
+      "biomarker_clinical_range_id": "d0c03420-67dd-4927-bea4-1c69cf075210",
+      "biomarker_id": "f6bdac43-34b7-4336-9f0c-720987ef61c5",
+      "range_label": "yeah",
+      "range_min": 56.9065,
+      "range_max": 28.5339,
+      "clinical_interpretation": "second",
+      "risk_priority": 54,
+      "created_at": "2025-12-14 01:30:35"
+    },
+    {
+      "biomarker_clinical_range_id": "e3d228bc-d372-4764-84b5-38f9b1128518",
+      "biomarker_id": "f6bdac43-34b7-4336-9f0c-720987ef61c5",
+      "range_label": "many",
+      "range_min": 17.6141,
+      "range_max": 83.4127,
+      "clinical_interpretation": "affect",
+      "risk_priority": 769,
+      "created_at": "2025-07-09 07:49:45"
+    },
+    {
+      "biomarker_clinical_range_id": "067a38bc-2ca1-487e-8a3e-22fdb5c3cb38",
+      "biomarker_id": "46b78f79-6f8f-4d13-b0d5-942405e1a325",
+      "range_label": "how",
+      "range_min": 83.6666,
+      "range_max": 71.7668,
+      "clinical_interpretation": "in",
+      "risk_priority": 428,
+      "created_at": "2025-01-17 09:16:33"
+    },
+    {
+      "biomarker_clinical_range_id": "1d3b5971-b618-453b-b23f-67d7b48784e6",
+      "biomarker_id": "17cb13b8-7c5b-4885-8824-2ff831c0d8a1",
+      "range_label": "certainly",
+      "range_min": 69.9914,
+      "range_max": 80.1202,
+      "clinical_interpretation": "responsibility",
+      "risk_priority": 53,
+      "created_at": "2026-02-21 02:22:48"
+    },
+    {
+      "biomarker_clinical_range_id": "387ada01-2187-4aa0-a477-328490c9154c",
+      "biomarker_id": "baa54880-25ae-4d87-9863-d735f8582901",
+      "range_label": "fund",
+      "range_min": 61.6857,
+      "range_max": 79.8464,
+      "clinical_interpretation": "cultural",
+      "risk_priority": 410,
+      "created_at": "2025-03-05 12:59:00"
+    },
+    {
+      "biomarker_clinical_range_id": "a13b8cc0-9c11-41bf-995c-e63909300d0b",
+      "biomarker_id": "3cb16c2d-b539-46f7-8ebe-8e65e6b7d4ae",
+      "range_label": "case",
+      "range_min": 25.1627,
+      "range_max": 95.1447,
+      "clinical_interpretation": "this",
+      "risk_priority": 888,
+      "created_at": "2024-10-10 14:54:29"
+    },
+    {
+      "biomarker_clinical_range_id": "cc1b4198-87f0-42e5-a0a4-dc66cb5d4860",
+      "biomarker_id": "b334fd1a-8f80-4681-9b80-4d7bf0603fa5",
+      "range_label": "structure",
+      "range_min": 70.3373,
+      "range_max": 97.5593,
+      "clinical_interpretation": "college",
+      "risk_priority": 687,
+      "created_at": "2025-05-14 12:08:27"
+    },
+    {
+      "biomarker_clinical_range_id": "b0f129d7-e223-4e73-a119-f98ec8e8dd1b",
+      "biomarker_id": "3cb16c2d-b539-46f7-8ebe-8e65e6b7d4ae",
+      "range_label": "assume",
+      "range_min": 48.0628,
+      "range_max": 43.3233,
+      "clinical_interpretation": "share",
+      "risk_priority": 880,
+      "created_at": "2024-08-05 08:47:27"
+    },
+    {
+      "biomarker_clinical_range_id": "9b6906a5-a691-4c2a-8752-1d9c4376d6b8",
+      "biomarker_id": "8f18df5d-6945-4829-bccb-5547c2f765d1",
+      "range_label": "stuff",
+      "range_min": 77.6697,
+      "range_max": 62.402,
+      "clinical_interpretation": "figure",
+      "risk_priority": 206,
+      "created_at": "2024-11-01 16:48:01"
+    },
+    {
+      "biomarker_clinical_range_id": "5d253f89-ecee-4254-9fec-9e58ef3e057f",
+      "biomarker_id": "f6bdac43-34b7-4336-9f0c-720987ef61c5",
+      "range_label": "appear",
+      "range_min": 20.0172,
+      "range_max": 81.9412,
+      "clinical_interpretation": "question",
+      "risk_priority": 982,
+      "created_at": "2024-10-15 22:12:06"
+    },
+    {
+      "biomarker_clinical_range_id": "d0d75733-3424-4939-9540-d4c2cb3be670",
+      "biomarker_id": "3adab649-19b4-4eb2-8279-3a8e87ff8960",
+      "range_label": "game",
+      "range_min": 70.4653,
+      "range_max": 95.2066,
+      "clinical_interpretation": "give",
+      "risk_priority": 166,
+      "created_at": "2025-08-14 17:03:21"
+    },
+    {
+      "biomarker_clinical_range_id": "8a21d278-7280-4e9a-8937-40c045e17a92",
+      "biomarker_id": "35adda5f-2e73-4443-a8a6-42caf280da02",
+      "range_label": "lot",
+      "range_min": 60.3903,
+      "range_max": 70.1361,
+      "clinical_interpretation": "lead",
+      "risk_priority": 843,
+      "created_at": "2024-08-27 14:10:33"
+    }
+  ]
+}

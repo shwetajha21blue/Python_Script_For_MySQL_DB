@@ -1,0 +1,281 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "recommended_priorities",
+  "data": [
+    {
+      "recommended_priority_id": "48b7dcac-c709-47b9-ae94-161ad3016684",
+      "recommendation_event_id": "250c5939-4159-4209-a66b-5d49fd449c00",
+      "biomarker_id": "35adda5f-2e73-4443-a8a6-42caf280da02",
+      "domain_id": "f1ef7eaa-4250-47bd-bc61-0bccb86f3c02",
+      "source_type": "find",
+      "biomarker_score_id": "d5908a8f-c79d-4aa9-b1d9-0bb825667465",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "band_id": "e1e01a82-9b13-4285-9225-17c4a25065b1",
+      "created_at": "2026-02-11 16:57:00"
+    },
+    {
+      "recommended_priority_id": "0dd446c9-1987-422c-8447-0cdfd0393ee3",
+      "recommendation_event_id": "5bcc2573-92d2-45e5-894f-0d02988e9825",
+      "biomarker_id": "3adab649-19b4-4eb2-8279-3a8e87ff8960",
+      "domain_id": "f1ef7eaa-4250-47bd-bc61-0bccb86f3c02",
+      "source_type": "thought",
+      "biomarker_score_id": "d5908a8f-c79d-4aa9-b1d9-0bb825667465",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "band_id": "33ae27cc-73f9-451f-bff4-9d8d90b2dfeb",
+      "created_at": "2025-05-29 22:56:52"
+    },
+    {
+      "recommended_priority_id": "05c582d0-4934-459d-9447-8cd143dbdf54",
+      "recommendation_event_id": "5d43b3d7-f81a-492e-b8a1-ac0e88c2737d",
+      "biomarker_id": "4e07c419-4f1d-4bab-a6a7-0e36357602c2",
+      "domain_id": "173a70c3-ed3f-4280-984d-c31f8e04799d",
+      "source_type": "less",
+      "biomarker_score_id": "7c893f8b-4841-4a94-867a-0a1d371e456d",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "band_id": "33ae27cc-73f9-451f-bff4-9d8d90b2dfeb",
+      "created_at": "2024-11-07 06:33:33"
+    },
+    {
+      "recommended_priority_id": "7274621b-3999-49ca-8821-2064d469b5e9",
+      "recommendation_event_id": "91557d74-360d-4990-a95c-c828d24b27eb",
+      "biomarker_id": "46b78f79-6f8f-4d13-b0d5-942405e1a325",
+      "domain_id": "cc37743d-e791-4834-a68d-f5905c0adba5",
+      "source_type": "traditional",
+      "biomarker_score_id": "a54b3aad-dbad-40bd-a453-7f6f04344362",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "band_id": "1370de13-2e17-4c81-99cf-ad7ee06d5d01",
+      "created_at": "2024-10-08 18:58:18"
+    },
+    {
+      "recommended_priority_id": "3c82a3e3-2400-4767-b184-56d26984715b",
+      "recommendation_event_id": "82158ed0-b5db-4bf5-b2d1-d6428bf3122d",
+      "biomarker_id": "cb94a8a2-4389-49f6-abc1-ee75bd3aa9f2",
+      "domain_id": "06006b93-b0de-4634-b02a-f2549c102b39",
+      "source_type": "still",
+      "biomarker_score_id": "cfac5d00-d823-48ef-ab57-0ea1a3776b3b",
+      "priority_id": "7529d1f5-1188-469b-88c8-a4126b776933",
+      "band_id": "1370de13-2e17-4c81-99cf-ad7ee06d5d01",
+      "created_at": "2026-06-16 07:03:25"
+    },
+    {
+      "recommended_priority_id": "ce178488-bcf0-4829-9b09-ab2d1c4885f2",
+      "recommendation_event_id": "5f392d17-ce55-4fd9-b71f-f51299effd8f",
+      "biomarker_id": "3adab649-19b4-4eb2-8279-3a8e87ff8960",
+      "domain_id": "cc37743d-e791-4834-a68d-f5905c0adba5",
+      "source_type": "final",
+      "biomarker_score_id": "63e0ea1e-9e0e-4b58-8e93-d30f8472123e",
+      "priority_id": "f9b437a3-ef19-433e-83e9-2b651365472b",
+      "band_id": "e1e01a82-9b13-4285-9225-17c4a25065b1",
+      "created_at": "2024-08-18 17:03:25"
+    },
+    {
+      "recommended_priority_id": "488f876d-e35a-4bfa-8868-70ffc739cff0",
+      "recommendation_event_id": "5bcc2573-92d2-45e5-894f-0d02988e9825",
+      "biomarker_id": "3cb16c2d-b539-46f7-8ebe-8e65e6b7d4ae",
+      "domain_id": "f1ef7eaa-4250-47bd-bc61-0bccb86f3c02",
+      "source_type": "sign",
+      "biomarker_score_id": "d5908a8f-c79d-4aa9-b1d9-0bb825667465",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "band_id": "426c64a5-c71d-4c44-8c28-f2ad67295fe8",
+      "created_at": "2026-01-20 13:47:57"
+    },
+    {
+      "recommended_priority_id": "79fd4500-fcbf-4d2c-9fae-15cda1bf7aa4",
+      "recommendation_event_id": "6b2b0084-78fd-437b-9bd1-841f0da7bc6d",
+      "biomarker_id": "baa54880-25ae-4d87-9863-d735f8582901",
+      "domain_id": "cc37743d-e791-4834-a68d-f5905c0adba5",
+      "source_type": "great",
+      "biomarker_score_id": "ea0c7b9e-e889-4321-933d-13124df6fdc4",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "band_id": "e1e01a82-9b13-4285-9225-17c4a25065b1",
+      "created_at": "2025-10-03 04:29:37"
+    },
+    {
+      "recommended_priority_id": "495e80c5-2e3f-451e-b727-ffbaf43f4c3c",
+      "recommendation_event_id": "250c5939-4159-4209-a66b-5d49fd449c00",
+      "biomarker_id": "673d7c2f-b87b-44ce-a2e1-b81bb8a30118",
+      "domain_id": "cc37743d-e791-4834-a68d-f5905c0adba5",
+      "source_type": "anyone",
+      "biomarker_score_id": "fb632e61-c951-410f-8e50-c11e51d91fce",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "band_id": "e1e01a82-9b13-4285-9225-17c4a25065b1",
+      "created_at": "2026-06-12 05:38:40"
+    },
+    {
+      "recommended_priority_id": "42a1dc33-20f4-455e-97ac-48bd8c780c10",
+      "recommendation_event_id": "6b2b0084-78fd-437b-9bd1-841f0da7bc6d",
+      "biomarker_id": "8f18df5d-6945-4829-bccb-5547c2f765d1",
+      "domain_id": "f1ef7eaa-4250-47bd-bc61-0bccb86f3c02",
+      "source_type": "forward",
+      "biomarker_score_id": "7618e106-4123-4300-b78c-067e7d2bb89a",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "band_id": "e1e01a82-9b13-4285-9225-17c4a25065b1",
+      "created_at": "2025-12-18 21:46:39"
+    },
+    {
+      "recommended_priority_id": "9b1fc603-7e86-4afe-90f8-6912fabfa3e1",
+      "recommendation_event_id": "b7ade6e0-9ca7-4f13-a923-48d0432bef5c",
+      "biomarker_id": "f6bdac43-34b7-4336-9f0c-720987ef61c5",
+      "domain_id": "f1ef7eaa-4250-47bd-bc61-0bccb86f3c02",
+      "source_type": "travel",
+      "biomarker_score_id": "36795c0d-e959-4181-b618-694332b6b8ea",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "band_id": "df712a12-1898-4f2a-b120-fea08d061d53",
+      "created_at": "2024-10-13 12:11:07"
+    },
+    {
+      "recommended_priority_id": "18706741-ba2a-404a-ba56-c3ee578fb44f",
+      "recommendation_event_id": "6b2b0084-78fd-437b-9bd1-841f0da7bc6d",
+      "biomarker_id": "3adab649-19b4-4eb2-8279-3a8e87ff8960",
+      "domain_id": "06006b93-b0de-4634-b02a-f2549c102b39",
+      "source_type": "number",
+      "biomarker_score_id": "a54b3aad-dbad-40bd-a453-7f6f04344362",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "band_id": "33ae27cc-73f9-451f-bff4-9d8d90b2dfeb",
+      "created_at": "2026-04-06 21:07:30"
+    },
+    {
+      "recommended_priority_id": "6566431f-3e50-4252-bb8c-869b0d72c5cd",
+      "recommendation_event_id": "0e18f63f-30fc-486d-9de8-80b9523a55e1",
+      "biomarker_id": "35adda5f-2e73-4443-a8a6-42caf280da02",
+      "domain_id": "173a70c3-ed3f-4280-984d-c31f8e04799d",
+      "source_type": "responsibility",
+      "biomarker_score_id": "7618e106-4123-4300-b78c-067e7d2bb89a",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "band_id": "33ae27cc-73f9-451f-bff4-9d8d90b2dfeb",
+      "created_at": "2025-06-02 23:13:48"
+    },
+    {
+      "recommended_priority_id": "01048748-c89f-4301-8471-66ccdc985630",
+      "recommendation_event_id": "caa9e907-56a8-4806-8bc2-e91c0b0c54b9",
+      "biomarker_id": "673d7c2f-b87b-44ce-a2e1-b81bb8a30118",
+      "domain_id": "173a70c3-ed3f-4280-984d-c31f8e04799d",
+      "source_type": "commercial",
+      "biomarker_score_id": "a149950a-557c-4fd4-8f18-511d2aa098de",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "band_id": "1370de13-2e17-4c81-99cf-ad7ee06d5d01",
+      "created_at": "2025-12-11 04:32:51"
+    },
+    {
+      "recommended_priority_id": "b1c78a34-8b7a-49e7-aa74-8a74a3ed1438",
+      "recommendation_event_id": "dfacb054-5c97-4fe1-b982-28765a8fd028",
+      "biomarker_id": "8f18df5d-6945-4829-bccb-5547c2f765d1",
+      "domain_id": "843fbf8b-2881-4c95-bd07-1775ab4c15c0",
+      "source_type": "cost",
+      "biomarker_score_id": "d5908a8f-c79d-4aa9-b1d9-0bb825667465",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "band_id": "1370de13-2e17-4c81-99cf-ad7ee06d5d01",
+      "created_at": "2026-01-02 15:26:45"
+    },
+    {
+      "recommended_priority_id": "d1c812b6-3837-4ac8-b48c-72b0e07531e2",
+      "recommendation_event_id": "14a391a1-2ffa-491a-8fae-d0d997255b7b",
+      "biomarker_id": "d2377dda-bc99-4bb5-8e6a-134cc8153f08",
+      "domain_id": "173a70c3-ed3f-4280-984d-c31f8e04799d",
+      "source_type": "free",
+      "biomarker_score_id": "649a524b-ec41-48eb-8f85-316f76f15dd1",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "band_id": "e1e01a82-9b13-4285-9225-17c4a25065b1",
+      "created_at": "2026-03-05 13:06:11"
+    },
+    {
+      "recommended_priority_id": "3e7a26c3-f0cc-4b09-b3c6-768579652f31",
+      "recommendation_event_id": "011cb89f-516a-44e3-b708-c1261750c899",
+      "biomarker_id": "cb94a8a2-4389-49f6-abc1-ee75bd3aa9f2",
+      "domain_id": "06006b93-b0de-4634-b02a-f2549c102b39",
+      "source_type": "choose",
+      "biomarker_score_id": "63e0ea1e-9e0e-4b58-8e93-d30f8472123e",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "band_id": "33ae27cc-73f9-451f-bff4-9d8d90b2dfeb",
+      "created_at": "2024-10-30 07:51:00"
+    },
+    {
+      "recommended_priority_id": "a98fd614-017a-418c-b3fc-0c3064fe1080",
+      "recommendation_event_id": "dfacb054-5c97-4fe1-b982-28765a8fd028",
+      "biomarker_id": "7497d0cf-30a4-4ac8-981a-9d7b54b9c27e",
+      "domain_id": "173a70c3-ed3f-4280-984d-c31f8e04799d",
+      "source_type": "tell",
+      "biomarker_score_id": "c07b87d4-aca9-472c-9a54-53bfe0511848",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "band_id": "e1e01a82-9b13-4285-9225-17c4a25065b1",
+      "created_at": "2025-10-30 21:26:43"
+    },
+    {
+      "recommended_priority_id": "fea75293-a1a1-4113-abec-32d8a0d450ef",
+      "recommendation_event_id": "0f6ae6a7-11c5-45ea-ae94-c3d031001c27",
+      "biomarker_id": "d2377dda-bc99-4bb5-8e6a-134cc8153f08",
+      "domain_id": "06006b93-b0de-4634-b02a-f2549c102b39",
+      "source_type": "capital",
+      "biomarker_score_id": "b16a69ee-df84-42c2-9d5d-60688e1e4eb4",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "band_id": "1370de13-2e17-4c81-99cf-ad7ee06d5d01",
+      "created_at": "2024-09-20 21:18:20"
+    },
+    {
+      "recommended_priority_id": "4bfe3e6d-7d7a-46e0-9037-02db676c5216",
+      "recommendation_event_id": "b7ade6e0-9ca7-4f13-a923-48d0432bef5c",
+      "biomarker_id": "189c305d-4db1-4d18-a784-11ee5c97f650",
+      "domain_id": "cc37743d-e791-4834-a68d-f5905c0adba5",
+      "source_type": "very",
+      "biomarker_score_id": "1b34a71e-3f22-4b9b-9b12-4899579a86cc",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "band_id": "df712a12-1898-4f2a-b120-fea08d061d53",
+      "created_at": "2026-06-06 05:46:19"
+    },
+    {
+      "recommended_priority_id": "b116c54e-f8da-4acf-8fca-ae0180ca03da",
+      "recommendation_event_id": "f827d7a8-cd80-47a4-aa05-7936f512a49d",
+      "biomarker_id": "f6bdac43-34b7-4336-9f0c-720987ef61c5",
+      "domain_id": "843fbf8b-2881-4c95-bd07-1775ab4c15c0",
+      "source_type": "tell",
+      "biomarker_score_id": "63e0ea1e-9e0e-4b58-8e93-d30f8472123e",
+      "priority_id": "f9b437a3-ef19-433e-83e9-2b651365472b",
+      "band_id": "426c64a5-c71d-4c44-8c28-f2ad67295fe8",
+      "created_at": "2024-11-09 15:29:56"
+    },
+    {
+      "recommended_priority_id": "cbcbb59d-318e-4526-9875-65d6600bc345",
+      "recommendation_event_id": "4783ada7-ba60-4c31-92cb-546c84b5a17d",
+      "biomarker_id": "d2377dda-bc99-4bb5-8e6a-134cc8153f08",
+      "domain_id": "173a70c3-ed3f-4280-984d-c31f8e04799d",
+      "source_type": "white",
+      "biomarker_score_id": "a0b46069-9897-4dfb-b12d-3c62e5da3dc8",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "band_id": "1370de13-2e17-4c81-99cf-ad7ee06d5d01",
+      "created_at": "2024-12-08 12:56:27"
+    },
+    {
+      "recommended_priority_id": "357c8c15-80fc-453e-b5c9-c029792f9a2b",
+      "recommendation_event_id": "0e18f63f-30fc-486d-9de8-80b9523a55e1",
+      "biomarker_id": "b334fd1a-8f80-4681-9b80-4d7bf0603fa5",
+      "domain_id": "06006b93-b0de-4634-b02a-f2549c102b39",
+      "source_type": "require",
+      "biomarker_score_id": "a149950a-557c-4fd4-8f18-511d2aa098de",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "band_id": "df712a12-1898-4f2a-b120-fea08d061d53",
+      "created_at": "2025-10-17 02:09:33"
+    },
+    {
+      "recommended_priority_id": "4f2fe2b7-301d-42fd-b6db-996405d8cd16",
+      "recommendation_event_id": "e0be6f53-5109-43e0-a411-17e9b762547f",
+      "biomarker_id": "a43de9dd-0abf-492c-b030-fc9405fe39ac",
+      "domain_id": "06006b93-b0de-4634-b02a-f2549c102b39",
+      "source_type": "couple",
+      "biomarker_score_id": "fa8bea92-284d-414b-b21f-4ec3d9679b03",
+      "priority_id": "f9b437a3-ef19-433e-83e9-2b651365472b",
+      "band_id": "e1e01a82-9b13-4285-9225-17c4a25065b1",
+      "created_at": "2026-07-20 17:27:38"
+    },
+    {
+      "recommended_priority_id": "1bcf438c-51ba-4426-a6db-c00aca790bb4",
+      "recommendation_event_id": "e0be6f53-5109-43e0-a411-17e9b762547f",
+      "biomarker_id": "3cb16c2d-b539-46f7-8ebe-8e65e6b7d4ae",
+      "domain_id": "843fbf8b-2881-4c95-bd07-1775ab4c15c0",
+      "source_type": "better",
+      "biomarker_score_id": "85db4918-0d5c-4a58-b185-247e11107a68",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "band_id": "1370de13-2e17-4c81-99cf-ad7ee06d5d01",
+      "created_at": "2025-05-09 13:10:30"
+    }
+  ]
+}

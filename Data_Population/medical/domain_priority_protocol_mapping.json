@@ -1,0 +1,156 @@
+{
+  "database_name": "shweta_database",
+  "table_name": "domain_priority_protocol_mapping",
+  "data": [
+    {
+      "domain_pp_mapping_id": "fe9675e3-567d-42ff-9bc9-188e704c18b0",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "protocol_id": "92f6d3d7-dfde-46cc-8dc2-2a0112a8f123",
+      "created_at": "2025-06-10 16:01:41"
+    },
+    {
+      "domain_pp_mapping_id": "a13feb94-6bf7-407e-969a-7fc20cf8b06b",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "protocol_id": "92f6d3d7-dfde-46cc-8dc2-2a0112a8f123",
+      "created_at": "2025-02-27 02:54:04"
+    },
+    {
+      "domain_pp_mapping_id": "9ec4f1ad-0978-46fb-b425-6eaa363d75d5",
+      "priority_id": "7529d1f5-1188-469b-88c8-a4126b776933",
+      "protocol_id": "92f6d3d7-dfde-46cc-8dc2-2a0112a8f123",
+      "created_at": "2026-03-14 06:02:46"
+    },
+    {
+      "domain_pp_mapping_id": "e83e76fa-cb49-4ef4-a2d7-2df68a68d80d",
+      "priority_id": "f9b437a3-ef19-433e-83e9-2b651365472b",
+      "protocol_id": "2f3a5a37-c8f8-423b-a4a9-9f04633b8ee7",
+      "created_at": "2025-06-19 05:47:45"
+    },
+    {
+      "domain_pp_mapping_id": "657123ac-1540-4e54-821e-ed03607f149a",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "protocol_id": "92f6d3d7-dfde-46cc-8dc2-2a0112a8f123",
+      "created_at": "2026-01-08 11:53:31"
+    },
+    {
+      "domain_pp_mapping_id": "f3a9f440-e446-4dc0-81c7-49b1a5756af6",
+      "priority_id": "7529d1f5-1188-469b-88c8-a4126b776933",
+      "protocol_id": "5b9a1841-dec6-4434-be8f-52c86233b2ad",
+      "created_at": "2024-11-16 08:58:17"
+    },
+    {
+      "domain_pp_mapping_id": "bc08922e-74d9-4733-b4bc-6defe2aeeec8",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "protocol_id": "92f6d3d7-dfde-46cc-8dc2-2a0112a8f123",
+      "created_at": "2025-02-01 02:29:30"
+    },
+    {
+      "domain_pp_mapping_id": "fde22f95-64cc-4cfc-91a9-a3650b3aea49",
+      "priority_id": "7529d1f5-1188-469b-88c8-a4126b776933",
+      "protocol_id": "92f6d3d7-dfde-46cc-8dc2-2a0112a8f123",
+      "created_at": "2026-01-24 00:28:52"
+    },
+    {
+      "domain_pp_mapping_id": "b25b4315-fe59-4dfa-9931-8cfb297ade5f",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "protocol_id": "2f3a5a37-c8f8-423b-a4a9-9f04633b8ee7",
+      "created_at": "2025-12-25 11:17:31"
+    },
+    {
+      "domain_pp_mapping_id": "f7702eb5-714a-4c43-b153-cb8a0257bd17",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "protocol_id": "5b9a1841-dec6-4434-be8f-52c86233b2ad",
+      "created_at": "2026-06-15 23:30:11"
+    },
+    {
+      "domain_pp_mapping_id": "df1b1da3-905b-462f-857e-4adc4e1cbc8d",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "protocol_id": "3cce4cba-bfd4-4fef-8cd4-1724aa1804a2",
+      "created_at": "2026-01-26 19:46:42"
+    },
+    {
+      "domain_pp_mapping_id": "57576c99-5f1a-4061-ac3b-4c5ad2ccbd31",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "protocol_id": "92f6d3d7-dfde-46cc-8dc2-2a0112a8f123",
+      "created_at": "2025-03-18 13:48:44"
+    },
+    {
+      "domain_pp_mapping_id": "de02442d-79be-44be-bf4a-af8bde604e2f",
+      "priority_id": "a4a083af-4821-4176-a137-7d99409d2242",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2025-10-20 15:30:16"
+    },
+    {
+      "domain_pp_mapping_id": "5ee0f10b-f489-4923-8790-dfe3418ace50",
+      "priority_id": "7529d1f5-1188-469b-88c8-a4126b776933",
+      "protocol_id": "2f3a5a37-c8f8-423b-a4a9-9f04633b8ee7",
+      "created_at": "2026-06-02 23:48:48"
+    },
+    {
+      "domain_pp_mapping_id": "253e25d0-4f76-4be8-b4bf-76dd10d8574c",
+      "priority_id": "7529d1f5-1188-469b-88c8-a4126b776933",
+      "protocol_id": "2f3a5a37-c8f8-423b-a4a9-9f04633b8ee7",
+      "created_at": "2026-02-08 22:24:17"
+    },
+    {
+      "domain_pp_mapping_id": "552defeb-ff50-4507-9e4e-c843e22fa7a2",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "protocol_id": "3cce4cba-bfd4-4fef-8cd4-1724aa1804a2",
+      "created_at": "2025-06-30 20:46:46"
+    },
+    {
+      "domain_pp_mapping_id": "a2e1e50d-1702-45f7-9140-a36ff1cc6751",
+      "priority_id": "7529d1f5-1188-469b-88c8-a4126b776933",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2025-08-13 15:27:23"
+    },
+    {
+      "domain_pp_mapping_id": "322183c7-cc86-423a-b934-fdc8612752f5",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "protocol_id": "3cce4cba-bfd4-4fef-8cd4-1724aa1804a2",
+      "created_at": "2025-06-18 05:54:57"
+    },
+    {
+      "domain_pp_mapping_id": "eb70fa02-8374-4e38-aa0f-1ec4d01bcb03",
+      "priority_id": "7529d1f5-1188-469b-88c8-a4126b776933",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2024-12-16 04:23:43"
+    },
+    {
+      "domain_pp_mapping_id": "11a10547-af61-4bd1-bb1d-e0443e714567",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2025-07-25 18:47:02"
+    },
+    {
+      "domain_pp_mapping_id": "f3c86eea-d4f7-4442-9dd5-a4136ca9e186",
+      "priority_id": "d4db1071-3bbe-4c57-a699-81d7464e7b69",
+      "protocol_id": "2f3a5a37-c8f8-423b-a4a9-9f04633b8ee7",
+      "created_at": "2026-01-11 14:33:56"
+    },
+    {
+      "domain_pp_mapping_id": "2b1d3d19-c2d2-4ff2-ac4b-0630edc15231",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2025-11-19 17:18:20"
+    },
+    {
+      "domain_pp_mapping_id": "364dc62e-fa6d-40f9-9c31-25c621603787",
+      "priority_id": "6cc8ccc4-6cc4-4335-8882-39d53866b7a8",
+      "protocol_id": "3cce4cba-bfd4-4fef-8cd4-1724aa1804a2",
+      "created_at": "2024-08-25 00:08:31"
+    },
+    {
+      "domain_pp_mapping_id": "203440cd-23c0-4a6e-bfd1-cfb7f8bfee00",
+      "priority_id": "7529d1f5-1188-469b-88c8-a4126b776933",
+      "protocol_id": "3cce4cba-bfd4-4fef-8cd4-1724aa1804a2",
+      "created_at": "2026-05-29 17:38:17"
+    },
+    {
+      "domain_pp_mapping_id": "8140ebe9-b7a2-4312-9dbb-5d52ab4a4522",
+      "priority_id": "f9b437a3-ef19-433e-83e9-2b651365472b",
+      "protocol_id": "40c89987-77e6-49c4-8405-1609bd1ff869",
+      "created_at": "2024-07-23 06:45:20"
+    }
+  ]
+}
