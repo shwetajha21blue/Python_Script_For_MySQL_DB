@@ -21,8 +21,8 @@ A Python-based utility that automates the process of converting SQL schema defin
 Project/
 │
 ├── Convert_SQL_to_JSON/
-│   ├── sql/
-│   ├── json/
+│   ├── *.sql
+│   ├── *.json
 │   └── ...
 │
 ├── Database_Schema/
@@ -32,20 +32,20 @@ Project/
 │   ├── constraint_creator.py
 │   └── ...
 │
-├── Data_Generator/
-│   ├── generate_data.py
+├── Data_Generation/
+│   ├── generate.py
 │   └── ...
 │
-├── Database_Populator/
+├── Data_Population/
 │   ├── populate.py
 │   └── ...
 │
 ├── config/
 │   └── config.json
 │
-├── data/
+├── PYTEST_README.md
 │
-├── schema/
+├── requirements.txt
 │
 ├── .env
 │
